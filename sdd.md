@@ -17,13 +17,14 @@
 11. [Spec-first API : le cas OpenSpec + Claude Code](#spec-first-api--le-cas-openspec--claude-code)
 12. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
 13. [AgentSpec : le SDD appliqué à l'ingénierie de données](#agentspec--le-sdd-appliqué-à-lingénierie-de-données)
-14. [Specs et gestion de projet](#specs-et-gestion-de-projet)
-15. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
-16. [Mise en pratique](#mise-en-pratique)
-17. [Au-delà du code](#au-delà-du-code)
-18. [Par où commencer](#par-où-commencer)
-19. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
-20. [Sources](#sources)
+14. [SAGE : combiner SDD, BDD et Harness Engineering](#sage--combiner-sdd-bdd-et-harness-engineering)
+15. [Specs et gestion de projet](#specs-et-gestion-de-projet)
+16. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
+17. [Mise en pratique](#mise-en-pratique)
+18. [Au-delà du code](#au-delà-du-code)
+19. [Par où commencer](#par-où-commencer)
+20. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
+21. [Sources](#sources)
 
 ## Timeline
 
@@ -70,10 +71,12 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 - Dans les workflows Constitution + couches, ne complète que la logique métier ; le scaffolding (DTOs, contrôleurs) est généré depuis la spec (Santhoopa, Rajan Raj).
 - Doit signaler les conflits spec/besoin comme "Risk & Open Question" plutôt que de deviner silencieusement (Rusev).
 - Rôle redéfini comme "senior navigator" face à l'IA "junior driver" : responsable actif de la vérification plutôt que simple accepteur de suggestions, pour contrer la "vigilance dormante" qui s'installe après plusieurs blocs de code acceptés sans relecture complète (Wasowski).
+- Sur des équipes multi-plateformes (iOS/Android/backend), un contrat comportemental partagé (`behavior.md`) évite les réunions de spec dupliquées par plateforme — chaque équipe en extrait ce qui la concerne (scénarios d'erreur pour le backend, comportements UI pour le mobile) (Barbosa).
 
 ### QA / Testeur
 - Rôle qui bascule de la **rédaction** de cas de test vers leur **validation, expansion et exécution** — les AC déjà structurés permettent à l'IA de générer les scénarios Given/When/Then en quelques secondes (Rusev).
 - Dans le modèle "Quality Gates" (Visrow), intervient à trois moments : pré-implémentation (revue de la spec), mid-implémentation (test contre les AC), post-implémentation (scan par un agent "Cleanup").
+- Dans SAGE, utilise directement les scénarios Given/When/Then du fichier `behavior.md` comme plans de test, sans traduction intermédiaire depuis une spec produit (Barbosa).
 
 ### Architecte
 - Le mode "Plan/Architect" des outils IA modernes (Visrow) lui donne un point de contrôle formel avant génération de code : relecture des risques de sécurité, de l'alignement avec la tech stack.
@@ -131,6 +134,12 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 ### bmad-method
 - Cité, sans détail approfondi, par Lorenzo Uriel comme l'un des trois projets open-source de référence du SDD, aux côtés de Spec-Kit et OpenSpec. À développer si un article dédié est traité.
 
+### SAGE (Gustavo Barbosa)
+- Workflow personnel (pas un outil packagé/installable) combinant SDD, BDD, Harness Engineering, le principe du TDD et les ADR, en 4 étapes : Spec → Assert → Generate → Export.
+- Artefacts versionnés dans `.sage/` : `harness.md` (contexte projet partagé) et, par fonctionnalité, `spec.md` + `behavior.md`, exportés vers `pr.md`/`doc.md`.
+- Compatible avec Claude, Cursor, GitHub Copilot, ChatGPT ; connecteurs optionnels MCP, Jira/Linear/Asana/Trello, GitHub CLI, Confluence/Notion/Obsidian.
+- *(Détails complets : section "SAGE" plus bas.)*
+
 ### Constitution + specs par fonctionnalité (pattern DIY)
 - Pattern non packagé en outil, proposé par Santhoopa Jayawardhana : deux couches de fichiers Markdown (mission/tech-stack/roadmap + requirements/plan/validation) et une boucle Plan → Implement → Verify.
 - *(Détails complets : section "Un modèle en couches" plus bas.)*
@@ -158,6 +167,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | SDD-Skill | Spillwave Solutions | Généraliste (bâti sur Spec-Kit) | 14+ agents | Greenfield (6 étapes) / Brownfield (7 étapes) | Onboarding progressif au SDD, projets existants |
 | OpenSpec | Fission-AI | API (contrat OpenAPI) | Pensé pour Claude Code | new → explore → ff → apply → archive | APIs à consommateurs multiples, stabilité de contrat |
 | AgentSpec | Luan Moreno Maciel | Ingénierie de données | Claude Code (plugin) | Brainstorm → Define → Design → Build → Ship → Iterate | Pipelines de données complexes, équipes data |
+| SAGE | Gustavo Barbosa | Généraliste, multi-plateforme (mobile/backend) | Claude, Cursor, Copilot, ChatGPT | Spec → Assert → Generate → Export | Équipes multi-disciplines (mobile/iOS/backend/QA/PM) sans outil dédié à installer |
 | Runbook de transition (Wasowski) | Jaroslaw Wasowski | Conduite du changement, pas un outil technique | Agnostique | 7 étapes (détail non accessible) sur 6-8 semaines | Équipes en transition vers le SDD à grande échelle |
 | bmad-method | — (non détaillé) | Généraliste (à confirmer) | — | — | À compléter |
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
@@ -557,6 +567,48 @@ AgentSpec impose à ses agents un cadre cognitif en quatre principes :
 
 L'article original (Medium, réservé aux abonnés) ne détaille en accès libre que la thèse générale (répartition quoi/pourquoi vs comment) et la liste des outils écartés ; la section décrivant en détail le "workflow" personnel de l'auteur avec AgentSpec n'a pas pu être récupérée (paywall, tentatives de contournement infructueuses). Les détails d'architecture ci-dessus ont donc été complétés à partir de la documentation publique du dépôt GitHub d'AgentSpec (`github.com/luanmorenommaciel/agentspec`), pour rester exhaustif et vérifiable.
 
+## SAGE : combiner SDD, BDD et Harness Engineering
+
+Gustavo Barbosa (ingénieur Android senior) part d'un problème concret : copier des tickets Jira dans Claude produisait du code massivement à réécrire (conventions désalignées, mauvais patterns, comportements erronés) — la cause racine étant de sauter l'étape de réflexion pour aller directement à la génération. Sa réponse : combiner cinq pratiques existantes en un workflow nommé **SAGE** (Spec, Assert, Generate, Export), pour traiter l'IA comme un "partenaire de réflexion" plutôt qu'un autocomplete.
+
+- *"Vague tickets became vague prompts, which became vague code, which became a back-and-forth I should have avoided with 10 minutes."*
+- *"Front-load the thinking, back-load the generation."*
+
+### Les cinq pratiques combinées
+
+- **Spec-Driven Development (SDD)** — source unique de vérité des exigences ; ce qui n'est pas dans la spec n'est pas construit.
+- **Behavior-Driven Development (BDD)** — exigences exprimées en scénarios Given/When/Then, lisibles par devs, QA, PM et parties prenantes.
+- **Harness Engineering** — fournir à l'IA un contexte structuré (stack, conventions, anti-patterns) avant génération, pour un code qui adopte le "dialecte" du projet plutôt qu'un code générique. *"A good prompt gets you code. Good context gets you the right code."*
+- **Test-Driven Development (TDD)** — reprend le principe (définir le comportement attendu avant l'implémentation), pas le cycle Red/Green/Refactor.
+- **Architecture Decision Records (ADR)** — les décisions comportementales de l'étape Assert sont capturées avec leur justification, puis exportées vers `pr.md` et `doc.md`, créant une piste de décision versionnée aux côtés du code.
+
+### Le workflow SAGE en 4 étapes
+
+1. **Spec — résoudre l'ambiguïté** : l'IA interviewe le développeur avec des questions ciblées avant de rédiger la spec (~5 minutes de Q&A), puis génère `spec.md` comme source unique de vérité.
+2. **Assert — confirmation comportementale** : l'IA produit `behavior.md` avec deux sections obligatoires (Questions ouvertes, Cas de test au format BDD) ; porte d'ambiguïté — les questions doivent être résolues avant la génération de code. Recadre le rôle de l'IA en "reviewer d'exigences" plutôt que générateur : *"Most developers use it as a code generator. SAGE uses it first as a requirements reviewer."*
+3. **Generate — le code satisfait le contrat** : génération à partir du harness + spec + contrat comportemental ; porte dure — refus de générer si des questions ouvertes subsistent ; la revue de code devient pilotée par la spec (checklist contre la spec).
+4. **Export — auto-documentation** : `pr.md` (description de PR prête à coller) et `doc.md` (référence comportementale pour l'équipe, publiable vers Confluence/Notion/Obsidian).
+
+### Le Harness : la couche d'infrastructure
+
+- Mis en place une fois, partagé par l'équipe via le contrôle de version : description de la stack, conventions de nommage, patterns architecturaux à adopter/éviter (ex. projet Android avec Jetpack Compose, MVI).
+- Structure d'artefacts : `.sage/harness.md` + `.sage/features/<nom-fonctionnalité>/{spec.md, behavior.md}`.
+
+### Lecture multi-disciplines des artefacts
+
+- **Développeurs iOS** : réutilisent le même contrat comportemental pour l'implémentation spécifique à la plateforme, sans réunion de spec dupliquée.
+- **Équipes backend** : extraient les scénarios de gestion d'erreurs et les exigences d'API sans deviner le contrat.
+- **QA** : utilise directement les scénarios Given/When/Then comme plans de test.
+- **Product Manager** : lit le journal des questions résolues comme piste d'audit des décisions, sans lire le code.
+
+### Intégrations optionnelles
+
+- **MCP** — récupère la documentation à jour des bibliothèques (évite les usages d'API obsolètes).
+- **Connecteurs Jira/Linear/Asana/Trello** — importe automatiquement titres, descriptions, critères d'acceptation des tickets.
+- **GitHub CLI** — ouvre des PR programmatiquement.
+- **MCP Confluence/Notion/Obsidian** — publie `doc.md` en externe.
+- Compatible avec Claude, Cursor, GitHub Copilot, ChatGPT ou tout IA suivant des instructions — aucune installation requise. Prompts disponibles dans le dépôt du projet.
+
 ## Specs et gestion de projet
 
 Deux modèles valables, selon l'équipe :
@@ -825,4 +877,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Démontre que l'usage informel d'un assistant IA (vibe coding, "prompt and pray") n'équivaut pas à du vrai pair programming, à cause d'un phénomène cognitif — la "vigilance dormante" — qui fait basculer le développeur en mode revue passive ; propose la métaphore SDD du "junior driver" (IA) et du "senior navigator" (humain) pour formaliser la répartition des responsabilités de vérification.
 - **Points positifs** : angle cognitif/psychologique original, absent des autres articles traités (le "pourquoi" humain de l'échec du vibe coding plutôt que ses seuls symptômes techniques) ; métaphore driver/navigator facile à retenir et à enseigner ; complète utilement la section "Pourquoi le Spec-Driven Development" déjà construite à partir d'autres sources.
 - **Points négatifs** : article très majoritairement paywallé — seule l'introduction et un unique titre de section ont pu être récupérés malgré plusieurs tentatives ; impossible de vérifier si l'article détaille des pratiques concrètes au-delà de la métaphore, ou seulement le constat du problème.
+- *(Traité le 2026-07-17)*
+
+### AI Coding Workflow: Harness Engineering, SDD and BDD in Practice
+
+- **Auteur / date** : Gustavo Barbosa, Medium, 15 juin 2026.
+- **Lien** : https://medium.com/@gustavobarbosab/ai-coding-workflow-harness-engineering-sdd-and-bdd-in-practice-bcd8aefb1646
+- **Résumé** : Présente SAGE (Spec, Assert, Generate, Export), un workflow personnel combinant SDD, BDD, Harness Engineering, le principe du TDD et les ADR en 4 étapes, avec des artefacts versionnés (`spec.md`, `behavior.md`, `pr.md`, `doc.md`) lisibles par devs multi-plateformes, QA et PM.
+- **Points positifs** : article intégralement accessible et très concret (structure de fichiers réelle, exemples Android, citations précises) ; combine plusieurs pratiques déjà vues séparément (SDD, BDD, ADR) en un workflow cohérent et actionnable sans outil à installer ; bonne couverture multi-disciplines (iOS, backend, QA, PM) rare dans les articles à dominante mobile.
+- **Points négatifs** : vécu et exemples ancrés dans un seul contexte (développement Android par un ingénieur senior), généralisabilité à d'autres stacks non démontrée ; aucun chiffre de gain autre que l'anecdote personnelle de l'auteur ; le nom "SAGE" recoupe des pratiques déjà nommées ailleurs (SDD, BDD, Harness Engineering) sans revendiquer d'innovation propre au-delà de leur combinaison.
 - *(Traité le 2026-07-17)*
