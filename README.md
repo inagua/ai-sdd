@@ -1,7 +1,6 @@
 ## TODO
 
 - https://medium.com/@evgeni.n.rusev/spec-driven-development-a-practical-guide-for-ai-accelerated-teams-d32f209144e7
-- https://medium.com/@santhoopajayawardhana/spec-driven-development-sdd-with-coding-agents-99a5b22d5465
 - https://medium.com/@visrow/top-10-things-to-master-in-specification-driven-development-sdd-for-the-ai-coding-age-accf6c3257b2
 - https://medium.com/@rajanonly98/spec-driven-development-with-openspec-and-claude-code-c289c4882541
 - https://pub.spillwave.com/unlocking-ai-native-development-spec-driven-development-for-dummies-84e1eb0c25f3
@@ -24,3 +23,4 @@
 
 - Spec-Driven Development: A Practical Guide for AI-Accelerated Teams
 - https://pub.towardsai.net/the-missing-half-of-spec-driven-development-bc3a1eca0fbe
+- https://medium.com/@santhoopajayawardhana/spec-driven-development-sdd-with-coding-agents-99a5b22d5465
