@@ -50,7 +50,6 @@ Articles déjà lus et intégrés dans `sdd.md` (voir section DONE), mais dont l
 - Spec-Driven Development in Open Source: A Different Dynamic Than in a Company — https://levelup.gitconnected.com/spec-driven-development-in-open-source-a-different-dynamic-than-in-a-company-a6fae3c46555 (détail de l'exemple chiffré et autres illustrations non récupérés)
 - SDD and Automated Documentation Generation: When the Spec Becomes the Source of Truth — https://levelup.gitconnected.com/sdd-and-automated-documentation-generation-when-the-spec-becomes-the-source-of-truth-290c380daaac (limites de l'approche signalées par l'auteur non récupérées)
 - The Evolution of Spec-Driven Development: Architectures, Methodologies, and Frameworks in AI-Assisted Engineering — https://medium.com/@enrico.papalini/the-evolution-of-spec-driven-development-c3b5efebb69a (seul le résumé/abstract récupéré sur 34 min de contenu annoncé)
-- Next Trends in the Evolution of Spec-Driven Development — https://medium.com/@enrico.papalini/next-trends-in-the-evolution-of-spec-driven-development-2c2c6a89c56f (seules l'introduction et l'argument central récupérés)
 
 
 ### FAILED

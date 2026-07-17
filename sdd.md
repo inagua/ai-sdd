@@ -26,7 +26,8 @@
 20. [Au-delà du code](#au-delà-du-code)
 21. [Par où commencer](#par-où-commencer)
 22. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
-23. [Sources](#sources)
+23. [Glossaire](#glossaire)
+24. [Sources](#sources)
 
 ## Timeline
 
@@ -185,6 +186,40 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Atouts revendiqués : fonctionnement cross-plateforme, absence de lock-in vendor (pas de dépendance à un fournisseur de LLM ou d'IDE unique).
 - Limite signalée : complexité accrue, moins adaptée aux petites équipes qu'aux organisations pouvant absorber l'orchestration multi-agents.
 
+### Superpowers (Jesse Vincent / Prime Radiant)
+- Présenté par Papalini (juin 2026) comme le "poids lourd méthodologique" de l'écosystème SDD à mi-2026 : plus de 219 000 étoiles GitHub.
+- Méthodologie professionnelle en 7 phases : **Socratic Brainstorming → Isolated Git Worktrees → Detailed Planning → Subagent-Driven Development → Test-Driven Development (TDD) → Systematic Code Review → Branch Completion**.
+- Combat le "context rot" via le **Subagent-Driven Development** : un sous-agent neuf est dépêché avec un contexte isolé et propre pour chaque micro-tâche (module "smallest-agent" + Git worktrees).
+- TDD appliqué en cycle strict **RED-GREEN-REFACTOR**, jusqu'à auto-supprimer le code écrit avant qu'un test en échec n'ait été établi.
+- Aide cognitive intégrée : `private-journal-mcp`, un serveur MCP léger offrant à l'IA un espace de journalisation privé pour résoudre des contraintes architecturales complexes avant de produire le code final.
+
+### Don Cheli (doncheli/don-cheli-sdd)
+- Présenté comme la référence pour les environnements d'entreprise régulés et à haute exigence de sécurité.
+- Plus de 88 commandes, 51 compétences (skills), support de 15 modèles de raisonnement distincts.
+- Traite le TDD non comme une suggestion mais comme une "loi de fer incontournable".
+- Différenciateur principal : **6 portes de qualité strictes** obligatoires avant fusion dans le projet principal, incluant un audit de sécurité OWASP Top 10 intégré.
+- Pratique de **"débat multi-rôles adversarial"** : force des sous-agents PM, Architecte et QA à critiquer le plan avant validation.
+- 4 modèles d'estimation d'effort distincts (dont COCOMO et Planning Poker AI) pour prédire la portée d'une fonctionnalité avant le codage.
+
+### MUSUBIX (nahisaho/MUSUBIX)
+- Positionné comme la "frontière neuro-symbolique" du SDD : combine la puissance générative d'un LLM avec un graphe de connaissances (Knowledge Graph) stocké dans `.knowledge/` pour appliquer une **"gouvernance constitutionnelle"**.
+- Avant que le moteur neuronal ne produise la moindre syntaxe fonctionnelle, le code est évalué contre des contraintes symboliques via un moteur d'inférence OWL 2 RL et un `ConsistencyValidator` (vérification d'appartenance à des classes disjointes, dépendances circulaires).
+- Chaîne de traçabilité complète depuis des exigences en langage naturel au format EARS jusqu'au code, preuve de théorème formelle via Lean, scans de sécurité automatisés équivalents à CodeQL.
+
+### cc-sdd (gotalab/cc-sdd)
+- Extrémité légère et hautement adaptable du spectre : harnais SDD minimaliste transformant des spécifications approuvées en implémentations autonomes de longue durée, sur plusieurs IDE (Claude Code, Cursor, Windsurf, Copilot...).
+- Commandes de style Kiro guidant un workflow structuré **requirements → design → tasks**.
+- Fonctionnalité phare : `/kiro-discovery`, point d'entrée dédié qui évalue les demandes entrantes, affine le périmètre, et rédige `brief.md` et `roadmap.md` — permet de mettre en pause, reprendre et transmettre des branches de fonctionnalités complexes sans perdre le contexte historique.
+- Outil compagnon `skillport` (même éditeur, gotalab) : permet de packager des compétences SDD personnalisées et de les servir de façon universelle via CLI ou MCP.
+
+### sdd-skill : confirmation croisée (Papalini)
+- Le "10-Point Summary Template" et le pilotage en langage naturel déjà documentés dans la section "Outils du terrain" plus bas sont confirmés indépendamment par Papalini (juin 2026), qui décrit sdd-skill comme inversant l'Agile traditionnel en transformant les spécifications en jeux de fonctionnalités directement exécutables et suivies, avec un tableau de bord de statut hybride cartographiant les fonctionnalités de "Specified" à "Complete".
+
+### JDS (Josip Musa)
+- Adaptation de **Superpowers** taillée spécifiquement pour GitHub Copilot — apporte une discipline méthodologique à des environnements souvent sujets à une dérive conversationnelle non contrainte.
+- Impose un pipeline strict **think → plan → execute**.
+- Exploite les dépendances de tâches SQL natives de Copilot, impose des revues **"rubber duck"** obligatoires (l'agent doit expliquer sa logique d'implémentation étape par étape à un pair virtuel), et fournit un visualiseur de graphe de tâches en direct pour cartographier les chemins d'exécution parallèles et les workflows de sous-agents.
+
 ### SAGE (Gustavo Barbosa)
 - Workflow personnel (pas un outil packagé/installable) combinant SDD, BDD, Harness Engineering, le principe du TDD et les ADR, en 4 étapes : Spec → Assert → Generate → Export.
 - Artefacts versionnés dans `.sage/` : `harness.md` (contexte projet partagé) et, par fonctionnalité, `spec.md` + `behavior.md`, exportés vers `pr.md`/`doc.md`.
@@ -237,6 +272,11 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
 | `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
 | Moteur de sync Specs↔PM | Pattern (Kishan) | Intégration outillage (Jira/ADO), pas un framework d'écriture de spec | Agnostique | Trigger repo→PM / PM→repo + dry-run PR | Organisations à forte exigence d'audit/traçabilité déjà équipées de Jira/ADO |
+| Superpowers | Jesse Vincent / Prime Radiant | Généraliste, orchestration de sous-agents | Agnostique (219k+ ⭐ GitHub) | Socratic Brainstorming → Worktrees isolés → Planning → Subagent-Driven Dev → TDD → Code Review → Branch Completion | Équipes à haute vélocité cherchant des itérations parallélisées |
+| Don Cheli | doncheli (communauté) | Généraliste, entreprise régulée/haute sécurité | 15 modèles de raisonnement, 88+ commandes | 6 portes de qualité strictes (OWASP incl.) | Entreprises fortement régulées avec builds complexes |
+| MUSUBIX | nahisaho (communauté) | Neuro-symbolique (LLM + Knowledge Graph) | Agnostique | Vérification par contraintes symboliques (OWL 2 RL) avant génération | Systèmes critiques pour la sécurité et réseaux mission-critique |
+| cc-sdd | gotalab | Généraliste, minimaliste, multi-IDE | Claude Code, Cursor, Windsurf, Copilot... | `/kiro-discovery` → requirements → design → tasks | Équipes distribuées utilisant des outils IA hétérogènes |
+| JDS | Josip Musa | Généraliste, adaptation de Superpowers | GitHub Copilot | think → plan → execute | Environnements de travail GitHub Copilot |
 
 ## Gouvernance
 
@@ -320,7 +360,6 @@ Article de suivi du précédent (Papalini), qui constate une maturation rapide d
 - Solution proposée : **externaliser la mémoire** dans des spécifications durables, lisibles par machine, orientées comportement, qui fonctionnent comme des **contrats exécutables** — plutôt que de compter sur la mémoire conversationnelle du modèle.
 - Métaphore retenue pour l'IA : un **"literal-minded pair programmer"** — un collaborateur très capable, mais dont la fiabilité est strictement bornée par la précision de l'intention qu'on lui fournit (recoupe la métaphore "junior driver / senior navigator" déjà rencontrée chez Wasowski).
 - Constat sur la maturité du débat : on ne débat plus de *si* écrire des specs avant de coder, mais d'une véritable **"course architecturale"** entre approches concurrentes pour construire de meilleurs systèmes de spec — la question a basculé du principe vers l'implémentation.
-- *(Article "Member-only story" quasi intégralement paywallé — seuls l'introduction et l'argument central ont pu être récupérés malgré plusieurs tentatives ; le détail des "next trends" annoncés par le titre, les frameworks nommés dans la "course architecturale" et les approches d'"orchestration agentique" du sous-titre restent inaccessibles.)*
 
 - Le goulot d'étranglement n'est plus l'écriture du code (l'IA le fait bien avec un prompt bien défini), mais **comprendre quoi construire** et **donner le bon contexte à l'IA**.
 - Fonctionne pour le prototypage rapide ("vibe-coding") mais pas pour du logiciel de production qui évolue dans le temps, avec plusieurs auteurs et des besoins qui changent chaque semaine.
@@ -338,6 +377,20 @@ Article de suivi du précédent (Papalini), qui constate une maturation rapide d
 - Avec une spec, l'IA dispose de la vue complète : **Goals**, **Non-goals**, **Constraints**, **Acceptance criteria** — elle ne devine plus les limites, elle les lit.
 - Simplifie la reprise de tâches par un tiers (junior, autre équipe, IA) : "c'est dans /specs/reporting.md, prends-le en main."
 - Formule qui recoupe l'idée de "spec comme document de gouvernance" : *"raw speed without precision is not an asset; it is a liability"* — sans méthodologie disciplinée pour communiquer les exigences à l'agent, le cycle prompt → sortie → correction d'erreurs → répétition se dégrade à mesure que la complexité augmente (Chandrayan).
+
+### Les cinq macro-tendances de mi-2026 (Papalini)
+
+Suite directe de la sous-section précédente, une fois le PDF intégral de l'article "Next Trends in the Evolution of Spec-Driven Development" (Papalini, 7 juin 2026) fourni par l'utilisateur — la limitation de paywall précédemment signalée est résolue. L'auteur y décrit une transition de la génération de code linéaire et heuristique vers un développement agentique multi-dimensionnel, constitutionnel et neuro-symbolique, structurée en cinq tendances :
+
+1. **De la "prose comme artefact" à la "donnée structurée comme source de vérité" (le paradigme de la projection)** : inversion architecturale — les fichiers Markdown écrits à la main (`DECISIONS.md`, `KNOWLEDGE.md`) cessent d'être la source de vérité primaire dans les frameworks avancés ; la source de référence devient un magasin de mémoire et de décisions centralisé et durable, et les fichiers Markdown sur disque ne sont plus que des **projections éphémères en lecture seule** générées à partir de ce magasin. Permet requêtage profond, dédoublonnage automatisé et pondération de pertinence par décroissance temporelle, au niveau de traçabilité attendu des systèmes d'entreprise.
+2. **Intake pré-spec et routage d'intention** : avant qu'une seule ligne de spécification formelle ne soit écrite, une phase de **"Discovery"** ingère des données non structurées (fils Slack, transcriptions de réunions, tickets JIRA bruts) via des routines spécialisées (ex. `/kiro-discovery`, distillation "bmad-spec") et les distille en un **"noyau d'intention"** standardisé à cinq champs (*Problem, Capabilities, Constraints, Non-goals, Success signal*) — alimente directement la génération de spec en aval, prévenant la dérive de périmètre et les suppositions non énoncées avant qu'elles n'atteignent une porte de qualité.
+3. **Orchestration "Mission Control" et délégation à des sous-agents** : le paradigme "un seul prompt fait tout" est mort. Les architectures SDD modernes reposent sur un modèle d'orchestrateur parent ("Mission Control") qui coordonne des sous-agents spécialistes (recherche, implémentation, vérification, revue de code, chacun indépendamment) plutôt que de tout exécuter dans une seule fenêtre de contexte massive — en dépêchant un sous-agent neuf à contexte isolé et propre pour chaque tâche, les frameworks éliminent le "context rot" et accélèrent nettement la vitesse de développement.
+4. **Durcissement de la transmission via des "contrats de fichiers scellés"** : la couche de traduction produit/design/ingénierie, historiquement source majeure de friction, est scellée par un contrat à deux piliers dans les workspaces frontend : `DESIGN.md` (tokens visuels, systèmes de thème) et `EXPERIENCE.md` (flux, états interactifs, accessibilité, comportement) — le document comportemental référence les tokens de design via une syntaxe explicite (ex. `{path.to.token}`), garantissant que l'agent d'implémentation traduit l'intention visuelle en code fonctionnel avec une fidélité absolue.
+5. **Hygiène des paquets/dépendances et audit des artefacts non gérés** : à mesure que les agents gagnent en autonomie, il faut les empêcher d'importer silencieusement des dépendances tierces non épinglées, non revues ou malveillantes. De nouvelles commandes ré-indexent les fichiers sur disque vers leur paquet source d'origine, font échouer la build CI ("fail-closed") en cas de paquets de marketplace non épinglés, et auditent les répertoires pour signaler tout script ou compétence non géré n'ayant pas suivi le processus d'installation formel via registre.
+
+Conclusion de l'auteur — une **"échelle de maturité"** : du simple pilotage de prompt par Markdown (le `CLAUDE.md` originel), aux spécifications vivantes, jusqu'aux harnais de vérification formels, neuro-symboliques et pilotés par sous-agents ; l'objectif étant de capturer la vitesse "10x" de l'IA sans sacrifier la qualité, la sécurité ou la stabilité du code. *(L'article se présente comme une version condensée d'un livre de l'auteur, "Non-Deterministic Spec-Driven Development: Enterprise Edition" — livre lui-même non consulté, seul cet article condensé l'a été.)*
+
+Les nouveaux frameworks nommés dans la "course architecturale" évoquée plus haut (Superpowers, Don Cheli, MUSUBIX, cc-sdd, JDS) sont détaillés dans la section [Frameworks](#frameworks) ci-dessous, avec le tableau comparatif mis à jour.
 
 ### Vigilance dormante : le vrai coût cognitif du vibe coding
 
@@ -1047,6 +1100,37 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 
 ---
 
+## Glossaire
+
+Section créée lors du traitement des articles AgentSpec (Uriel) et Next Trends (Papalini) — première passe, à compléter au fil des prochains articles traités (voir CLAUDE.md, "Section Glossaire").
+
+- **ADR (Architecture Decision Record)** : document court capturant une décision d'architecture, son contexte et ses conséquences ; utilisé par SAGE aux côtés du SDD/BDD.
+- **BDD (Behavior-Driven Development)** : pratique de développement pilotée par le comportement (scénarios Given/When/Then), combinée au SDD dans SAGE.
+- **CI/CD (Continuous Integration / Continuous Delivery, intégration/livraison continue)** : chaîne d'automatisation de build/test/déploiement ; sert de porte de qualité dans les runbooks de transition SDD et dans les 6 portes de qualité de Don Cheli.
+- **Constitution** : fichier Markdown de règles immuables appliqué à chaque changement/session par un agent IA ; concept central de GitHub Spec-Kit, repris de façon indépendante dans le pattern "Constitution + specs par fonctionnalité".
+- **Context rot** : dégradation progressive de la mémoire conversationnelle d'un LLM au fil d'une session non contrainte — de petites hallucinations s'accumulent jusqu'à faire contredire à l'IA ses propres décisions architecturales antérieures (terme forgé par Papalini).
+- **EARS (Easy Approach to Requirements Syntax)** : format d'écriture de critères d'acceptation quasi standard de facto (ex. `WHEN [condition] THEN the system SHALL [comportement]`), utilisé par Kiro et par MUSUBIX pour la traçabilité exigences → code.
+- **Fail-closed** : stratégie de sécurité par défaut qui bloque (fait échouer) un build ou un processus en cas de doute plutôt que de le laisser passer — appliquée à l'hygiène des paquets/dépendances (tendance 5, Papalini).
+- **Intent kernel (noyau d'intention)** : structure standardisée à cinq champs (Problem, Capabilities, Constraints, Non-goals, Success signal) produite par une phase de "Discovery" pré-spec, qui distille des données non structurées avant génération de spec (tendance 2, Papalini).
+- **KB (Knowledge Base, base de connaissances)** : ensemble de domaines de connaissance métier consultés par les agents spécialisés d'un framework SDD (ex. 23-24 domaines dans AgentSpec : dbt, Spark, Airflow, lakehouse, cloud...).
+- **Literal-minded pair programmer** : métaphore de Papalini pour l'IA en SDD — un collaborateur très capable, mais dont la fiabilité est strictement bornée par la précision de l'intention qu'on lui fournit.
+- **MCP (Model Context Protocol)** : protocole standard permettant à un agent IA de se connecter à des sources de contexte ou outils externes (ex. Context7 MCP pour étendre AgentSpec, private-journal-mcp pour Superpowers, Tessl doublant de serveur MCP).
+- **Mission Control** : modèle d'orchestration où un agent parent coordonne des sous-agents spécialistes (recherche, implémentation, vérification, revue) plutôt que de tout exécuter dans une seule fenêtre de contexte (tendance 3, Papalini).
+- **MDD (Model-Driven Development)** : approche antérieure au SDD générant du code depuis des modèles formels ; comparée au SDD par Wasowski pour ses échecs historiques (complexité, rigidité des outils).
+- **OWASP Top 10** : liste de référence des dix risques de sécurité applicative les plus critiques ; utilisée comme porte de qualité obligatoire par Don Cheli.
+- **OWL 2 RL (Web Ontology Language 2, profil RL)** : langage/moteur d'inférence pour raisonnement logique sur ontologies, utilisé par MUSUBIX pour valider le code contre des contraintes symboliques avant génération.
+- **PM / PO (Product Manager / Product Owner)** : rôles de définition et priorisation du produit ; voir section Rôles & Responsabilités.
+- **Prompt and pray** : expression désignant le vibe coding sans vérification systématique ni exigences structurées (Wasowski).
+- **RED-GREEN-REFACTOR** : cycle strict de TDD (écrire un test qui échoue → le faire passer → refactoriser) ; appliqué de façon stricte par Superpowers, qui va jusqu'à auto-supprimer le code écrit avant l'établissement d'un test en échec.
+- **SDD (Spec-Driven Development, développement piloté par les spécifications)** : approche de développement logiciel où une spécification structurée, lisible par l'humain et la machine, précède et gouverne la génération de code par un agent IA — sujet central de ce document.
+- **SDLC (Software Development Life Cycle, cycle de vie du développement logiciel)** : ensemble des phases d'un projet logiciel (conception, développement, test, déploiement...) ; bmad-method sépare explicitement les rôles du SDLC entre agents.
+- **Spec-anchored / spec-first / spec-as-source** : trois niveaux d'engagement du SDD selon la typologie de Böckeler — la spec comme simple ancrage, comme point de départ, ou comme unique source de vérité générant le code.
+- **TDD (Test-Driven Development)** : pratique consistant à écrire les tests avant le code ; traitée comme "loi de fer incontournable" par Don Cheli et appliquée en cycle strict par Superpowers.
+- **Translation loss** : perte de sens cumulative entre besoin métier et code lorsqu'aucun artefact partagé (la spec) ne sert de pont — concept de Microsoft (Apoorv Gupta).
+- **Vibe coding** : pratique consistant à générer du code par prompts conversationnels informels, sans spécification structurée ni vérification systématique — popularisée comme terme en février 2025, déclarée "morte" par Papalini pour un usage à grande échelle.
+
+---
+
 ## Sources
 
 ### Spec-Driven Development: A Practical Guide for AI-Accelerated Teams
@@ -1215,10 +1299,10 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 
 - **Auteur / date** : Enrico Papalini, Medium, 7 juin 2026 (sous-titre : "The Maturation of Spec-Driven Development in the Era of Agentic Orchestration").
 - **Lien** : https://medium.com/@enrico.papalini/next-trends-in-the-evolution-of-spec-driven-development-2c2c6a89c56f
-- **Résumé** : Suite de l'article précédent du même auteur ; annonce que "vibe coding is over", prolonge le concept de "context rot" (petites hallucinations s'accumulant dans la mémoire conversationnelle jusqu'à contredire les décisions architecturales antérieures) et propose d'externaliser la mémoire dans des specs-contrats exécutables ; note que le débat a basculé du principe ("faut-il des specs ?") vers une "course architecturale" entre implémentations concurrentes.
-- **Points positifs** : bonne synthèse de maturation du champ en quelques semaines ; métaphore utile ("literal-minded pair programmer") qui recoupe et renforce le "junior driver / senior navigator" de Wasowski par une formulation indépendante.
-- **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seuls l'introduction et l'argument central ont pu être récupérés malgré plusieurs tentatives ; le contenu annoncé par le titre ("next trends") et le sous-titre ("agentic orchestration") n'a pas pu être vérifié, aucun framework nommé n'a pu être identifié.
-- *(Traité le 2026-07-17)*
+- **Résumé** : Suite de l'article précédent du même auteur ; annonce que "vibe coding is over", prolonge le concept de "context rot" et propose d'externaliser la mémoire dans des specs-contrats exécutables ; note que le débat a basculé du principe ("faut-il des specs ?") vers une "course architecturale" entre implémentations concurrentes. Détaille cinq macro-tendances de mi-2026 (projection Markdown/source de vérité centralisée, intake pré-spec et routage d'intention, orchestration "Mission Control" et sous-agents, contrats de fichiers scellés design/expérience, hygiène des paquets/dépendances) et présente sept frameworks de nouvelle génération (Superpowers, Don Cheli, MUSUBIX, cc-sdd, sdd-skill, JDS, plus une matrice comparative).
+- **Points positifs** : bonne synthèse de maturation du champ en quelques semaines ; métaphore utile ("literal-minded pair programmer") qui recoupe et renforce le "junior driver / senior navigator" de Wasowski par une formulation indépendante ; panorama dense et concret de frameworks de nouvelle génération, avec une matrice comparative à quatre dimensions (philosophie, modèle de vérification, différenciateur, cas d'usage idéal).
+- **Points négatifs** : les chiffres avancés pour certains frameworks (ex. 219 000 étoiles GitHub pour Superpowers, 88+ commandes pour Don Cheli) n'ont pas pu être vérifiés indépendamment auprès des dépôts sources ; l'article reste une présentation condensée et promotionnelle (renvoie vers le livre de l'auteur) plutôt qu'une évaluation critique indépendante des frameworks cités.
+- *(Traité le 2026-07-17, complété le 2026-07-18 via PDF intégral fourni par l'utilisateur, archivé dans `inputs/done/`)*
 
 ### Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl
 
