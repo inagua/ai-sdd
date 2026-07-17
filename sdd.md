@@ -8,24 +8,25 @@
 2. [Actors](#actors)
 3. [Rôles & Responsabilités](#rôles--responsabilités)
 4. [Frameworks](#frameworks)
-5. [Pourquoi le Spec-Driven Development](#pourquoi-le-spec-driven-development)
-6. [Ce qu'est réellement une spec](#ce-quest-réellement-une-spec)
-7. [Ce qui va dans une spec (et ce qui n'y va pas)](#ce-qui-va-dans-une-spec-et-ce-qui-ny-va-pas)
-8. [Ce qui fait une bonne spec](#ce-qui-fait-une-bonne-spec)
-9. [Les 10 piliers du SDD à l'ère du codage par IA](#les-10-piliers-du-sdd-à-lère-du-codage-par-ia)
-10. [Un modèle en couches : Constitution et specs par fonctionnalité](#un-modèle-en-couches--constitution-et-specs-par-fonctionnalité)
-11. [Spec-first API : le cas OpenSpec + Claude Code](#spec-first-api--le-cas-openspec--claude-code)
-12. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
-13. [AgentSpec : le SDD appliqué à l'ingénierie de données](#agentspec--le-sdd-appliqué-à-lingénierie-de-données)
-14. [SAGE : combiner SDD, BDD et Harness Engineering](#sage--combiner-sdd-bdd-et-harness-engineering)
-15. [AI-DLC : le cycle de vie de développement piloté par l'IA (AWS)](#ai-dlc--le-cycle-de-vie-de-développement-piloté-par-lia-aws)
-16. [Specs et gestion de projet](#specs-et-gestion-de-projet)
-17. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
-18. [Mise en pratique](#mise-en-pratique)
-19. [Au-delà du code](#au-delà-du-code)
-20. [Par où commencer](#par-où-commencer)
-21. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
-22. [Sources](#sources)
+5. [Gouvernance](#gouvernance)
+6. [Pourquoi le Spec-Driven Development](#pourquoi-le-spec-driven-development)
+7. [Ce qu'est réellement une spec](#ce-quest-réellement-une-spec)
+8. [Ce qui va dans une spec (et ce qui n'y va pas)](#ce-qui-va-dans-une-spec-et-ce-qui-ny-va-pas)
+9. [Ce qui fait une bonne spec](#ce-qui-fait-une-bonne-spec)
+10. [Les 10 piliers du SDD à l'ère du codage par IA](#les-10-piliers-du-sdd-à-lère-du-codage-par-ia)
+11. [Un modèle en couches : Constitution et specs par fonctionnalité](#un-modèle-en-couches--constitution-et-specs-par-fonctionnalité)
+12. [Spec-first API : le cas OpenSpec + Claude Code](#spec-first-api--le-cas-openspec--claude-code)
+13. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
+14. [AgentSpec : le SDD appliqué à l'ingénierie de données](#agentspec--le-sdd-appliqué-à-lingénierie-de-données)
+15. [SAGE : combiner SDD, BDD et Harness Engineering](#sage--combiner-sdd-bdd-et-harness-engineering)
+16. [AI-DLC : le cycle de vie de développement piloté par l'IA (AWS)](#ai-dlc--le-cycle-de-vie-de-développement-piloté-par-lia-aws)
+17. [Specs et gestion de projet](#specs-et-gestion-de-projet)
+18. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
+19. [Mise en pratique](#mise-en-pratique)
+20. [Au-delà du code](#au-delà-du-code)
+21. [Par où commencer](#par-où-commencer)
+22. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
+23. [Sources](#sources)
 
 ## Timeline
 
@@ -189,6 +190,48 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
 | `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
 | Moteur de sync Specs↔PM | Pattern (Kishan) | Intégration outillage (Jira/ADO), pas un framework d'écriture de spec | Agnostique | Trigger repo→PM / PM→repo + dry-run PR | Organisations à forte exigence d'audit/traçabilité déjà équipées de Jira/ADO |
+
+## Gouvernance
+
+Le SDD n'est pas qu'une pratique individuelle de développeur : dès qu'il dépasse l'échelle d'une personne ou d'une équipe, il touche directement à la gouvernance de projet — architecture, testing, release, sécurité, infrastructure, conformité. Cette section rassemble transversalement ce que les articles traités disent (parfois implicitement) sur cette dimension, en renvoyant vers le détail déjà présent ailleurs dans le document plutôt que de le dupliquer.
+
+### Architecture
+- La **Constitution** (pattern Santhoopa Jayawardhana, cf. section "Un modèle en couches") joue le rôle d'un artefact de gouvernance amont : mission, tech-stack et roadmap sont fixés une fois pour l'ensemble du projet, avant que la moindre spec de fonctionnalité soit écrite — un mécanisme de gouvernance architecturale léger, sans comité ni process formel.
+- Le mode "Plan/Architect" (Visrow, cf. section "Les 10 piliers") introduit un point de contrôle humain obligatoire avant génération de code : l'IA propose une approche technique, un humain la relit pour les défauts architecturaux et l'alignement avec la tech stack — un gate de gouvernance intégré au workflow plutôt qu'un comité d'architecture séparé.
+- AgentSpec impose la production systématique d'**Architecture Decision Records (ADR)** en phase DESIGN (Uriel), rendant traçable toute décision structurante — une pratique de gouvernance architecturale qui pourrait se généraliser au-delà du contexte data.
+
+### Testing / Qualité
+- Les **Acceptance Criteria** structurés dès la spec permettent un contrôle qualité formalisable à trois moments du cycle : pré-implémentation (revue de spec), mid-implémentation (test contre les AC), post-implémentation (scan par un agent "Cleanup") — le modèle "Quality Gates" de Visrow (cf. section "Rôles & Responsabilités", QA/Testeur).
+- SAGE (Barbosa) rend le contrat de comportement (`behavior.md`, scénarios Given/When/Then) directement exécutable comme plan de test, réduisant le risque de dérive entre ce qui est spécifié et ce qui est testé.
+- Risque de gouvernance identifié en creux : sans AC testables dès la spec, la qualité reste déléguée à la seule bonne volonté du développeur — le SDD ne garantit rien tant qu'il n'est pas adossé à un gate CI/CD qui vérifie réellement la conformité aux AC.
+
+### Release / Déploiement
+- Le runbook de transition de Wasowski (cf. section "Adopter le SDD en équipe") place explicitement la mise en place de **portes de qualité CI/CD** parmi les artefacts nécessaires à une adoption du SDD sans perte de vélocité — le release management devient un point de passage obligé de la gouvernance SDD, pas un sujet périphérique.
+- Le moteur de synchronisation specs ↔ outils PM (Kishan) propose une **prévisualisation en dry-run dans la PR** avant tout merge — un principe transposable à la gouvernance de release en général : ne jamais laisser une divergence spec/implémentation franchir la porte de production sans visibilité préalable.
+- Dans AI-DLC (AWS), la phase **Operations** confie explicitement à l'IA la gestion de l'infrastructure as code et des déploiements, sous supervision d'équipe — un déplacement du centre de gravité de la gouvernance release vers la relecture humaine de propositions IA plutôt que vers l'exécution manuelle.
+
+### Sécurité
+- Le mode Plan/Architect (Visrow) intègre explicitement la **relecture des risques de sécurité** comme étape du gate pré-génération de code — la sécurité n'est pas un audit a posteriori mais une case à cocher du workflow SDD lui-même.
+- L'écosystème SDD-Skill mentionne un **Agent Skill Viewer**, outil dédié à l'évaluation de sécurité des compétences d'agent installées (Spillwave Solutions) — signe qu'à mesure que les agents gagnent en autonomie, la chaîne d'approvisionnement des compétences/plugins devient elle-même une surface de gouvernance sécurité.
+- Le moteur de synchronisation Specs↔PM (Kishan) applique une règle de sécurité structurelle : **contenu et état sont strictement séparés**, chaque trigger ne pouvant écrire que dans son propre domaine d'autorité — un principe de moindre privilège appliqué à l'intégration outillage, qui prévient les écrasements accidentels de données.
+- Risque de gouvernance spécifique aux agents IA (Wasowski, cf. section "Ce qu'est réellement une spec") : traiter les fichiers d'instructions (`CLAUDE.md`, `AGENTS.md`...) comme de la configuration fiable est une erreur de posture sécurité — ce ne sont que des chaînes de texte injectées au prompt, sans garantie d'application, qui peuvent être ignorées par le modèle ou gonflées par génération automatique sans revue humaine.
+
+### Infrastructure
+- Le rôle DevOps/Ingénieur Plateforme (cf. section "Rôles & Responsabilités") émerge directement du besoin de gouvernance outillage : construire et maintenir le moteur de synchronisation bidirectionnel (triggers repo→PM, endpoint webhook PM→repo), gérer les credentials des deux côtés et leur rotation/révocation (Kishan).
+- AgentSpec dédie une catégorie entière d'agents à l'infrastructure (Terraform, Airflow, lakehouse) au sein de ses 58 agents spécialisés — la gouvernance infrastructure devient un domaine de compétence agent à part entière, documenté et versionné comme le reste de la base de connaissance (Uriel).
+- Dans AI-DLC, la phase Operations traite l'infrastructure as code comme un livrable géré par l'IA au même titre que le code applicatif, avec le même principe de supervision humaine que les phases Inception/Construction (AI-DLC / AWS).
+
+### Conformité et traçabilité
+- Le rôle Auditeur/Fonction conformité (cf. section "Rôles & Responsabilités") est directement dépendant de la qualité de la synchronisation specs ↔ outils PM : quand elle fonctionne, la piste d'audit exigence → commit devient "une requête plutôt qu'une chasse au trésor" (Kishan).
+- Règle de gouvernance documentaire explicite : **jamais de suppression silencieuse** d'un item côté PM — transition vers un statut `Removed`/`Won't Do` avec historique conservé, une vraie suppression nécessitant un champ `deleted: true` explicite en frontmatter, visible en diff de PR, avec approbation humaine (Kishan).
+- Pour les organisations à forte exigence réglementaire (reporting, audit, compliance), aucun des patterns "légers" (Constitution + couches, dossier `/tasks`) ne remplace un outil PM établi type Jira/ADO — ils le complètent (Rusev, Kishan).
+
+### Tension gouvernance vs vélocité
+- Un piège de gouvernance documenté explicitement par Wasowski (cf. section "Adopter le SDD en équipe") : le regard scrutateur de la direction pendant la période de transition peut lui-même aggraver la baisse de vélocité que la gouvernance cherche à éviter — surveiller sans étouffer est un exercice d'équilibre, pas un simple ajout de reporting.
+- D'où l'insistance sur une évaluation de maturité/disponibilité de l'équipe ("readiness assessment") et un programme pilote avant tout déploiement à grande échelle, plutôt qu'un mandat descendant imposé d'un coup (Wasowski).
+
+### Synthèse
+La gouvernance du SDD ne repose aujourd'hui sur aucun cadre unifié : elle est assemblée article par article, pattern par pattern (Constitution pour l'architecture, Quality Gates pour le testing, moteur de sync pour l'audit, règles de moindre privilège pour la sécurité). Le fil conducteur commun est que **la spec versionnée en devient le point de convergence** — le même artefact Markdown sert simultanément de contrat produit, de trace d'audit, de déclencheur de synchronisation outillage et de garde-fou pré-génération de code. C'est une force (un seul artefact à gouverner) autant qu'un risque : si cet artefact devient peu fiable — bloat, absence d'AC testables, absence de gate CI/CD — toute la chaîne de gouvernance qui en dépend se fragilise avec lui.
 
 ## Pourquoi le Spec-Driven Development
 

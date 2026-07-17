@@ -10,26 +10,32 @@ A chaque lancement :
 
 1. Selectionne la premiere URL de la section TODO dans README.md
 2. Lit et analyse l'article
-3. Intègre le au résumé existant dans sdd.md de manière a construire une présentation exhaustive, voire un cours : la table des matières doit rester consistante
-4. Déplace l'url dans la partie DONE du README.md - si il n'a pas été possible de récupérer l'article, le déplacer dans une section BLOCKED.
+3. Intègre le au résumé existant dans sdd.md de manière à construire une présentation exhaustive, voire un cours : la structure doit rester consistante
+4. Si la récupération de l'article s'est bien passée, déplace l'url dans la partie DONE du README.md. Si la récupération a échouée, déplacer l'URL dans une section FAILED.
 5. Intégrer les modifications de la section suivante sur la structure du document
 5. Commit les modifications
 
 
-## Rôles
+## Section Rôles
 
 Ajouter une section Rôles & Responsabilités.
 
 A la lecture d'un article, créer, voire compléter, une sous section par rôle d'un projet informatique, y compris les rôles agiles, et indiquer quel est l'impact du SDD pour chaque rôle.
 
 
-## Framework
+## Section Frameworks
 
 Ajouter une section Frameworks.
 
 A la lecture d'un article, créer, voire compléter, une sous section par framework de SDD abordé dans l'article.
 
 Une sous section finale est mise à jour si besoin : un tableau comparatif des frameworks.
+
+
+## Section Gouvernance
+
+Ajouter une section Gouvernance qui aborde la problématique du SDD dans le cadre de la gouvernance de projets informatiques.
+Cela implique notamment la relation avec les différents responsabilités : architecture, testing, release, sécurité, infrastructure...
 
 
 ## Structure

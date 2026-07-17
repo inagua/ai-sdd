@@ -1,4 +1,11 @@
-## TODO
+# Génération incrémentale d'une présentation ou d'un cours
+
+Projet visant la génération incrémental d'une présentation sur un sujet, basée sur la lecture successive d'article référencés.
+
+
+## Specification Driven Développement
+
+### TODO
 
 - https://medium.com/predict/spec-driven-development-with-ai-coding-agents-the-definitive-guide-453fba1baf39
 - https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50
@@ -8,7 +15,8 @@
 - https://medium.com/@enrico.papalini/the-evolution-of-spec-driven-development-c3b5efebb69a
 - https://medium.com/@enrico.papalini/next-trends-in-the-evolution-of-spec-driven-development-2c2c6a89c56f
 
-## DONE
+
+### DONE
 
 - Spec-Driven Development: A Practical Guide for AI-Accelerated Teams
 - https://pub.towardsai.net/the-missing-half-of-spec-driven-development-bc3a1eca0fbe
@@ -22,3 +30,6 @@
 - https://medium.com/@gustavobarbosab/ai-coding-workflow-harness-engineering-sdd-and-bdd-in-practice-bcd8aefb1646
 - https://medium.com/@wasowski.jarek/6-ai-spec-formats-2-families-1-uncomfortable-truth-efb10bd5cb9b
 - https://dhavalthakur.medium.com/what-is-the-ai-driven-development-life-cycle-ai-dlc-fe14b1fe4c61
+
+
+### FAILED
