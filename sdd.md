@@ -72,6 +72,7 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 - Doit signaler les conflits spec/besoin comme "Risk & Open Question" plutôt que de deviner silencieusement (Rusev).
 - Rôle redéfini comme "senior navigator" face à l'IA "junior driver" : responsable actif de la vérification plutôt que simple accepteur de suggestions, pour contrer la "vigilance dormante" qui s'installe après plusieurs blocs de code acceptés sans relecture complète (Wasowski).
 - Sur des équipes multi-plateformes (iOS/Android/backend), un contrat comportemental partagé (`behavior.md`) évite les réunions de spec dupliquées par plateforme — chaque équipe en extrait ce qui la concerne (scénarios d'erreur pour le backend, comportements UI pour le mobile) (Barbosa).
+- Ne doit pas traiter un fichier d'instructions d'agent (`CLAUDE.md`, `AGENTS.md`...) comme de la configuration fiable : ce n'est que du texte injecté au prompt, que le modèle peut ignorer ; un fichier trop chargé (cas documenté à 42 000+ tokens/tour) ou généré automatiquement peut augmenter les coûts de plus de 20 % sans gain d'efficacité par rapport à un fichier minimal écrit à la main (Wasowski).
 
 ### QA / Testeur
 - Rôle qui bascule de la **rédaction** de cas de test vers leur **validation, expansion et exécution** — les AC déjà structurés permettent à l'IA de générer les scénarios Given/When/Then en quelques secondes (Rusev).
@@ -250,6 +251,18 @@ Règles pratiques :
 - Rester sous ~30 critères d'acceptation par spec ; scinder si ça grossit trop.
 - Chaque exigence vit dans **une seule** spec (principe MECE : mutuellement exclusif, collectivement exhaustif). Le domaine propriétaire des données l'emporte ; les autres specs y font référence.
 - Maintenir une **carte de couverture** dans le README (matrice rôles × workflows) avec des lignes **GAP** explicites pour ce qui manque.
+
+### Formats de specs pour agents IA : deux familles, une vérité inconfortable
+
+Complément important (Wasowski) : au-delà de la spec produit décrite ci-dessus, il existe toute une famille de **fichiers d'instructions pour agents** (`CLAUDE.md`, `AGENTS.md`, `DESIGN.md`, Spec Kit...) que beaucoup traitent, à tort selon l'auteur, comme s'ils étaient équivalents et fiables comme de la configuration.
+
+- Thèse centrale : ces six formats ne sont pas six variantes d'une même chose — ce sont *"deux familles plus DESIGN.md"*, chacune avec un principe de fonctionnement et un usage différents ; les présenter comme des alternatives concurrentes dans un classement unique masque leurs finalités réellement distinctes.
+- **La vérité inconfortable** : un fichier d'instructions n'est *"que du texte collé au prompt — et le modèle peut l'ignorer."* Ce n'est pas de la configuration au sens logiciel du terme (pas de garantie d'application).
+- Preuve documentée n°1 : un cas réel de `CLAUDE.md` consommant plus de 42 000 tokens par tour de conversation à cause d'un contenu excessif — un fichier trop chargé peut devenir contre-productif.
+- Preuve documentée n°2 : une étude de l'ETH Zurich montre que des fichiers de contexte **générés automatiquement** augmentent les coûts de plus de 20 % **sans améliorer l'efficacité**, alors que des fichiers **minimaux et écrits à la main** obtiennent de meilleurs résultats.
+- Formats cités : `DESIGN.md`, `AGENTS.md`, `CLAUDE.md`, Spec Kit (les deux formats restants n'ont pas pu être identifiés — voir Limite de la source).
+- Implication pratique : la taille et l'origine (généré vs écrit à la main) d'un fichier d'instructions comptent au moins autant que le format choisi ; cela concerne directement quiconque fait tourner des agents IA quotidiennement sur des dépôts en production (coûts opérationnels, efficacité réelle).
+- *Limite de la source* : article partiellement accessible — la répartition précise des six formats en deux familles, ainsi que la matrice de recommandation annoncée par l'auteur ("quoi adopter dans son propre dépôt"), n'ont pas pu être récupérées (paywall). À compléter si l'article devient accessible.
 
 ## Ce qui va dans une spec (et ce qui n'y va pas)
 
@@ -886,4 +899,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Présente SAGE (Spec, Assert, Generate, Export), un workflow personnel combinant SDD, BDD, Harness Engineering, le principe du TDD et les ADR en 4 étapes, avec des artefacts versionnés (`spec.md`, `behavior.md`, `pr.md`, `doc.md`) lisibles par devs multi-plateformes, QA et PM.
 - **Points positifs** : article intégralement accessible et très concret (structure de fichiers réelle, exemples Android, citations précises) ; combine plusieurs pratiques déjà vues séparément (SDD, BDD, ADR) en un workflow cohérent et actionnable sans outil à installer ; bonne couverture multi-disciplines (iOS, backend, QA, PM) rare dans les articles à dominante mobile.
 - **Points négatifs** : vécu et exemples ancrés dans un seul contexte (développement Android par un ingénieur senior), généralisabilité à d'autres stacks non démontrée ; aucun chiffre de gain autre que l'anecdote personnelle de l'auteur ; le nom "SAGE" recoupe des pratiques déjà nommées ailleurs (SDD, BDD, Harness Engineering) sans revendiquer d'innovation propre au-delà de leur combinaison.
+- *(Traité le 2026-07-17)*
+
+### 6 AI Spec Formats, 2 Families, 1 Uncomfortable Truth
+
+- **Auteur / date** : Jaroslaw Wasowski, Medium, juillet 2026 (date exacte non confirmée).
+- **Lien** : https://medium.com/@wasowski.jarek/6-ai-spec-formats-2-families-1-uncomfortable-truth-efb10bd5cb9b
+- **Résumé** : Critique la manière dont l'industrie traite les fichiers d'instructions pour agents (`CLAUDE.md`, `AGENTS.md`, `DESIGN.md`, Spec Kit...) comme des alternatives interchangeables et fiables comme de la configuration, alors qu'ils ne sont que du texte injecté au prompt, potentiellement ignoré par le modèle ; appuie l'argument sur un cas documenté de fichier `CLAUDE.md` à 42 000+ tokens/tour et une étude ETH Zurich montrant un surcoût de 20%+ pour les fichiers générés automatiquement sans gain d'efficacité.
+- **Points positifs** : angle rare et concret (taxonomie des formats de spec pour agents, pas seulement la spec produit) ; preuves chiffrées et sourcées (étude ETH Zurich, cas réel documenté) plutôt que des affirmations non étayées ; remet utilement en question un excès d'enthousiasme non critique envers ces fichiers, en cohérence avec l'esprit "MECE"/"pas de bloat" déjà rencontré dans d'autres articles.
+- **Points négatifs** : article majoritairement paywallé — la répartition précise des 6 formats en 2 familles ainsi que la matrice de recommandation finale n'ont pas pu être récupérées malgré plusieurs tentatives ; 2 des 6 formats cités n'ont même pas pu être identifiés par leur nom.
 - *(Traité le 2026-07-17)*
