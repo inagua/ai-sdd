@@ -69,6 +69,7 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 - Responsable du principe "zéro code ombragé" : jamais de hotfix sans mise à jour de la spec correspondante (Visrow).
 - Dans les workflows Constitution + couches, ne complète que la logique métier ; le scaffolding (DTOs, contrôleurs) est généré depuis la spec (Santhoopa, Rajan Raj).
 - Doit signaler les conflits spec/besoin comme "Risk & Open Question" plutôt que de deviner silencieusement (Rusev).
+- Rôle redéfini comme "senior navigator" face à l'IA "junior driver" : responsable actif de la vérification plutôt que simple accepteur de suggestions, pour contrer la "vigilance dormante" qui s'installe après plusieurs blocs de code acceptés sans relecture complète (Wasowski).
 
 ### QA / Testeur
 - Rôle qui bascule de la **rédaction** de cas de test vers leur **validation, expansion et exécution** — les AC déjà structurés permettent à l'IA de générer les scénarios Given/When/Then en quelques secondes (Rusev).
@@ -180,6 +181,16 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
   - **Débat bug vs fonctionnalité** : si le système ne correspond pas à la spec → bug ; si le comportement n'est pas dans la spec → demande de fonctionnalité.
 - Avec une spec, l'IA dispose de la vue complète : **Goals**, **Non-goals**, **Constraints**, **Acceptance criteria** — elle ne devine plus les limites, elle les lit.
 - Simplifie la reprise de tâches par un tiers (junior, autre équipe, IA) : "c'est dans /specs/reporting.md, prends-le en main."
+
+### Vigilance dormante : le vrai coût cognitif du vibe coding
+
+Angle complémentaire (Wasowski) sur pourquoi le "vibe coding" échoue à constituer un vrai pair programming avec l'IA :
+
+- Constat de départ : utiliser un assistant IA (Copilot, Cursor...) ne fait pas automatiquement du "pair programming" — *"la plupart d'entre nous se contentent de prompter au feeling et d'accepter le code qui apparaît, souvent sans le lire jusqu'au bout."*
+- **Vibe coding = "prompt and pray"** : travailler avec l'IA via des prompts informels, sans vérification systématique ni exigences structurées.
+- **Vigilance dormante ("dormant vigilance")** : phénomène cognitif où, après avoir accepté plusieurs blocs de code générés par l'IA, "le cerveau bascule du mode création vers un mode de revue passive" — des erreurs de logique subtiles passent alors inaperçues.
+- Le SDD propose une métaphore de pair programming inversée : l'IA comme **"junior driver"** (elle tape le code), l'humain comme **"senior navigator"** responsable de la vérification, ancré sur des spécifications claires — plutôt que deux pairs interchangeables, une répartition explicite des responsabilités de contrôle.
+- *(Article partiellement accessible — voir la section Sources pour la limite de la source.)*
 
 ## Ce qu'est réellement une spec
 
@@ -805,4 +816,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Aborde le SDD sous l'angle de la conduite du changement d'équipe plutôt que de l'outillage : pourquoi les transitions méthodologiques échouent culturellement (parallèle chiffré avec l'adoption réelle du TDD), et un runbook en 7 étapes pour transitionner en 6-8 semaines sans perte de vélocité.
 - **Points positifs** : angle rare et complémentaire aux autres articles (aucun autre traité jusqu'ici ne parle explicitement de conduite du changement à l'échelle de l'équipe) ; chiffres concrets et sourcés sur l'écart adoption réelle/déclarée des méthodologies ; identifie une tension organisationnelle fine (le contrôle de la direction pendant la transition aggrave la baisse de vélocité qu'il cherche à corriger).
 - **Points négatifs** : article réservé aux abonnés — le détail des 7 étapes promises n'a pas pu être récupéré malgré plusieurs tentatives de contournement, ce qui limite fortement l'exploitation pratique du contenu ; les statistiques d'adoption/échec citées ne sont pas sourcées précisément dans l'extrait disponible.
+- *(Traité le 2026-07-17)*
+
+### Vibe Coding vs SDD: AI Pair Programming and Spec-Driven Development in Practice
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), 9 juillet 2026.
+- **Lien** : https://levelup.gitconnected.com/vibe-coding-vs-sdd-ai-pair-programming-and-spec-driven-development-in-practice-fef0eb439f4b
+- **Résumé** : Démontre que l'usage informel d'un assistant IA (vibe coding, "prompt and pray") n'équivaut pas à du vrai pair programming, à cause d'un phénomène cognitif — la "vigilance dormante" — qui fait basculer le développeur en mode revue passive ; propose la métaphore SDD du "junior driver" (IA) et du "senior navigator" (humain) pour formaliser la répartition des responsabilités de vérification.
+- **Points positifs** : angle cognitif/psychologique original, absent des autres articles traités (le "pourquoi" humain de l'échec du vibe coding plutôt que ses seuls symptômes techniques) ; métaphore driver/navigator facile à retenir et à enseigner ; complète utilement la section "Pourquoi le Spec-Driven Development" déjà construite à partir d'autres sources.
+- **Points négatifs** : article très majoritairement paywallé — seule l'introduction et un unique titre de section ont pu être récupérés malgré plusieurs tentatives ; impossible de vérifier si l'article détaille des pratiques concrètes au-delà de la métaphore, ou seulement le constat du problème.
 - *(Traité le 2026-07-17)*
