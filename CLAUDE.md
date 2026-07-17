@@ -20,6 +20,19 @@ A chaque lancement :
 3. Commit les modifications
 
 
+## Section Glossaire
+
+Ajouter une section Glossaire.
+
+A la lecture d'un article, créer, voire compléter, la sous section Glossaire avec les acronymes, et les termes nouveau ou important rencontrés.
+
+Garder les termes en anglais, et ajouter la traduction francaise si c'est pertinent.
+
+Pour chaque entrée, fournir une courte définition.
+
+Les entrées sont évidemment triées par ordre alphabétique.
+
+
 ## Section Rôles
 
 Ajouter une section Rôles & Responsabilités.
