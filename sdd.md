@@ -244,6 +244,15 @@ La gouvernance du SDD ne repose aujourd'hui sur aucun cadre unifié : elle est a
 
 ## Pourquoi le Spec-Driven Development
 
+### Preuves chiffrées : la qualité du code généré par IA (CodeRabbit, cité par Papalini)
+
+En préambule aux arguments qualitatifs qui suivent, une étude quantitative récente chiffre le problème que le SDD cherche à résoudre : le rapport *"State of AI vs Human Code Generation"* de CodeRabbit (17 décembre 2025), analysant 470 pull requests réelles sur GitHub (320 co-écrites par IA, 150 uniquement humaines), trouve que le code co-écrit par IA contient :
+- **~1,7 fois plus d'incidents majeurs** en moyenne (10,83 incidents par PR contre 6,45 pour le code humain) et 1,4 fois plus d'incidents critiques.
+- **Jusqu'à 2,74 fois plus de vulnérabilités de sécurité** selon le type (ex. XSS), et environ 1,9 fois plus de mauvaise gestion des mots de passe ou de références d'objets non sécurisées.
+- **75 % de problèmes de logique/correction en plus**, et près de deux fois plus de lacunes de gestion d'erreurs.
+- Contexte de citation (Papalini) : le "vibe coding" (popularisé comme terme en février 2025) produit des prototypes rapides qui se dégradent en systèmes ingérables en quelques mois à cause du **"context rot"** — une limite structurelle des transformers, pas seulement un manque de discipline d'équipe.
+- *(Rapport CodeRabbit vérifié indépendamment par recherche complémentaire ; le reste de l'article de Papalini — 34 minutes de lecture annoncées, stades historiques de l'évolution du SDD, frameworks nommés — reste inaccessible derrière le paywall Medium malgré plusieurs tentatives. L'auteur y référence aussi un livre, "Non-Deterministic Spec-Driven Development: Enterprise Edition", non consulté.)*
+
 - Le goulot d'étranglement n'est plus l'écriture du code (l'IA le fait bien avec un prompt bien défini), mais **comprendre quoi construire** et **donner le bon contexte à l'IA**.
 - Fonctionne pour le prototypage rapide ("vibe-coding") mais pas pour du logiciel de production qui évolue dans le temps, avec plusieurs auteurs et des besoins qui changent chaque semaine.
 - Le vibe coding, c'est l'intention "exprimée conversationnellement et de façon jetable" — rapide au départ, mais qui crée trois problèmes concrets :
@@ -1087,4 +1096,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Recadre la documentation obsolète comme un problème architectural plutôt que de discipline (2/3 de la doc d'entreprise non retouchée après 6 mois, 3/4 des API en production divergentes de leur spec publiée), et propose de dériver automatiquement la documentation de la spec plutôt que de compter sur la rigueur humaine pour la maintenir à jour.
 - **Points positifs** : statistiques chiffrées frappantes qui cadrent bien le problème ; prolonge logiquement le principe déjà établi ailleurs dans ce document ("la spec devient le contrat, le code en dérive") en l'appliquant spécifiquement à la documentation.
 - **Points négatifs** : article "Member-only story" très majoritairement paywallé — seuls le cadrage statistique et la thèse centrale ont pu être récupérés malgré plusieurs tentatives ; le détail des limites de l'approche, explicitement signalées par l'auteur, reste inaccessible.
+- *(Traité le 2026-07-17)*
+
+### The Evolution of Spec-Driven Development: Architectures, Methodologies, and Frameworks in AI-Assisted Engineering
+
+- **Auteur / date** : Enrico Papalini, Medium, 16 mai 2026.
+- **Lien** : https://medium.com/@enrico.papalini/the-evolution-of-spec-driven-development-c3b5efebb69a
+- **Résumé** : Article de fond (34 min annoncées) qui ouvre sur le rapport CodeRabbit de décembre 2025 (470 PRs GitHub analysées) chiffrant la moindre qualité du code co-écrit par IA (~1,7x plus d'incidents majeurs, jusqu'à 2,74x plus de vulnérabilités de sécurité), puis introduit le concept de "context rot" pour expliquer pourquoi le vibe coding se dégrade avec le temps, avant de proposer le SDD comme réponse.
+- **Points positifs** : seule source du corpus à citer une étude quantitative externe et vérifiable (CodeRabbit) plutôt que des affirmations non chiffrées ; introduit un concept technique nouveau ("context rot") non rencontré ailleurs dans les articles traités.
+- **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seul le résumé/abstract a pu être récupéré malgré plusieurs tentatives ; les stades historiques annoncés de l'évolution du SDD, les frameworks nommés et l'essentiel des 34 minutes de contenu restent inaccessibles ; référence un livre du même auteur ("Non-Deterministic Spec-Driven Development: Enterprise Edition") non consulté.
 - *(Traité le 2026-07-17)*
