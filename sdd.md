@@ -682,6 +682,16 @@ Commandes optionnelles : `/speckit.clarify`, `/speckit.analyze`, `/speckit.check
 - Outil jeune : *"C'était l'une de mes premières compétences écrites. Elle pourrait utiliser de l'amour et du polish."*
 - N'élimine pas le besoin d'apprentissage approfondi du framework GitHub Spec-Kit sous-jacent.
 
+### Structure du projet et échelle de l'écosystème (documentation officielle GitHub)
+
+D'après la documentation officielle du projet (github.github.com/spec-kit, dernière mise à jour au 16 juillet 2026) :
+
+- Structure de fichiers générée dans le repo : `.specify/` regroupe les templates, scripts utilitaires et la **"mémoire"** du projet (y compris la constitution) ; `.github/prompts/` contient les fichiers de prompt qui apparaissent comme commandes slash dans Copilot Chat ; `.github/copilot-instructions.md` (optionnel mais recommandé) porte les règles de dépôt que l'agent doit respecter.
+- Les commandes suivent un **ordre de dépendance strict de gauche à droite** : impossible de planifier avant de spécifier, impossible d'implémenter avant d'avoir des tâches — la séquence `/speckit.constitution → /speckit.specify → /speckit.plan → /speckit.tasks → /speckit.implement` n'est pas une simple convention mais une contrainte de l'outil.
+- Principes fondateurs mis en avant par GitHub : développement piloté par l'intention ("intent-driven"), flexibilité du processus (utilisable étape par étape ou en workflow automatisé), spécification avant implémentation, qualité intégrée via templates et checklists.
+- Échelle de l'écosystème (chiffres officiels) : plus de 121 000 étoiles GitHub, plus de 240 contributeurs, 35 intégrations d'agents IA documentées (au-delà des 30+ mentionnés par SDD-Skill), 138 extensions communautaires (70+ auteurs), 25 préréglages ("presets"), support explicite des environnements hors-ligne et "air-gapped".
+- Installation confirmée identique à celle décrite par SDD-Skill (`uv tool install specify-cli --from git+https://github.com/github/spec-kit.git`, puis `specify init <project> --ai <agent>`).
+
 ### Synthèse
 
 GitHub Spec-Kit fournit le socle méthodologique open-source du SDD (constitution → specify → plan → tasks → implement) ; SDD-Skill l'emballe en compétence d'agent portable, ajoutant la transparence (résumés en 10 points), le pilotage en langage naturel, et un chemin explicite pour le brownfield — un chaînon souvent négligé par les frameworks purement greenfield.
@@ -1167,4 +1177,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Comparaison pratique de trois outils de SDD (Kiro, GitHub Spec-Kit, Tessl) représentant chacun l'un des trois niveaux d'engagement du SDD (spec-first, spec-anchored, spec-as-source) ; l'auteure formule six réserves critiques sur l'usage réel de ces outils (décalage d'échelle, surcharge de revue, faux sentiment de contrôle, confusion fonctionnel/technique, public cible flou, parallèle avec les échecs historiques de la MDD) et conclut par une note de scepticisme mesuré ("Verschlimmbesserung").
 - **Points positifs** : source primaire, intégralement accessible (pas de paywall) ; auteure reconnue (Thoughtworks, co-autrice du Technology Radar) testant réellement les trois outils plutôt que de les décrire de seconde main ; apporte un contrepoint critique bienvenu et argumenté face à l'enthousiasme dominant des autres sources du corpus ; confirme et précise, avec des citations directes, la typologie à trois niveaux précédemment reconstruite de façon partielle depuis un article paywallé de Wasowski.
 - **Points négatifs** : aucune limite d'accès identifiée ; Tessl étant encore en beta privée au moment de l'article, l'évaluation de ce troisième outil reste la plus superficielle des trois.
+- *(Traité le 2026-07-18)*
+
+### Spec Kit Documentation (site officiel GitHub)
+
+- **Auteur / date** : GitHub / Microsoft, documentation officielle, dernière mise à jour au 16 juillet 2026.
+- **Lien** : https://github.github.com/spec-kit/
+- **Résumé** : Documentation officielle du toolkit Spec Kit — structure de fichiers générée (`.specify/`, `.github/prompts/`), principes fondateurs (intent-driven, spécification avant implémentation), ordre de dépendance strict des commandes slash, et chiffres d'échelle de l'écosystème (121K+ étoiles, 240+ contributeurs, 35 intégrations d'agents, 138 extensions communautaires).
+- **Points positifs** : source primaire officielle, intégralement accessible ; confirme et précise avec des chiffres à jour le contenu déjà documenté via SDD-Skill (source secondaire) ; clarifie la structure exacte des fichiers générés dans un repo.
+- **Points négatifs** : documentation produit orientée installation/référence plutôt qu'analyse critique ; peu de détail sur les commandes slash elles-mêmes sur cette page d'accueil (complété via une recherche complémentaire ciblée sur `/speckit.constitution` et les autres commandes, déjà largement recoupé avec l'article SDD-Skill traité précédemment) ; aucune date de sortie initiale du projet trouvée sur cette page (déjà connue par ailleurs : 2 septembre 2025).
 - *(Traité le 2026-07-18)*
