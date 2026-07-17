@@ -80,13 +80,20 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 ### Scrum Master / Coach Agile
 - Les "replans" délibérés entre phases (Santhoopa) et le tracking automatique de statut des fonctionnalités (Hightower) recoupent directement les rituels de sprint planning/review — le SDD ne remplace pas ces rituels mais leur donne une source de vérité commune plutôt que des tickets qui divergent.
 - Doit arbitrer entre le modèle "Specs + Jira" et le modèle "Specs + dossier `/tasks`" selon la maturité et la taille de l'équipe (Rusev).
+- Quand la synchronisation specs ↔ outil PM fonctionne, les sprint reviews accélèrent : les mêmes items sont en revue que ceux qui pilotent réellement le code, ce qui simplifie l'animation des rituels (Kishan).
 
 ### Ingénieur Data / Data Engineer
 - Rôle explicitement pris en charge par un framework dédié : AgentSpec applique le SDD à l'ingénierie de données via 58 agents spécialisés (dbt, Spark, Airflow, Terraform...) et 24 domaines de connaissance, remplaçant l'improvisation "à partir de zéro à chaque pipeline" par une base de connaissance persistante (Uriel / AgentSpec).
 
+### DevOps / Ingénieur Plateforme
+- Rôle qui apparaît dès que le SDD dépasse la productivité individuelle : construire et maintenir le moteur de synchronisation bidirectionnel specs ↔ outil PM (triggers repo→PM via GitHub Action/pipeline ADO, endpoint webhook persistant PM→repo type Azure Function/Cloudflare Worker) (Kishan).
+- Responsable de points de friction spécifiquement "plateforme" : obtention des champs personnalisés nécessitant un accès admin/template côté outil PM, gestion des credentials des deux côtés (PAT, GitHub App, service principal) et de leur rotation/révocation au départ d'un employé (Kishan).
+- Dans AgentSpec, recoupe la catégorie d'agents dédiée à l'intégration Claude Code (installation via marketplace de plugins, surcharge locale d'agents par projet) (Uriel / AgentSpec).
+
 ### Auditeur / Fonction conformité
 - Bénéficiaire direct de la traçabilité exigence → commit lorsque la synchronisation spec/outils PM fonctionne : "une requête plutôt qu'une chasse au trésor" (Kishan).
 - Dépend de règles strictes de non-suppression silencieuse (transition vers un statut `Removed` plutôt que suppression physique) pour disposer d'un historique exploitable (Kishan).
+- Les questions d'auth/secrets (stockage, rotation, révocation) que pose le moteur de synchronisation sont explicitement anticipées par l'auteur comme des points que "les revues d'entreprise poseront dès le premier jour" (Kishan).
 
 ## Frameworks
 
@@ -124,6 +131,12 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Exemple de framework propriétaire (Evgeni Rusev) : une commande slash unique routant vers 3 skills spécialisées (Spec Manager, Spec Implementer, Jira Sync).
 - *(Détails complets : section "Mise en pratique" plus bas.)*
 
+### Moteur de synchronisation Specs ↔ outils PM (pattern, Kishan)
+- Pattern architectural (non un outil packagé) proposé par Kishan pour combler "l'angle mort" du SDD : la synchronisation bidirectionnelle entre specs Markdown (repo) et outils PM (Jira/ADO), sur le principe *"Specs are truth, tools are the view"*.
+- Composants clés : contrat d'identifiant stable (frontmatter `id`/`work_item_id`), triggers repo→PM et PM→repo séparés par domaine d'autorité, fichier de config `.spec-sync.yml` pour mapper les hiérarchies d'outils, dry-run de prévisualisation en PR.
+- Assumé explicitement incomplet par son auteur (8 problèmes non résolus : conditions de course, collisions d'ID, migration de backlog existant, coût réel d'un trimestre de développement...).
+- *(Détails complets : section "Le fossé outillage" plus bas.)*
+
 ### Tableau comparatif
 
 | Framework | Créateur | Périmètre | Compatibilité agents | Workflow | Idéal pour |
@@ -135,6 +148,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | bmad-method | — (non détaillé) | Généraliste (à confirmer) | — | — | À compléter |
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
 | `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
+| Moteur de sync Specs↔PM | Pattern (Kishan) | Intégration outillage (Jira/ADO), pas un framework d'écriture de spec | Agnostique | Trigger repo→PM / PM→repo + dry-run PR | Organisations à forte exigence d'audit/traçabilité déjà équipées de Jira/ADO |
 
 ## Pourquoi le Spec-Driven Development
 

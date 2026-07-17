@@ -11,9 +11,25 @@ A chaque lancement :
 1. Selectionne la premiere URL de la section TODO dans README.md
 2. Lit et analyse l'article
 3. Intègre le au résumé existant dans sdd.md de manière a construire une présentation exhaustive, voire un cours : la table des matières doit rester consistante
-4. Déplace l'url dans la partie DONE du README.md
+4. Déplace l'url dans la partie DONE du README.md - si il n'a pas été possible de récupérer l'article, le déplacer dans une section BLOCKED.
 5. Intégrer les modifications de la section suivante sur la structure du document
 5. Commit les modifications
+
+
+## Rôles
+
+Ajouter une section Rôles & Responsabilités.
+
+A la lecture d'un article, créer, voire compléter, une sous section par rôle d'un projet informatique, y compris les rôles agiles, et indiquer quel est l'impact du SDD pour chaque rôle.
+
+
+## Framework
+
+Ajouter une section Frameworks.
+
+A la lecture d'un article, créer, voire compléter, une sous section par framework de SDD abordé dans l'article.
+
+Une sous section finale est mise à jour si besoin : un tableau comparatif des frameworks.
 
 
 ## Structure
@@ -21,7 +37,8 @@ A chaque lancement :
 Le contenu du fichier sdd.md, à savoir la liste de ses sections, se construira en fonction des articles seront lus.
 
 Mais des sections supplémentaires doivent exister et être maintenues à jour :
-1. Timeline: une section qui agrège les principales dates relatives au SDD à mesure qu'elle sont découvertes dans les articles
-2. Sources: pour chaque article lu, un court résumé de une à deux ligne sera ajouté à cette section, avec le titre de l'article, le lien vers l'article, le court résumé, les points positifs et négatifs de l'article
+1. Timeline: une section qui agrège les principales dates relatives au SDD à mesure qu'elle sont découvertes dans les articles. Pour cette section, ne mentionner que des dates importantes (ignorer par exemple la date de publication de l'article). Si un événement important est trouvé, mais que la date est manquante, soit aller sur internet pour trouver la date, soit dire que la date est manquante.
+2. Actors: Si des personnes importantes, comme des auteurs ou des développeurs, les ajouters avec un bref résumé. Ne pas mettre l'auteur de l'article si il n'est pas connu.
+3. Sources: pour chaque article lu, un court résumé de une à deux ligne sera ajouté à cette section, avec le titre de l'article, la date de publication, le lien vers l'article, le court résumé, les points positifs et négatifs de l'article
 
 La table des matières du document doit être ajoutée en début et maintenue à à jour.
