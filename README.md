@@ -41,7 +41,6 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 
 Articles déjà lus et intégrés dans `sdd.md` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage `sdd.md`.
 
-- Vibe Coding vs SDD: AI Pair Programming and Spec-Driven Development in Practice — https://levelup.gitconnected.com/vibe-coding-vs-sdd-ai-pair-programming-and-spec-driven-development-in-practice-fef0eb439f4b (seules l'introduction et un titre de section récupérés)
 - 6 AI Spec Formats, 2 Families, 1 Uncomfortable Truth — https://medium.com/@wasowski.jarek/6-ai-spec-formats-2-families-1-uncomfortable-truth-efb10bd5cb9b (répartition précise des 6 formats et matrice de recommandation non récupérées)
 - Spec-Driven Development with AI Coding Agents: The Definitive Guide — https://medium.com/predict/spec-driven-development-with-ai-coding-agents-the-definitive-guide-453fba1baf39 (guide de 17 min quasi intégralement inaccessible, seule l'intro récupérée)
 - SDD vs. Model-Driven Development: Why History Is Repeating Itself — https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50 (détail des "trois obstacles" à la MDD et comparaison point par point non récupérés)
