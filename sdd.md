@@ -232,6 +232,13 @@ Le SDD n'est pas qu'une pratique individuelle de développeur : dès qu'il dépa
 - Un piège de gouvernance documenté explicitement par Wasowski (cf. section "Adopter le SDD en équipe") : le regard scrutateur de la direction pendant la période de transition peut lui-même aggraver la baisse de vélocité que la gouvernance cherche à éviter — surveiller sans étouffer est un exercice d'équilibre, pas un simple ajout de reporting.
 - D'où l'insistance sur une évaluation de maturité/disponibilité de l'équipe ("readiness assessment") et un programme pilote avant tout déploiement à grande échelle, plutôt qu'un mandat descendant imposé d'un coup (Wasowski).
 
+### Gouvernance en open source vs en entreprise (Wasowski)
+- Différence structurelle de légitimité : en entreprise, la spec fonctionne comme un **mandat descendant** — un contrat de travail donne à quelqu'un l'autorité de l'imposer. En open source, *"on ne peut dire à personne de faire quoi que ce soit"* : la spec doit se légitimer **horizontalement**, par consensus entre contributeurs volontaires, chaque étape de validation relevant de la persuasion plutôt que du décret.
+- Conséquence pour la gouvernance de projet open source : la spec y assume simultanément plusieurs fonctions habituellement séparées — **onboarding** des nouveaux contributeurs, **contrat d'architecture** entre mainteneurs dispersés, et **assurance qualité** de facto — sans qu'aucune hiérarchie ne puisse imposer ces standards.
+- Exemple cité : un outil d'orchestration de données open source aurait sécurisé plus de 50 traducteurs volontaires produisant 20+ langues d'interface sans perturber le dépôt, la spec formelle jouant le rôle de contrat de contribution partagé remplaçant plusieurs fonctions organisationnelles à la fois.
+- Implication pour la gouvernance : les mécanismes de gouvernance SDD pensés pour l'entreprise (portes CI/CD imposées, mandat de la direction technique, cf. sous-sections ci-dessus) ne sont pas transposables tels quels à un projet open source — le SDD y devient un outil de coordination volontaire plutôt qu'un outil de contrôle hiérarchique.
+- *(Article "Member-only story" très majoritairement paywallé — seuls l'argument central et l'exemple chiffré du projet de traduction ont pu être récupérés malgré plusieurs tentatives ; le détail de l'exemple et les autres illustrations citées par l'auteur restent inaccessibles.)*
+
 ### Synthèse
 La gouvernance du SDD ne repose aujourd'hui sur aucun cadre unifié : elle est assemblée article par article, pattern par pattern (Constitution pour l'architecture, Quality Gates pour le testing, moteur de sync pour l'audit, règles de moindre privilège pour la sécurité). Le fil conducteur commun est que **la spec versionnée en devient le point de convergence** — le même artefact Markdown sert simultanément de contrat produit, de trace d'audit, de déclencheur de synchronisation outillage et de garde-fou pré-génération de code. C'est une force (un seul artefact à gouverner) autant qu'un risque : si cet artefact devient peu fiable — bloat, absence d'AC testables, absence de gate CI/CD — toute la chaîne de gouvernance qui en dépend se fragilise avec lui.
 
@@ -1054,4 +1061,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Distingue trois niveaux d'engagement SDD sous une même étiquette — spec-first, spec-anchored, spec-as-source — et affirme que la plupart des équipes restent au niveau 1 tout en payant une partie des coûts des niveaux supérieurs sans en tirer les bénéfices.
 - **Points positifs** : taxonomie utile et directement actionnable (permet de situer les patterns déjà rencontrés dans ce document sur une échelle de maturité commune) ; recadre utilement le SDD comme un continuum plutôt qu'un choix binaire adopté/non adopté.
 - **Points négatifs** : article "Member-only story" très majoritairement paywallé — les définitions précises de chaque niveau, l'analyse des "trois outils réels" citée en preuve et les chiffres associés n'ont pas pu être récupérés malgré plusieurs tentatives ; les définitions données dans ce document sont en partie une reconstruction contextuelle, pas une citation directe de l'auteur.
+- *(Traité le 2026-07-17)*
+
+### Spec-Driven Development in Open Source: A Different Dynamic Than in a Company
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), 6 juillet 2026.
+- **Lien** : https://levelup.gitconnected.com/spec-driven-development-in-open-source-a-different-dynamic-than-in-a-company-a6fae3c46555
+- **Résumé** : Contraste la dynamique de gouvernance du SDD en entreprise (spec comme mandat descendant appuyé sur un contrat de travail) et en open source (spec comme outil de négociation légitimé par consensus entre volontaires), avec l'exemple d'un outil d'orchestration de données ayant coordonné 50+ traducteurs volontaires sur 20+ langues via une spec formelle.
+- **Points positifs** : angle rare (gouvernance comparée entreprise/open source), directement complémentaire de la section Gouvernance de ce document ; exemple chiffré concret plutôt qu'une affirmation abstraite.
+- **Points négatifs** : article "Member-only story" très majoritairement paywallé — seuls l'argument central et l'exemple chiffré ont pu être récupérés malgré plusieurs tentatives ; le détail de l'exemple et les autres illustrations citées par l'auteur restent inaccessibles.
 - *(Traité le 2026-07-17)*
