@@ -1,6 +1,5 @@
 ## TODO
 
-- https://medium.com/@rajanonly98/spec-driven-development-with-openspec-and-claude-code-c289c4882541
 - https://pub.spillwave.com/unlocking-ai-native-development-spec-driven-development-for-dummies-84e1eb0c25f3
 - https://medium.com/@lorenzouriel/my-workflow-with-claude-spec-driven-development-with-agentspec-82e9003f8445
 - https://levelup.gitconnected.com/team-transition-to-sdd-in-6-8-weeks-without-velocity-loss-7-steps-755c467294d9
@@ -22,3 +21,4 @@
 - https://pub.towardsai.net/the-missing-half-of-spec-driven-development-bc3a1eca0fbe
 - https://medium.com/@santhoopajayawardhana/spec-driven-development-sdd-with-coding-agents-99a5b22d5465
 - https://medium.com/@visrow/top-10-things-to-master-in-specification-driven-development-sdd-for-the-ai-coding-age-accf6c3257b2
+- https://medium.com/@rajanonly98/spec-driven-development-with-openspec-and-claude-code-c289c4882541
