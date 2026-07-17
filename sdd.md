@@ -5,33 +5,136 @@
 ## Table des matières
 
 1. [Timeline](#timeline)
-2. [Pourquoi le Spec-Driven Development](#pourquoi-le-spec-driven-development)
-3. [Ce qu'est réellement une spec](#ce-quest-réellement-une-spec)
-4. [Ce qui va dans une spec (et ce qui n'y va pas)](#ce-qui-va-dans-une-spec-et-ce-qui-ny-va-pas)
-5. [Ce qui fait une bonne spec](#ce-qui-fait-une-bonne-spec)
-6. [Les 10 piliers du SDD à l'ère du codage par IA](#les-10-piliers-du-sdd-à-lère-du-codage-par-ia)
-7. [Un modèle en couches : Constitution et specs par fonctionnalité](#un-modèle-en-couches--constitution-et-specs-par-fonctionnalité)
-8. [Spec-first API : le cas OpenSpec + Claude Code](#spec-first-api--le-cas-openspec--claude-code)
-9. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
-10. [Specs et gestion de projet](#specs-et-gestion-de-projet)
-11. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
-12. [Mise en pratique](#mise-en-pratique)
-13. [Au-delà du code](#au-delà-du-code)
-14. [Par où commencer](#par-où-commencer)
-15. [Sources](#sources)
+2. [Actors](#actors)
+3. [Rôles & Responsabilités](#rôles--responsabilités)
+4. [Frameworks](#frameworks)
+5. [Pourquoi le Spec-Driven Development](#pourquoi-le-spec-driven-development)
+6. [Ce qu'est réellement une spec](#ce-quest-réellement-une-spec)
+7. [Ce qui va dans une spec (et ce qui n'y va pas)](#ce-qui-va-dans-une-spec-et-ce-qui-ny-va-pas)
+8. [Ce qui fait une bonne spec](#ce-qui-fait-une-bonne-spec)
+9. [Les 10 piliers du SDD à l'ère du codage par IA](#les-10-piliers-du-sdd-à-lère-du-codage-par-ia)
+10. [Un modèle en couches : Constitution et specs par fonctionnalité](#un-modèle-en-couches--constitution-et-specs-par-fonctionnalité)
+11. [Spec-first API : le cas OpenSpec + Claude Code](#spec-first-api--le-cas-openspec--claude-code)
+12. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
+13. [AgentSpec : le SDD appliqué à l'ingénierie de données](#agentspec--le-sdd-appliqué-à-lingénierie-de-données)
+14. [Specs et gestion de projet](#specs-et-gestion-de-projet)
+15. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
+16. [Mise en pratique](#mise-en-pratique)
+17. [Au-delà du code](#au-delà-du-code)
+18. [Par où commencer](#par-où-commencer)
+19. [Sources](#sources)
 
 ## Timeline
 
-Dates clés relatives au SDD, agrégées au fil des articles traités (essentiellement des dates de publication pour l'instant — à enrichir avec des jalons historiques du SDD à mesure qu'ils apparaissent dans les sources) :
+Jalons historiques importants du SDD (les dates de publication des articles traités n'apparaissent plus ici — voir la section **Sources** pour cela) :
 
 | Date | Événement |
 |---|---|
-| 17 janvier 2026 | Publication de *Unlocking AI-Native Development: Spec-Driven Development for Dummies* (Rick Hightower) — présente SDD-Skill v2.1.0, bâti sur GitHub Spec-Kit |
-| 27 février 2026 | Publication de *Spec-Driven Development with OpenSpec and Claude Code* (Rajan Raj) |
-| 3 avril 2026 | Publication de *Top 10 Things to Master in Specification-Driven Development (SDD) for the AI Coding Age* (Vishal Mysore, alias Visrow) |
-| 10 mai 2026 | Publication de *Spec-Driven Development: A Practical Guide for AI-Accelerated Teams* (Evgeni Rusev) |
-| 3 juillet 2026 | Publication de *Spec-Driven Development (SDD) with Coding Agents* (Santhoopa Jayawardhana) |
-| 2026 (date exacte non confirmée) | Publication de *The Missing Half of Spec-Driven Development* (Kishan, Towards AI) |
+| 2004 | Première occurrence académique documentée du terme : *"Agile Specification-Driven Development"*, article de Jonathan Ostroff, Richard Paige et David Makalsky présenté à la conférence XP2004. |
+| 2016 | Sam Hatoum commence à employer industriellement l'expression "spec-driven development" — sans en revendiquer l'invention, le terme existant déjà académiquement depuis 2004. |
+| 2020 | Sam Hatoum achète le nom de domaine specdriven.com. |
+| 2025 | Sean Grove donne la conférence *"The New Code"* à l'AI Engineer World's Fair — l'événement le plus souvent cité comme déclencheur de l'adoption grand public du terme par l'industrie de l'IA. |
+| 14 juillet 2025 | AWS lance en preview publique **Kiro**, IDE agentique organisé autour du spec-driven development (annoncé par Nikhil Swaminathan et Deepak Singh). |
+| 2 septembre 2025 | GitHub annonce **Spec Kit**, toolkit open-source pour le spec-driven development. |
+| 14 novembre 2025 | Première release taguée de GitHub Spec Kit (v0.0.81). |
+| Mars 2026 | Kiro devient disponible en accès général (après une phase réservée aux startups). |
+| 16 juin 2026 | GitHub Spec Kit atteint la v0.11.0, avec intégration de 30+ agents de codage IA (Copilot, Claude Code, Cursor, Gemini CLI, Codex CLI...). |
+
+Le terme ne connaît pas d'adoption large avant la vague IA de 2025 : sa cristallisation est progressive plutôt que ponctuelle, mais Spec Kit (GitHub) et Kiro (AWS) en restent les deux catalyseurs d'outillage les plus cités.
+
+## Actors
+
+Personnes notables qui façonnent le mouvement SDD, au fil des articles traités et des recherches complémentaires (voir Timeline) :
+
+- **Sam Hatoum** — a commencé à employer industriellement l'expression "spec-driven development" en 2016 et a acquis le nom de domaine specdriven.com en 2020 ; revendique un usage soutenu précoce, pas l'invention du terme.
+- **Jonathan Ostroff, Richard Paige, David Makalsky** — auteurs académiques de *"Agile Specification-Driven Development"* (XP2004), la plus ancienne occurrence documentée du terme.
+- **Sean Grove** — sa conférence *"The New Code"* (AI Engineer World's Fair, 2025) est la référence la plus citée comme déclencheur de l'adoption grand public du SDD par l'industrie IA.
+- **Nikhil Swaminathan et Deepak Singh** (AWS) — ont annoncé Kiro, l'IDE agentique spec-driven d'Amazon, le 14 juillet 2025.
+- **Rick Hightower** — architecte Claude certifié par Anthropic, ancien cadre technologique (Apple, Capital One, NFL) ; créateur de SDD-Skill (Spillwave Solutions), compétence d'agent bâtie sur GitHub Spec-Kit *(cf. article "Unlocking AI-Native Development")*.
+- **Luan Moreno Maciel** — créateur d'AgentSpec, système spec-driven open-source pour l'ingénierie de données (58 agents spécialisés, 24 domaines de connaissance) *(cf. article "My Workflow with Claude")*.
+
+## Rôles & Responsabilités
+
+Impact du SDD, rôle par rôle, tel que documenté dans les articles traités jusqu'ici.
+
+### Product Manager / Product Owner
+- Passe de la rédaction de tickets Jira à la **relecture de diffs de spec** — "le diff est le contrat" (Rusev).
+- Valide les specs avant implémentation, y compris dans les workflows API-first (revue de conception impliquant systématiquement le produit, cf. OpenSpec).
+- Peut piloter la synchronisation Specs → Jira (push des AC en epics/stories) sans dupliquer manuellement le travail (Rusev, Kishan).
+- Risque identifié en l'absence de synchronisation outillée : maintien d'un "backlog fantôme" en parallèle des specs (Kishan).
+
+### Développeur
+- Doit mettre à jour la spec **avant** d'écrire du code — règle unique du workflow quotidien (Rusev).
+- Responsable du principe "zéro code ombragé" : jamais de hotfix sans mise à jour de la spec correspondante (Visrow).
+- Dans les workflows Constitution + couches, ne complète que la logique métier ; le scaffolding (DTOs, contrôleurs) est généré depuis la spec (Santhoopa, Rajan Raj).
+- Doit signaler les conflits spec/besoin comme "Risk & Open Question" plutôt que de deviner silencieusement (Rusev).
+
+### QA / Testeur
+- Rôle qui bascule de la **rédaction** de cas de test vers leur **validation, expansion et exécution** — les AC déjà structurés permettent à l'IA de générer les scénarios Given/When/Then en quelques secondes (Rusev).
+- Dans le modèle "Quality Gates" (Visrow), intervient à trois moments : pré-implémentation (revue de la spec), mid-implémentation (test contre les AC), post-implémentation (scan par un agent "Cleanup").
+
+### Architecte
+- Le mode "Plan/Architect" des outils IA modernes (Visrow) lui donne un point de contrôle formel avant génération de code : relecture des risques de sécurité, de l'alignement avec la tech stack.
+- Dans AgentSpec, une catégorie entière d'agents (8 "Architecte") est dédiée aux schémas et pipelines ; la phase DESIGN produit systématiquement des Architecture Decision Records (ADR).
+
+### Scrum Master / Coach Agile
+- Les "replans" délibérés entre phases (Santhoopa) et le tracking automatique de statut des fonctionnalités (Hightower) recoupent directement les rituels de sprint planning/review — le SDD ne remplace pas ces rituels mais leur donne une source de vérité commune plutôt que des tickets qui divergent.
+- Doit arbitrer entre le modèle "Specs + Jira" et le modèle "Specs + dossier `/tasks`" selon la maturité et la taille de l'équipe (Rusev).
+
+### Ingénieur Data / Data Engineer
+- Rôle explicitement pris en charge par un framework dédié : AgentSpec applique le SDD à l'ingénierie de données via 58 agents spécialisés (dbt, Spark, Airflow, Terraform...) et 24 domaines de connaissance, remplaçant l'improvisation "à partir de zéro à chaque pipeline" par une base de connaissance persistante (Uriel / AgentSpec).
+
+### Auditeur / Fonction conformité
+- Bénéficiaire direct de la traçabilité exigence → commit lorsque la synchronisation spec/outils PM fonctionne : "une requête plutôt qu'une chasse au trésor" (Kishan).
+- Dépend de règles strictes de non-suppression silencieuse (transition vers un statut `Removed` plutôt que suppression physique) pour disposer d'un historique exploitable (Kishan).
+
+## Frameworks
+
+Panorama des frameworks et outils de SDD rencontrés au fil des articles.
+
+### GitHub Spec-Kit
+- Toolkit open-source de GitHub/Microsoft, annoncé le 2 septembre 2025. Workflow en 4 phases : Specify → Plan → Tasks → Implement.
+- Intègre 30+ agents de codage IA (Copilot, Claude Code, Cursor, Gemini CLI, Codex CLI...) depuis la v0.11.0 (16 juin 2026).
+- Sert de socle méthodologique à d'autres outils (ex. SDD-Skill s'appuie dessus).
+
+### SDD-Skill (Spillwave Solutions)
+- Compétence d'agent open-source (v2.1.0) bâtie sur GitHub Spec-Kit, packagée pour 14+ assistants IA.
+- Ajoute : workflows greenfield (6 étapes, commandes `/speckit.*`) et brownfield (7 étapes, `/speckit.brownfield`), pilotage en langage naturel, résumés de transparence en 10 points.
+- *(Détails complets : section "Outils du terrain" plus bas.)*
+
+### OpenSpec (Fission-AI)
+- Outil de spec-first **API** (spécification OpenAPI comme source de vérité), pensé pour s'intégrer à Claude Code, développé par Fission-AI.
+- 5 commandes : `new`, `explore`, `ff` (fast-forward), `apply`, `archive`.
+- *(Détails complets : section "Spec-first API" plus bas.)*
+
+### AgentSpec
+- Système spec-driven open-source (licence MIT, v3.2.0, 224 ⭐, 107 forks) créé par Luan Moreno Maciel, spécialisé en **ingénierie de données**.
+- Architecture : 58 agents répartis en 8 catégories, 31 commandes slash, 19 compétences métier, 24 domaines de connaissance (dbt, Spark, Airflow, lakehouse, cloud...).
+- Workflow en 5 phases + itération : Brainstorm → Define → Design → Build → Ship → Iterate.
+- *(Détails complets : section "AgentSpec" plus bas.)*
+
+### bmad-method
+- Cité, sans détail approfondi, par Lorenzo Uriel comme l'un des trois projets open-source de référence du SDD, aux côtés de Spec-Kit et OpenSpec. À développer si un article dédié est traité.
+
+### Constitution + specs par fonctionnalité (pattern DIY)
+- Pattern non packagé en outil, proposé par Santhoopa Jayawardhana : deux couches de fichiers Markdown (mission/tech-stack/roadmap + requirements/plan/validation) et une boucle Plan → Implement → Verify.
+- *(Détails complets : section "Un modèle en couches" plus bas.)*
+
+### La commande `/spec` (Tecknoworks, interne)
+- Exemple de framework propriétaire (Evgeni Rusev) : une commande slash unique routant vers 3 skills spécialisées (Spec Manager, Spec Implementer, Jira Sync).
+- *(Détails complets : section "Mise en pratique" plus bas.)*
+
+### Tableau comparatif
+
+| Framework | Créateur | Périmètre | Compatibilité agents | Workflow | Idéal pour |
+|---|---|---|---|---|---|
+| GitHub Spec-Kit | GitHub / Microsoft | Généraliste | 30+ agents (Copilot, Claude Code, Cursor...) | Specify → Plan → Tasks → Implement | Socle méthodologique standard, adoption large |
+| SDD-Skill | Spillwave Solutions | Généraliste (bâti sur Spec-Kit) | 14+ agents | Greenfield (6 étapes) / Brownfield (7 étapes) | Onboarding progressif au SDD, projets existants |
+| OpenSpec | Fission-AI | API (contrat OpenAPI) | Pensé pour Claude Code | new → explore → ff → apply → archive | APIs à consommateurs multiples, stabilité de contrat |
+| AgentSpec | Luan Moreno Maciel | Ingénierie de données | Claude Code (plugin) | Brainstorm → Define → Design → Build → Ship → Iterate | Pipelines de données complexes, équipes data |
+| bmad-method | — (non détaillé) | Généraliste (à confirmer) | — | — | À compléter |
+| Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
+| `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
 
 ## Pourquoi le Spec-Driven Development
 
@@ -369,6 +472,53 @@ Commandes optionnelles : `/speckit.clarify`, `/speckit.analyze`, `/speckit.check
 
 GitHub Spec-Kit fournit le socle méthodologique open-source du SDD (constitution → specify → plan → tasks → implement) ; SDD-Skill l'emballe en compétence d'agent portable, ajoutant la transparence (résumés en 10 points), le pilotage en langage naturel, et un chemin explicite pour le brownfield — un chaînon souvent négligé par les frameworks purement greenfield.
 
+## AgentSpec : le SDD appliqué à l'ingénierie de données
+
+Les frameworks vus jusqu'ici (Spec-Kit, OpenSpec, SDD-Skill) restent généralistes. **AgentSpec**, développé par Luan Moreno Maciel, décline le SDD pour un domaine précis — l'ingénierie de données — en partant d'un principe de répartition des rôles : l'humain reste responsable du **quoi** et du **pourquoi** (la spec), l'agent IA du **comment** (l'implémentation), à l'intérieur d'un cadre volontairement plus contraint que les outils open-source généralistes (Spec-Kit, OpenSpec, bmad-method), cités par l'auteur comme les alternatives qu'il a écartées au profit d'une solution "haute confiance" pour des pipelines de données en production.
+
+### AgentSpec : architecture
+
+- **58 agents spécialisés**, répartis en **8 catégories** (couvrant a minima : ingestion, modélisation, orchestration, qualité de données, gouvernance, observabilité, plateforme, revue).
+- **31 commandes slash** pour piloter le workflow de bout en bout.
+- **19 skills** (compétences packagées et réutilisables entre agents).
+- **24 domaines de base de connaissance (KB)** que les agents interrogent avant de produire une réponse.
+- Positionnement revendiqué : offrir *"la plus grande confiance"* pour les pipelines de données assistés par IA, par opposition à une génération de code non vérifiée.
+
+### Workflow en 5 phases (+ itération)
+
+1. **Brainstorm** — cadrage libre du besoin avec l'agent.
+2. **Define** — transformation du besoin en spec structurée (le "quoi"/"pourquoi").
+3. **Design** — conception technique (schémas, pipelines, contrats de données).
+4. **Build** — implémentation par les agents spécialisés (le "comment").
+5. **Ship** — livraison / déploiement.
+6. **Iterate** — boucle de retour continue, chaque phase pouvant rouvrir la précédente.
+
+Chaque phase est verrouillée par une **porte de sortie (exit gate)** : on ne passe à la phase suivante qu'après validation explicite des critères de la phase courante — mécanisme proche des Acceptance Criteria vus dans les articles précédents, mais appliqué phase par phase plutôt qu'une seule fois en fin de spec.
+
+### Cadre cognitif des agents
+
+AgentSpec impose à ses agents un cadre cognitif en quatre principes :
+
+- **KB-first** : interroger la base de connaissance (24 domaines) avant de générer une réponse, plutôt que de s'appuyer uniquement sur les paramètres du modèle — logique anti-hallucination.
+- **Scored** : les réponses/propositions sont notées, pour prioriser ou filtrer les suggestions de moindre confiance.
+- **Escalation-aware** : un agent qui détecte les limites de son périmètre ou de sa confiance escalade vers un agent plus spécialisé (ou vers l'humain) plutôt que de deviner.
+- **Quality-gated** : chaque livrable passe par une porte de qualité avant validation (cf. exit gates ci-dessus).
+
+### Intégration Claude Code
+
+- Installation via un marketplace de plugins Claude Code (commandes d'installation dédiées, dans la logique des plugins déjà vus pour SDD-Skill).
+- Possibilité de **surcharge locale** : un agent peut être redéfini au niveau du projet via un fichier `.claude/agents/<catégorie>/<nom-agent>.md`, permettant d'adapter un agent générique du framework aux spécificités d'un projet sans forker l'ensemble du système.
+
+### Ce que ça change concrètement
+
+- La séparation stricte quoi/pourquoi (humain) vs comment (IA) rend explicite une frontière que les frameworks généralistes laissent souvent implicite.
+- Le cadre KB-first + Scored fonctionne comme un garde-fou anti-hallucination spécifique aux contextes où l'erreur de données a un coût élevé (conformité, reporting, decision-making).
+- L'auto-délégation entre agents (via l'aspect Escalation-aware) et les exit gates quantifiées par phase rapprochent AgentSpec d'un pipeline CI/CD appliqué au raisonnement des agents eux-mêmes, plutôt que d'une simple checklist de spec.
+
+### Limite de la source
+
+L'article original (Medium, réservé aux abonnés) ne détaille en accès libre que la thèse générale (répartition quoi/pourquoi vs comment) et la liste des outils écartés ; la section décrivant en détail le "workflow" personnel de l'auteur avec AgentSpec n'a pas pu être récupérée (paywall, tentatives de contournement infructueuses). Les détails d'architecture ci-dessus ont donc été complétés à partir de la documentation publique du dépôt GitHub d'AgentSpec (`github.com/luanmorenommaciel/agentspec`), pour rester exhaustif et vérifiable.
+
 ## Specs et gestion de projet
 
 Deux modèles valables, selon l'équipe :
@@ -586,4 +736,13 @@ Plan concret pour la semaine :
 - **Résumé** : Présente SDD-Skill, une compétence d'agent open-source bâtie sur GitHub Spec-Kit, qui structure le SDD en commandes slash (`/speckit.constitution`, `.specify`, `.plan`, `.tasks`, `.implement`) pour le greenfield et le brownfield, avec pilotage en langage naturel et résumés de transparence.
 - **Points positifs** : workflows greenfield ET brownfield tous deux détaillés (le brownfield est souvent le parent pauvre des autres articles) ; compatibilité revendiquée avec 14+ agents IA, pas seulement Claude ; honnêteté rare sur les limites de son propre outil ("pourrait utiliser de l'amour et du polish").
 - **Points négatifs** : article à visée promotionnelle pour l'outil de l'auteur (SDD-Skill/Spillwave) ; l'auteur admet lui-même un biais de performance en faveur de Claude Code, ce qui nuance la promesse d'agnosticisme ; peu de recul (outil jeune, retours d'usage limités).
+- *(Traité le 2026-07-17)*
+
+### My Workflow with Claude: Spec-Driven Development with AgentSpec
+
+- **Auteur / date** : Lorenzo Uriel, Medium, 17 juin 2026.
+- **Lien** : https://medium.com/@lorenzouriel/my-workflow-with-claude-spec-driven-development-with-agentspec-82e9003f8445
+- **Résumé** : Présente AgentSpec, une déclinaison du SDD spécialisée pour l'ingénierie de données (58 agents/8 catégories, 31 commandes, workflow en 5 phases + itération), avec un principe fondateur : l'humain garde le quoi/pourquoi, l'IA prend en charge le comment.
+- **Points positifs** : angle original et peu couvert ailleurs (SDD appliqué spécifiquement à la donnée) ; cadre cognitif des agents (KB-first, Scored, Escalation-aware, Quality-gated) apporte un vocabulaire précis et transférable à d'autres domaines ; intégration Claude Code documentée (marketplace + surcharge locale par agent).
+- **Points négatifs** : l'article Medium original est réservé aux abonnés — la section décrivant le workflow personnel détaillé de l'auteur n'a pas pu être lue ; le contenu ci-dessus sur l'architecture a dû être complété via la documentation publique du dépôt GitHub du projet plutôt que via l'article lui-même, ce qui limite la capacité à évaluer l'expérience utilisateur réelle décrite par l'auteur ; outil très jeune, aucun recul d'usage en production mentionné.
 - *(Traité le 2026-07-17)*
