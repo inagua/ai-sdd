@@ -7,7 +7,6 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 
 ### TODO
 
-- https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html
 - https://github.github.com/spec-kit/
 - https://kiro.dev/docs/specs/best-practices/
 - https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/
@@ -35,6 +34,7 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 - https://levelup.gitconnected.com/sdd-and-automated-documentation-generation-when-the-spec-becomes-the-source-of-truth-290c380daaac
 - https://medium.com/@enrico.papalini/the-evolution-of-spec-driven-development-c3b5efebb69a
 - https://medium.com/@enrico.papalini/next-trends-in-the-evolution-of-spec-driven-development-2c2c6a89c56f
+- https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html
 
 
 ### PARTIEL

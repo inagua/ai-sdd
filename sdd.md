@@ -122,9 +122,23 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 
 ### GitHub Spec-Kit
-- Toolkit open-source de GitHub/Microsoft, annoncé le 2 septembre 2025. Workflow en 4 phases : Specify → Plan → Tasks → Implement.
+- Toolkit open-source de GitHub/Microsoft, annoncé le 2 septembre 2025. Workflow en 4 phases (cyclique selon Böckeler) : **Constitution → Specify → Plan → Tasks** (→ Implement).
 - Intègre 30+ agents de codage IA (Copilot, Claude Code, Cursor, Gemini CLI, Codex CLI...) depuis la v0.11.0 (16 juin 2026).
 - Sert de socle méthodologique à d'autres outils (ex. SDD-Skill s'appuie dessus).
+- Distribué comme CLI (`specify`) ; chaque étape du workflow produit un ou plusieurs fichiers Markdown, et l'outil crée une branche Git dédiée par spec.
+- Concept central : la **"constitution"** — un fichier Markdown de règles immuables, appliqué à chaque changement dans chaque session, qui devient le contrat persistant entre le développeur et l'agent (recoupe le pattern "Constitution + specs par fonctionnalité" documenté plus bas de manière indépendante). Selon Böckeler (Martin Fowler, oct. 2025), l'outil aspire à l'approche "spec-anchored" mais son fonctionnement par branche par spec le rapproche en pratique plutôt du niveau "spec-first".
+
+### Kiro (AWS)
+- IDE piloté par l'IA (fork de VS Code / Code OSS) qui place le SDD au centre de l'expérience, plutôt que de l'ajouter comme option.
+- Workflow en 3 documents Markdown séquentiels : **Requirements → Design → Tasks**. Les critères d'acceptation des requirements suivent le format EARS (*Easy Approach to Requirements Syntax*), présenté comme quasi standard de facto car il se traduit presque 1:1 en cas de test.
+- Concept de **"steering"** : une mémoire persistante ("memory bank") de contexte général du projet, distincte des specs propres à chaque tâche.
+- Approche jugée la plus légère des trois outils comparés par Böckeler (Kiro / GitHub Spec-Kit / Tessl), mais critiquée pour un formalisme parfois disproportionné (jusqu'à 16 critères d'acceptation générés pour un bug trivial).
+
+### Tessl Framework
+- Outil encore en **beta privée** au moment des sources disponibles ; seul des trois outils comparés par Böckeler à revendiquer explicitement le niveau **"spec-as-source"**.
+- Le code généré est marqué comme non modifiable directement par un humain (commentaire type `// GENERATED FROM SPEC — DO NOT EDIT`), avec un mapping 1:1 entre chaque spec et un fichier de code.
+- Le CLI double comme serveur MCP.
+- *(Détails complets sur les trois outils : sous-section "Les limites du 'SDD structuré'" dans "Ce qu'est réellement une spec".)*
 
 ### SDD-Skill (Spillwave Solutions)
 - Compétence d'agent open-source (v2.1.0) bâtie sur GitHub Spec-Kit, packagée pour 14+ assistants IA.
@@ -181,7 +195,9 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 
 | Framework | Créateur | Périmètre | Compatibilité agents | Workflow | Idéal pour |
 |---|---|---|---|---|---|
-| GitHub Spec-Kit | GitHub / Microsoft | Généraliste | 30+ agents (Copilot, Claude Code, Cursor...) | Specify → Plan → Tasks → Implement | Socle méthodologique standard, adoption large |
+| GitHub Spec-Kit | GitHub / Microsoft | Généraliste | 30+ agents (Copilot, Claude Code, Cursor...) | Constitution → Specify → Plan → Tasks → Implement | Socle méthodologique standard, adoption large ; niveau réel plutôt spec-first malgré l'ambition spec-anchored (Böckeler) |
+| Kiro | AWS | Généraliste, intégré à un IDE dédié | IDE propre (fork VS Code) | Requirements (EARS) → Design → Tasks | Onboarding léger au SDD, équipes cherchant un IDE "tout-en-un" ; niveau spec-first |
+| Tessl | Tessl | Généraliste | CLI doublant de serveur MCP | Spec → génération de code non éditable | Équipes voulant viser le niveau spec-as-source ; encore en beta privée |
 | SDD-Skill | Spillwave Solutions | Généraliste (bâti sur Spec-Kit) | 14+ agents | Greenfield (6 étapes) / Brownfield (7 étapes) | Onboarding progressif au SDD, projets existants |
 | OpenSpec | Fission-AI | API (contrat OpenAPI) | Pensé pour Claude Code | new → explore → ff → apply → archive | APIs à consommateurs multiples, stabilité de contrat |
 | AgentSpec | Luan Moreno Maciel | Ingénierie de données | Claude Code (plugin) | Brainstorm → Define → Design → Build → Ship → Iterate | Pipelines de données complexes, équipes data |
@@ -320,6 +336,24 @@ Thèse centrale : le terme "Spec-Driven Development" recouvre en réalité **tro
 - Constat central : la plupart des équipes opèrent au niveau 1 (spec-first) tout en supportant, sans le savoir, une partie des coûts des niveaux supérieurs — sans en retirer les bénéfices correspondants.
 - Recommandation de l'auteur : avant de vouloir "adopter le SDD", une équipe devrait d'abord identifier à quel niveau elle se situe réellement, puis calculer le coût d'un passage au niveau supérieur, plutôt que de traiter le SDD comme un choix binaire adopté/non adopté.
 - *(Article "Member-only story" très majoritairement paywallé — les définitions précises de chaque niveau telles que formulées par l'auteur, l'analyse des "trois outils réels" citée en apport de preuve, et le détail chiffré n'ont pas pu être récupérés malgré plusieurs tentatives ; les rapprochements avec les patterns déjà traités dans ce document ci-dessus sont une lecture personnelle, pas une citation de l'auteur.)*
+
+**Confirmation par une source primaire (Böckeler, Martin Fowler, 15 octobre 2025)** : un article distinct de Birgitta Böckeler (Distinguished Engineer chez Thoughtworks) sur martinfowler.com, entièrement accessible, définit très exactement la même typologie à trois niveaux — ce qui suggère que Wasowski reprend ou fait écho à ce cadre plutôt que d'en être l'origine (l'antériorité exacte n'a pas pu être établie) :
+  - **Spec-first** : la spec est écrite avant le code, puis en pratique abandonnée/supprimée une fois l'implémentation lancée.
+  - **Spec-anchored** : la spec est conservée dans la durée comme référence pour l'évolution et la maintenance du système.
+  - **Spec-as-source** : la spec devient l'artefact principal ; le code généré est marqué comme non-éditable directement (ex. commentaire `// GENERATED FROM SPEC — DO NOT EDIT`) et les humains ne touchent en théorie jamais au code.
+  - Définition de la "spec" retenue par l'auteure : *"structured, behavior-oriented artifact written in natural language expressing software functionality as guidance to AI coding agents"* — à distinguer du **memory bank** (contexte général et permanent du projet) qui n'est pas propre à une tâche donnée.
+
+### Les limites du "SDD structuré" : le point de vue critique d'une praticienne (Böckeler, Thoughtworks)
+
+À partir d'un test comparatif de trois outils (Kiro, GitHub Spec-Kit, Tessl — détaillés en section Frameworks), Böckeler formule plusieurs réserves qui nuancent l'enthousiasme général des autres sources de ce document :
+
+- **Décalage d'échelle** : les workflows de type spec-first/spec-anchored imposent un même formalisme lourd quel que soit la taille du problème — un bug trivial peut se retrouver avec 16 critères d'acceptation dans Kiro, ce qui décourage l'usage sur les petites tâches.
+- **Surcharge de revue** : les artefacts multiples (requirements, design, tasks, constitution...) déplacent la charge de relecture du code vers une pile de fichiers Markdown à réviser — *"[je préférerais] revoir le code plutôt que tous ces fichiers Markdown"*.
+- **Faux sentiment de contrôle** : même avec un contexte large et des documents détaillés, les agents ignorent régulièrement les instructions données — la structure documentaire ne garantit pas l'alignement effectif du résultat.
+- **Confusion fonctionnel/technique** : séparer proprement le "quoi" (spec) du "comment" (implémentation) reste difficile en pratique, y compris dans les outils qui prétendent l'imposer.
+- **Public cible flou** : les outils ne tranchent pas clairement si les specs s'adressent aux product owners, aux développeurs, ou aux deux — avec des implications différentes sur le niveau de détail attendu.
+- **Parallèle explicite avec le Model-Driven Development** : risque de reproduire les erreurs historiques de la MDD (rigidité des modèles), aggravé ici par le non-déterminisme propre aux LLM — recoupe directement l'analyse de Wasowski sur SDD/MDD/Information Engineering (voir section "Pourquoi le Spec-Driven Development").
+- Conclusion nuancée de l'auteure : le principe spec-first reste valide dans beaucoup de situations, mais le terme "spec-driven development" est déjà sémantiquement diffus (certains l'utilisent simplement pour dire "prompt très détaillé"), et certains outils actuels amplifient des problèmes existants plutôt que de les résoudre — elle emprunte le mot allemand **"Verschlimmbesserung"** (une "amélioration" qui aggrave en réalité la situation) pour résumer son scepticisme sur l'usage de ces outils en conditions réelles, notamment brownfield.
 
 ### Spec vs ticket Jira vs PRD
 
@@ -1125,3 +1159,12 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Points positifs** : bonne synthèse de maturation du champ en quelques semaines ; métaphore utile ("literal-minded pair programmer") qui recoupe et renforce le "junior driver / senior navigator" de Wasowski par une formulation indépendante.
 - **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seuls l'introduction et l'argument central ont pu être récupérés malgré plusieurs tentatives ; le contenu annoncé par le titre ("next trends") et le sous-titre ("agentic orchestration") n'a pas pu être vérifié, aucun framework nommé n'a pu être identifié.
 - *(Traité le 2026-07-17)*
+
+### Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl
+
+- **Auteur / date** : Birgitta Böckeler (Distinguished Engineer, Thoughtworks), martinfowler.com, 15 octobre 2025.
+- **Lien** : https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html
+- **Résumé** : Comparaison pratique de trois outils de SDD (Kiro, GitHub Spec-Kit, Tessl) représentant chacun l'un des trois niveaux d'engagement du SDD (spec-first, spec-anchored, spec-as-source) ; l'auteure formule six réserves critiques sur l'usage réel de ces outils (décalage d'échelle, surcharge de revue, faux sentiment de contrôle, confusion fonctionnel/technique, public cible flou, parallèle avec les échecs historiques de la MDD) et conclut par une note de scepticisme mesuré ("Verschlimmbesserung").
+- **Points positifs** : source primaire, intégralement accessible (pas de paywall) ; auteure reconnue (Thoughtworks, co-autrice du Technology Radar) testant réellement les trois outils plutôt que de les décrire de seconde main ; apporte un contrepoint critique bienvenu et argumenté face à l'enthousiasme dominant des autres sources du corpus ; confirme et précise, avec des citations directes, la typologie à trois niveaux précédemment reconstruite de façon partielle depuis un article paywallé de Wasowski.
+- **Points négatifs** : aucune limite d'accès identifiée ; Tessl étant encore en beta privée au moment de l'article, l'évaluation de ce troisième outil reste la plus superficielle des trois.
+- *(Traité le 2026-07-18)*
