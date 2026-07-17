@@ -253,6 +253,16 @@ En préambule aux arguments qualitatifs qui suivent, une étude quantitative ré
 - Contexte de citation (Papalini) : le "vibe coding" (popularisé comme terme en février 2025) produit des prototypes rapides qui se dégradent en systèmes ingérables en quelques mois à cause du **"context rot"** — une limite structurelle des transformers, pas seulement un manque de discipline d'équipe.
 - *(Rapport CodeRabbit vérifié indépendamment par recherche complémentaire ; le reste de l'article de Papalini — 34 minutes de lecture annoncées, stades historiques de l'évolution du SDD, frameworks nommés — reste inaccessible derrière le paywall Medium malgré plusieurs tentatives. L'auteur y référence aussi un livre, "Non-Deterministic Spec-Driven Development: Enterprise Edition", non consulté.)*
 
+### "Vibe coding is over" : de la mémoire éphémère au contrat exécutable (Papalini, suite)
+
+Article de suivi du précédent (Papalini), qui constate une maturation rapide du débat en quelques semaines seulement :
+
+- Formule d'ouverture : *"Vibe coding is over"* — le vibe coding échoue à grande échelle car il repose sur la mémoire à court terme du modèle, "éphémère et de plus en plus polluée" (prolonge le concept de "context rot" : de petites hallucinations s'accumulent dans l'historique de conversation jusqu'à faire contredire à l'IA ses propres décisions architecturales antérieures).
+- Solution proposée : **externaliser la mémoire** dans des spécifications durables, lisibles par machine, orientées comportement, qui fonctionnent comme des **contrats exécutables** — plutôt que de compter sur la mémoire conversationnelle du modèle.
+- Métaphore retenue pour l'IA : un **"literal-minded pair programmer"** — un collaborateur très capable, mais dont la fiabilité est strictement bornée par la précision de l'intention qu'on lui fournit (recoupe la métaphore "junior driver / senior navigator" déjà rencontrée chez Wasowski).
+- Constat sur la maturité du débat : on ne débat plus de *si* écrire des specs avant de coder, mais d'une véritable **"course architecturale"** entre approches concurrentes pour construire de meilleurs systèmes de spec — la question a basculé du principe vers l'implémentation.
+- *(Article "Member-only story" quasi intégralement paywallé — seuls l'introduction et l'argument central ont pu être récupérés malgré plusieurs tentatives ; le détail des "next trends" annoncés par le titre, les frameworks nommés dans la "course architecturale" et les approches d'"orchestration agentique" du sous-titre restent inaccessibles.)*
+
 - Le goulot d'étranglement n'est plus l'écriture du code (l'IA le fait bien avec un prompt bien défini), mais **comprendre quoi construire** et **donner le bon contexte à l'IA**.
 - Fonctionne pour le prototypage rapide ("vibe-coding") mais pas pour du logiciel de production qui évolue dans le temps, avec plusieurs auteurs et des besoins qui changent chaque semaine.
 - Le vibe coding, c'est l'intention "exprimée conversationnellement et de façon jetable" — rapide au départ, mais qui crée trois problèmes concrets :
@@ -1105,4 +1115,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Article de fond (34 min annoncées) qui ouvre sur le rapport CodeRabbit de décembre 2025 (470 PRs GitHub analysées) chiffrant la moindre qualité du code co-écrit par IA (~1,7x plus d'incidents majeurs, jusqu'à 2,74x plus de vulnérabilités de sécurité), puis introduit le concept de "context rot" pour expliquer pourquoi le vibe coding se dégrade avec le temps, avant de proposer le SDD comme réponse.
 - **Points positifs** : seule source du corpus à citer une étude quantitative externe et vérifiable (CodeRabbit) plutôt que des affirmations non chiffrées ; introduit un concept technique nouveau ("context rot") non rencontré ailleurs dans les articles traités.
 - **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seul le résumé/abstract a pu être récupéré malgré plusieurs tentatives ; les stades historiques annoncés de l'évolution du SDD, les frameworks nommés et l'essentiel des 34 minutes de contenu restent inaccessibles ; référence un livre du même auteur ("Non-Deterministic Spec-Driven Development: Enterprise Edition") non consulté.
+- *(Traité le 2026-07-17)*
+
+### Next Trends in the Evolution of Spec-Driven Development
+
+- **Auteur / date** : Enrico Papalini, Medium, 7 juin 2026 (sous-titre : "The Maturation of Spec-Driven Development in the Era of Agentic Orchestration").
+- **Lien** : https://medium.com/@enrico.papalini/next-trends-in-the-evolution-of-spec-driven-development-2c2c6a89c56f
+- **Résumé** : Suite de l'article précédent du même auteur ; annonce que "vibe coding is over", prolonge le concept de "context rot" (petites hallucinations s'accumulant dans la mémoire conversationnelle jusqu'à contredire les décisions architecturales antérieures) et propose d'externaliser la mémoire dans des specs-contrats exécutables ; note que le débat a basculé du principe ("faut-il des specs ?") vers une "course architecturale" entre implémentations concurrentes.
+- **Points positifs** : bonne synthèse de maturation du champ en quelques semaines ; métaphore utile ("literal-minded pair programmer") qui recoupe et renforce le "junior driver / senior navigator" de Wasowski par une formulation indépendante.
+- **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seuls l'introduction et l'argument central ont pu être récupérés malgré plusieurs tentatives ; le contenu annoncé par le titre ("next trends") et le sous-titre ("agentic orchestration") n'a pas pu être vérifié, aucun framework nommé n'a pu être identifié.
 - *(Traité le 2026-07-17)*
