@@ -319,6 +319,14 @@ Thèse centrale : le terme "Spec-Driven Development" recouvre en réalité **tro
 - Documentation technique = **comment** (architecture, contrats d'API, modèles de données, déploiement) — vit séparément (`docs/`, ADR, wiki).
 - Test pratique : si la spec mentionne un endpoint API, un schéma de base de données ou un choix de framework, elle a dérivé vers le territoire technique.
 
+### Documentation automatisée : la spec comme source de vérité (Wasowski)
+
+- Statistiques citées pour cadrer le problème : environ **deux tiers de la documentation technique d'entreprise** ne serait plus touchée passé six mois, et **trois quarts des API en production** dévieraient de leur spécification publiée.
+- Recadrage central : la documentation obsolète est un **problème architectural, pas un problème de discipline d'équipe** — la solution "plus de rigueur/plus de discipline" est essayée depuis trente ans sans succès démontré.
+- Proposition de l'auteur : au lieu de compter sur la discipline humaine pour maintenir la doc à jour, positionner physiquement la documentation comme **dérivée de la spec** plutôt que comme un artefact séparé maintenu en parallèle — reprend et prolonge le principe déjà énoncé plus haut ("le code devient dérivé de la spec ; la spec devient le contrat") en l'appliquant spécifiquement à la documentation générée automatiquement.
+- L'auteur signale explicitement des limites à cette promesse (où l'approche "spec comme source de la doc" cesse de fonctionner), sans que le détail de ces limites ait pu être récupéré.
+- *(Article "Member-only story" très majoritairement paywallé — seuls le cadrage statistique et la thèse centrale ont pu être récupérés malgré plusieurs tentatives ; le détail des limites reconnues par l'auteur reste inaccessible.)*
+
 ### Structure du dossier `/specs`
 
 ```
@@ -1070,4 +1078,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Contraste la dynamique de gouvernance du SDD en entreprise (spec comme mandat descendant appuyé sur un contrat de travail) et en open source (spec comme outil de négociation légitimé par consensus entre volontaires), avec l'exemple d'un outil d'orchestration de données ayant coordonné 50+ traducteurs volontaires sur 20+ langues via une spec formelle.
 - **Points positifs** : angle rare (gouvernance comparée entreprise/open source), directement complémentaire de la section Gouvernance de ce document ; exemple chiffré concret plutôt qu'une affirmation abstraite.
 - **Points négatifs** : article "Member-only story" très majoritairement paywallé — seuls l'argument central et l'exemple chiffré ont pu être récupérés malgré plusieurs tentatives ; le détail de l'exemple et les autres illustrations citées par l'auteur restent inaccessibles.
+- *(Traité le 2026-07-17)*
+
+### SDD and Automated Documentation Generation: When the Spec Becomes the Source of Truth
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), 10 juillet 2026.
+- **Lien** : https://levelup.gitconnected.com/sdd-and-automated-documentation-generation-when-the-spec-becomes-the-source-of-truth-290c380daaac
+- **Résumé** : Recadre la documentation obsolète comme un problème architectural plutôt que de discipline (2/3 de la doc d'entreprise non retouchée après 6 mois, 3/4 des API en production divergentes de leur spec publiée), et propose de dériver automatiquement la documentation de la spec plutôt que de compter sur la rigueur humaine pour la maintenir à jour.
+- **Points positifs** : statistiques chiffrées frappantes qui cadrent bien le problème ; prolonge logiquement le principe déjà établi ailleurs dans ce document ("la spec devient le contrat, le code en dérive") en l'appliquant spécifiquement à la documentation.
+- **Points négatifs** : article "Member-only story" très majoritairement paywallé — seuls le cadrage statistique et la thèse centrale ont pu être récupérés malgré plusieurs tentatives ; le détail des limites de l'approche, explicitement signalées par l'auteur, reste inaccessible.
 - *(Traité le 2026-07-17)*
