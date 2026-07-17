@@ -7,7 +7,6 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 
 ### TODO
 
-- https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/
 - https://www.marktechpost.com/2026/05/08/9-best-ai-tools-for-spec-driven-development-in-2026-kiro-bmad-gsd-and-more-compare/
 
 
@@ -35,6 +34,7 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 - https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html
 - https://github.github.com/spec-kit/
 - https://kiro.dev/docs/specs/best-practices/
+- https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/
 
 
 ### PARTIEL

@@ -127,6 +127,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Sert de socle méthodologique à d'autres outils (ex. SDD-Skill s'appuie dessus).
 - Distribué comme CLI (`specify`) ; chaque étape du workflow produit un ou plusieurs fichiers Markdown, et l'outil crée une branche Git dédiée par spec.
 - Concept central : la **"constitution"** — un fichier Markdown de règles immuables, appliqué à chaque changement dans chaque session, qui devient le contrat persistant entre le développeur et l'agent (recoupe le pattern "Constitution + specs par fonctionnalité" documenté plus bas de manière indépendante). Selon Böckeler (Martin Fowler, oct. 2025), l'outil aspire à l'approche "spec-anchored" mais son fonctionnement par branche par spec le rapproche en pratique plutôt du niveau "spec-first".
+- **Version étendue à 7 étapes** décrite par Microsoft (Apoorv Gupta, 10 juin 2026) : Constitution → Specify → **Clarify** (résolution des ambiguïtés) → Plan → Tasks → Implement → **Validate** (vérification du résultat par rapport à la spec). Les deux étapes supplémentaires (Clarify, Validate) n'apparaissent pas dans le workflow en 4-6 étapes décrit par SDD-Skill/Böckeler — signe que le socle Spec-Kit continue d'évoluer et que différentes sources en documentent des versions différentes selon la date de rédaction.
 
 ### Kiro (AWS)
 - IDE piloté par l'IA (fork de VS Code / Code OSS) qui place le SDD au centre de l'expérience, plutôt que de l'ajouter comme option.
@@ -272,6 +273,20 @@ En préambule aux arguments qualitatifs qui suivent, une étude quantitative ré
 - **75 % de problèmes de logique/correction en plus**, et près de deux fois plus de lacunes de gestion d'erreurs.
 - Contexte de citation (Papalini) : le "vibe coding" (popularisé comme terme en février 2025) produit des prototypes rapides qui se dégradent en systèmes ingérables en quelques mois à cause du **"context rot"** — une limite structurelle des transformers, pas seulement un manque de discipline d'équipe.
 - *(Rapport CodeRabbit vérifié indépendamment par recherche complémentaire ; le reste de l'article de Papalini — 34 minutes de lecture annoncées, stades historiques de l'évolution du SDD, frameworks nommés — reste inaccessible derrière le paywall Medium malgré plusieurs tentatives. L'auteur y référence aussi un livre, "Non-Deterministic Spec-Driven Development: Enterprise Edition", non consulté.)*
+
+### La "translation loss" : quatre points de perte entre besoin métier et code (Microsoft)
+
+Cadrage complémentaire, du point de vue de l'ingénierie "IA-native" plutôt que de la qualité de code pure : sans artefact partagé faisant autorité, chaque transition entre étapes du cycle de vie logiciel devient une étape d'interprétation où du sens se perd — Apoorv Gupta (Principal Software Engineer, Microsoft) nomme ce phénomène la **"translation loss"** et identifie quatre points de perte successifs :
+
+1. Du besoin métier vers les exigences produit.
+2. Des exigences vers l'architecture.
+3. Du design vers l'implémentation.
+4. De l'implémentation vers la validation.
+
+- Diagnostic sur les workflows "prompt-first" : ils génèrent du code rapidement, mais sans source de vérité durable — ce qui produit dérive architecturale et retouches ("rework") a posteriori, plutôt qu'un gain net de vélocité.
+- Le SDD ("spec-first") est présenté comme la réponse structurelle : définir explicitement la spécification partagée *avant* l'implémentation, plutôt que de laisser chaque agent IA inférer l'intention à partir de prompts dispersés et non capitalisés.
+- **Recommandations d'adoption en organisation** : démarrer par un projet pilote sur une fonctionnalité où les problèmes d'alignement sont déjà visibles et douloureux ; rester léger au départ (éviter la sur-spécification) ; traiter les specs comme des artefacts vivants, pas des documents figés ; n'adapter le workflow que là où il apporte une valeur réellement mesurable — recoupe la mise en garde de Böckeler contre le formalisme disproportionné.
+- **Deux études de cas chiffrées citées** (contexte Microsoft, détail méthodologique non précisé) : l'onboarding de nouveaux types d'actifs ("asset types") réduit de 2-3 semaines à quelques jours ; amélioration de la coordination sur une plateforme multi-services complexe comportant des milliers de composants.
 
 ### "Vibe coding is over" : de la mémoire éphémère au contrat exécutable (Papalini, suite)
 
@@ -1199,4 +1214,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Documentation officielle des bonnes pratiques pour les specs Kiro — distinction Feature Specs / Bugfix Specs, choix figé entre workflow Requirements-First et Design-First, structure en trois fichiers (`requirements.md`, `design.md`, `tasks.md`), exécution parallélisée des tâches indépendantes par "vagues", boucle d'itération outillée (Refine, Sync Files).
 - **Points positifs** : source primaire officielle, intégralement accessible ; révèle un mécanisme non documenté ailleurs dans le corpus (parallélisation des tâches par vagues de dépendances) ; précise utilement le format EARS appliqué spécifiquement aux bugfix (`SHALL CONTINUE TO`).
 - **Points négatifs** : documentation orientée procédure plutôt que pédagogie — aucun exemple concret de requirements/design/tasks fourni malgré le titre "best practices" ; pas d'indication sur la granularité recommandée des tâches ni sur la taille idéale d'une spec ; le concept de "steering"/memory bank (mentionné par Böckeler) n'apparaît pas sur ces pages, seulement dans une source secondaire.
+- *(Traité le 2026-07-18)*
+
+### Spec-Driven Development: A Spec-First Approach to AI-Native Engineering (Microsoft for Developers)
+
+- **Auteur / date** : Apoorv Gupta (Principal Software Engineer, Microsoft), developer.microsoft.com, 10 juin 2026.
+- **Lien** : https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/
+- **Résumé** : Article officiel Microsoft cadrant le SDD autour du concept de "translation loss" (quatre points de perte de sens entre besoin métier et code sans artefact partagé), décrit une version étendue à 7 étapes du workflow GitHub Spec Kit (avec Clarify et Validate), et propose des recommandations d'adoption en organisation appuyées par deux études de cas chiffrées.
+- **Points positifs** : source primaire officielle, intégralement accessible ; introduit un concept structurant nouveau ("translation loss") complémentaire aux analyses déjà présentes (context rot, MDD) ; rares chiffres concrets d'impact organisationnel (2-3 semaines réduites à quelques jours) dans un corpus où la plupart des gains restent qualitatifs ; recoupe et renforce indépendamment la mise en garde de Böckeler contre la sur-spécification.
+- **Points négatifs** : les deux études de cas chiffrées ne précisent ni méthodologie ni échantillon, donc invérifiables en l'état ; la version à 7 étapes du workflow Spec-Kit entre en léger désaccord avec les versions à 4-6 étapes documentées par d'autres sources du corpus (SDD-Skill, Böckeler) sans que l'article n'explique cet écart.
 - *(Traité le 2026-07-18)*
