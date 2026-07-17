@@ -128,6 +128,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Distribué comme CLI (`specify`) ; chaque étape du workflow produit un ou plusieurs fichiers Markdown, et l'outil crée une branche Git dédiée par spec.
 - Concept central : la **"constitution"** — un fichier Markdown de règles immuables, appliqué à chaque changement dans chaque session, qui devient le contrat persistant entre le développeur et l'agent (recoupe le pattern "Constitution + specs par fonctionnalité" documenté plus bas de manière indépendante). Selon Böckeler (Martin Fowler, oct. 2025), l'outil aspire à l'approche "spec-anchored" mais son fonctionnement par branche par spec le rapproche en pratique plutôt du niveau "spec-first".
 - **Version étendue à 7 étapes** décrite par Microsoft (Apoorv Gupta, 10 juin 2026) : Constitution → Specify → **Clarify** (résolution des ambiguïtés) → Plan → Tasks → Implement → **Validate** (vérification du résultat par rapport à la spec). Les deux étapes supplémentaires (Clarify, Validate) n'apparaissent pas dans le workflow en 4-6 étapes décrit par SDD-Skill/Böckeler — signe que le socle Spec-Kit continue d'évoluer et que différentes sources en documentent des versions différentes selon la date de rédaction.
+- Décrit par MarkTechPost (mai 2026) comme "l'outil à la communauté la plus adoptée" du panorama SDD, alors à 93 000 étoiles GitHub (v0.8.7) — cohérent avec la croissance observée jusqu'aux 121 000+ étoiles rapportées par la documentation officielle deux mois plus tard (juillet 2026).
 
 ### Kiro (AWS)
 - IDE piloté par l'IA (fork de VS Code / Code OSS) qui place le SDD au centre de l'expérience, plutôt que de l'ajouter comme option.
@@ -140,10 +141,26 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Boucle d'itération outillée : mise à jour de `requirements.md`, puis action **Refine** dans `design.md`, puis **Sync Files** pour propager la cohérence jusqu'à `tasks.md`.
 
 ### Tessl Framework
-- Outil encore en **beta privée** au moment des sources disponibles ; seul des trois outils comparés par Böckeler à revendiquer explicitement le niveau **"spec-as-source"**.
+- Outil encore en **beta privée** au moment des sources disponibles (Böckeler, oct. 2025) ; seul des trois outils qu'elle compare à revendiquer explicitement le niveau **"spec-as-source"**.
 - Le code généré est marqué comme non modifiable directement par un humain (commentaire type `// GENERATED FROM SPEC — DO NOT EDIT`), avec un mapping 1:1 entre chaque spec et un fichier de code.
 - Le CLI double comme serveur MCP.
-- *(Détails complets sur les trois outils : sous-section "Les limites du 'SDD structuré'" dans "Ce qu'est réellement une spec".)*
+- Positionnement précisé par MarkTechPost (mai 2026, l'outil ayant visiblement quitté la beta privée entre-temps) : plateforme "d'enablement agentique" combinant méthodologie et **registry ouvert de plus de 10 000 specs** réutilisables ; approche en deux couches jugée moins familière que les frameworks concurrents.
+- *(Détails complets sur les trois outils comparés par Böckeler : sous-section "Les limites du 'SDD structuré'" dans "Ce qu'est réellement une spec".)*
+
+### GSD
+- Framework de "meta-prompting" léger, jeune (moins de 5 mois d'existence au moment de la source) mais déjà à 61 000 étoiles GitHub.
+- Différentiateurs : parallélisation des agents, conception "model-agnostique" (indépendante d'un fournisseur de LLM précis), fenêtres de contexte gérées jusqu'à 200K tokens.
+- Limite signalée : projet jeune, stabilité moindre que les frameworks plus établis.
+
+### Augment Code
+- Positionné non pas comme un outil qui rédige des specs, mais comme un **moteur contextuel** pour naviguer et raisonner sur de grandes architectures multi-services (revendique la gestion de plus de 400 000 fichiers).
+- Chiffre de performance cité : score de 70,6 % sur le benchmark SWE-bench.
+- Limite explicite : n'assure pas nativement la rédaction/gestion des specs elles-mêmes — complémentaire à un framework de SDD plutôt que substitut.
+
+### Cursor (Plan Mode)
+- Fonctionnalité intégrée à l'éditeur Cursor plutôt qu'un framework de SDD à part entière : un mode de planification permettant de revoir un plan avant le déclenchement de l'implémentation par l'agent.
+- Règles de projet portables (fichiers de règles versionnés avec le repo).
+- Limite : pas de mécanisme natif de synchronisation "spec vivante" entre la spec et le code au fil du temps, contrairement aux outils spec-as-source.
 
 ### SDD-Skill (Spillwave Solutions)
 - Compétence d'agent open-source (v2.1.0) bâtie sur GitHub Spec-Kit, packagée pour 14+ assistants IA.
@@ -153,6 +170,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 ### OpenSpec (Fission-AI)
 - Outil de spec-first **API** (spécification OpenAPI comme source de vérité), pensé pour s'intégrer à Claude Code, développé par Fission-AI.
 - 5 commandes : `new`, `explore`, `ff` (fast-forward), `apply`, `archive`.
+- Caractérisation complémentaire par MarkTechPost (mai 2026) : outil orienté **brownfield**, fonctionnant par "propositions" avec pistes d'audit explicites et marqueurs delta (`ADDED`/`MODIFIED`) pour tracer les changements ; limite signalée — les documents restent statiques et peuvent dériver du code réel dans le temps. *(Cette description, centrée sur le changement incrémental de specs existantes, complète sans le contredire le positionnement "spec-first API" documenté depuis l'article Fission-AI original, mais l'angle est sensiblement différent — à recouper si un article dédié à OpenSpec plus récent est traité.)*
 - *(Détails complets : section "Spec-first API" plus bas.)*
 
 ### AgentSpec
@@ -162,7 +180,10 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - *(Détails complets : section "AgentSpec" plus bas.)*
 
 ### bmad-method
-- Cité, sans détail approfondi, par Lorenzo Uriel comme l'un des trois projets open-source de référence du SDD, aux côtés de Spec-Kit et OpenSpec. À développer si un article dédié est traité.
+- Cité initialement, sans détail, par Lorenzo Uriel comme l'un des trois projets open-source de référence du SDD, aux côtés de Spec-Kit et OpenSpec.
+- Précisé par MarkTechPost (mai 2026, 46 700 étoiles GitHub) : framework orchestrant **12+ agents spécialisés**, avec séparation explicite des rôles du cycle de vie logiciel (SDLC) entre agents plutôt qu'un seul agent généraliste.
+- Atouts revendiqués : fonctionnement cross-plateforme, absence de lock-in vendor (pas de dépendance à un fournisseur de LLM ou d'IDE unique).
+- Limite signalée : complexité accrue, moins adaptée aux petites équipes qu'aux organisations pouvant absorber l'orchestration multi-agents.
 
 ### SAGE (Gustavo Barbosa)
 - Workflow personnel (pas un outil packagé/installable) combinant SDD, BDD, Harness Engineering, le principe du TDD et les ADR, en 4 étapes : Spec → Assert → Generate → Export.
@@ -209,7 +230,10 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | SAGE | Gustavo Barbosa | Généraliste, multi-plateforme (mobile/backend) | Claude, Cursor, Copilot, ChatGPT | Spec → Assert → Generate → Export | Équipes multi-disciplines (mobile/iOS/backend/QA/PM) sans outil dédié à installer |
 | Runbook de transition (Wasowski) | Jaroslaw Wasowski | Conduite du changement, pas un outil technique | Agnostique | 7 étapes (détail non accessible) sur 6-8 semaines | Équipes en transition vers le SDD à grande échelle |
 | AI-DLC | AWS (Raja SP) | Cycle de vie logiciel complet | Agents de codage IA via steering rules open-source | Inception (Mob Elaboration) → Construction (Mob Construction) → Operations | Organisations voulant remplacer le SDLC/agile classique par un cycle piloté par l'IA |
-| bmad-method | — (non détaillé) | Généraliste (à confirmer) | — | — | À compléter |
+| bmad-method | Communauté open-source | Généraliste, orchestration multi-agents | Cross-plateforme, sans lock-in vendor | 12+ agents spécialisés par rôle SDLC | Organisations pouvant absorber la complexité d'une orchestration multi-agents |
+| GSD | Communauté open-source | Généraliste, léger (meta-prompting) | Model-agnostique | Parallélisation d'agents, contexte 200K tokens | Équipes voulant un framework jeune et flexible, au prix d'une stabilité moindre |
+| Augment Code | Augment | Moteur contextuel (pas un rédacteur de specs) | S'intègre à d'autres outils | — (complémentaire, pas de workflow de spec propre) | Grandes bases de code multi-services (400k+ fichiers) |
+| Cursor (Plan Mode) | Cursor | Fonctionnalité d'éditeur, pas un framework autonome | Intégré à l'éditeur Cursor | Plan (revue) → Implement | Équipes déjà sur Cursor voulant une revue de plan avant génération, sans spec vivante |
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
 | `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
 | Moteur de sync Specs↔PM | Pattern (Kishan) | Intégration outillage (Jira/ADO), pas un framework d'écriture de spec | Agnostique | Trigger repo→PM / PM→repo + dry-run PR | Organisations à forte exigence d'audit/traçabilité déjà équipées de Jira/ADO |
@@ -1223,4 +1247,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Article officiel Microsoft cadrant le SDD autour du concept de "translation loss" (quatre points de perte de sens entre besoin métier et code sans artefact partagé), décrit une version étendue à 7 étapes du workflow GitHub Spec Kit (avec Clarify et Validate), et propose des recommandations d'adoption en organisation appuyées par deux études de cas chiffrées.
 - **Points positifs** : source primaire officielle, intégralement accessible ; introduit un concept structurant nouveau ("translation loss") complémentaire aux analyses déjà présentes (context rot, MDD) ; rares chiffres concrets d'impact organisationnel (2-3 semaines réduites à quelques jours) dans un corpus où la plupart des gains restent qualitatifs ; recoupe et renforce indépendamment la mise en garde de Böckeler contre la sur-spécification.
 - **Points négatifs** : les deux études de cas chiffrées ne précisent ni méthodologie ni échantillon, donc invérifiables en l'état ; la version à 7 étapes du workflow Spec-Kit entre en léger désaccord avec les versions à 4-6 étapes documentées par d'autres sources du corpus (SDD-Skill, Böckeler) sans que l'article n'explique cet écart.
+- *(Traité le 2026-07-18)*
+
+### 9 Best AI Tools for Spec-Driven Development in 2026: Kiro, BMAD, GSD, and More Compare
+
+- **Auteur / date** : Asif Razzaq (CEO, Marktechpost Media Inc.), MarkTechPost, 8 mai 2026.
+- **Lien** : https://www.marktechpost.com/2026/05/08/9-best-ai-tools-for-spec-driven-development-in-2026-kiro-bmad-gsd-and-more-compare/
+- **Résumé** : Panorama comparatif de 9 outils de SDD (Kiro, GitHub Spec Kit, bmad-method, Augment Code, Claude Code, GSD, Cursor Plan Mode, OpenSpec, Tessl), chacun présenté par différentiateur technique, forces et limites, sans matrice de notation quantifiée mais avec des chiffres de communauté (étoiles GitHub) et de performance (SWE-bench).
+- **Points positifs** : intégralement accessible ; article le plus large en couverture d'outils du corpus, avec trois frameworks totalement nouveaux (bmad-method enfin détaillé après une simple mention, GSD, Augment Code, Cursor Plan Mode) ; chiffres de communauté datés et comparables aux autres sources déjà traitées (croissance de Spec-Kit de 93k à 121k+ étoiles entre mai et juillet 2026).
+- **Points négatifs** : absence de méthodologie explicite pour le choix des 9 outils (pourquoi ceux-là et pas d'autres) ni de critères de notation formels malgré le titre "9 Best" ; décrit OpenSpec sous un angle (brownfield, marqueurs delta ADDED/MODIFIED) sensiblement différent de l'article Fission-AI déjà traité (spec-first API/OpenAPI), sans que l'article n'explicite s'il s'agit d'une évolution du même outil ou d'une lecture différente — signalé dans le texte plutôt que tranché.
 - *(Traité le 2026-07-18)*
