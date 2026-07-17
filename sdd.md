@@ -1,6 +1,33 @@
 # Spec-Driven Development (SDD) — Résumé
 
-> Sources résumées dans ce document. Voir la liste en bas de fichier.
+> Présentation / cours construit itérativement à partir d'articles sélectionnés. Voir la section **Sources** en bas de fichier pour le détail de chaque article traité.
+
+## Table des matières
+
+1. [Timeline](#timeline)
+2. [Pourquoi le Spec-Driven Development](#pourquoi-le-spec-driven-development)
+3. [Ce qu'est réellement une spec](#ce-quest-réellement-une-spec)
+4. [Ce qui va dans une spec (et ce qui n'y va pas)](#ce-qui-va-dans-une-spec-et-ce-qui-ny-va-pas)
+5. [Ce qui fait une bonne spec](#ce-qui-fait-une-bonne-spec)
+6. [Les 10 piliers du SDD à l'ère du codage par IA](#les-10-piliers-du-sdd-à-lère-du-codage-par-ia)
+7. [Un modèle en couches : Constitution et specs par fonctionnalité](#un-modèle-en-couches--constitution-et-specs-par-fonctionnalité)
+8. [Specs et gestion de projet](#specs-et-gestion-de-projet)
+9. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
+10. [Mise en pratique](#mise-en-pratique)
+11. [Au-delà du code](#au-delà-du-code)
+12. [Par où commencer](#par-où-commencer)
+13. [Sources](#sources)
+
+## Timeline
+
+Dates clés relatives au SDD, agrégées au fil des articles traités (essentiellement des dates de publication pour l'instant — à enrichir avec des jalons historiques du SDD à mesure qu'ils apparaissent dans les sources) :
+
+| Date | Événement |
+|---|---|
+| 3 avril 2026 | Publication de *Top 10 Things to Master in Specification-Driven Development (SDD) for the AI Coding Age* (Vishal Mysore, alias Visrow) |
+| 10 mai 2026 | Publication de *Spec-Driven Development: A Practical Guide for AI-Accelerated Teams* (Evgeni Rusev) |
+| 3 juillet 2026 | Publication de *Spec-Driven Development (SDD) with Coding Agents* (Santhoopa Jayawardhana) |
+| 2026 (date exacte non confirmée) | Publication de *The Missing Half of Spec-Driven Development* (Kishan, Towards AI) |
 
 ## Pourquoi le Spec-Driven Development
 
@@ -367,9 +394,40 @@ Plan concret pour la semaine :
 
 ---
 
-## Documents sources
+## Sources
 
-- **Spec-Driven Development: A Practical Guide for AI-Accelerated Teams** — Evgeni Rusev, Medium, 10 mai 2026. (Traité le 2026-07-17, déplacé vers `inputs/done/`)
-- **The Missing Half of Spec-Driven Development** — Kishan, Towards AI, 2026. (Traité le 2026-07-17)
-- **Spec-Driven Development (SDD) with Coding Agents** — Santhoopa Jayawardhana, Medium, 2026. (Traité le 2026-07-17)
-- **Top 10 Things to Master in Specification-Driven Development (SDD) for the AI Coding Age** — Visrow, Medium, 2026. (Traité le 2026-07-17)
+### Spec-Driven Development: A Practical Guide for AI-Accelerated Teams
+
+- **Auteur / date** : Evgeni Rusev, Medium, 10 mai 2026.
+- **Lien** : https://medium.com/@evgeni.n.rusev/spec-driven-development-a-practical-guide-for-ai-accelerated-teams-d32f209144e7
+- **Résumé** : Guide pratique définissant ce qu'est une spec, la structure du dossier `/specs`, un template minimal, et un workflow quotidien pour intégrer l'IA au cycle de développement produit.
+- **Points positifs** : très concret (templates, structure de dossiers, exemple de bout en bout via la commande `/spec`) ; équilibre bien le conceptuel et le pratique ; aborde la coexistence avec Jira sans dogmatisme.
+- **Points négatifs** : vision ancrée dans un seul contexte d'entreprise (Tecknoworks), pas forcément généralisable ; peu de discussion des risques/limites de l'approche ; aucun chiffre de gain de productivité pour étayer les affirmations.
+- *(Traité le 2026-07-17, PDF archivé dans `inputs/done/`)*
+
+### The Missing Half of Spec-Driven Development
+
+- **Auteur / date** : Kishan, Towards AI, 2026 (date exacte non confirmée).
+- **Lien** : https://pub.towardsai.net/the-missing-half-of-spec-driven-development-bc3a1eca0fbe
+- **Résumé** : Identifie l'angle mort du SDD — la synchronisation avec les outils de gestion de projet (Jira/ADO) — et propose une architecture technique détaillée (moteur bidirectionnel, contrat d'ID, dry-run) pour le résoudre.
+- **Points positifs** : très honnête sur les limites (section dédiée aux 8 problèmes non résolus) ; exemples concrets vécus (ex. écart CSV/JSON détecté par un client) ; architecture technique détaillée et actionnable.
+- **Points négatifs** : article long et technique, moins accessible aux profils non-développeurs ; suppose un contexte d'entreprise avec accès admin aux outils PM ; aucun retour d'expérience chiffré sur le ROI de cette architecture.
+- *(Traité le 2026-07-17)*
+
+### Spec-Driven Development (SDD) with Coding Agents
+
+- **Auteur / date** : Santhoopa Jayawardhana, Medium, 3 juillet 2026.
+- **Lien** : https://medium.com/@santhoopajayawardhana/spec-driven-development-sdd-with-coding-agents-99a5b22d5465
+- **Résumé** : Propose un framework en deux couches (Constitution projet + specs par fonctionnalité) et une boucle Plan → Implement → Verify, illustrés par l'exemple filé d'un tracker de dépenses.
+- **Points positifs** : exemple de bout en bout très pédagogique ; structure de fichiers claire et immédiatement applicable ; bonne synthèse des trois problèmes du vibe coding (fidélité, dette cognitive, perte de contexte).
+- **Points négatifs** : exemple jouet (tracker de dépenses personnel) qui ne montre pas la complexité d'un vrai projet d'entreprise ; peu de détails sur la gestion multi-équipe ou multi-repo.
+- *(Traité le 2026-07-17)*
+
+### Top 10 Things to Master in Specification-Driven Development (SDD) for the AI Coding Age
+
+- **Auteur / date** : Vishal Mysore (Visrow), Medium, 3 avril 2026.
+- **Lien** : https://medium.com/@visrow/top-10-things-to-master-in-specification-driven-development-sdd-for-the-ai-coding-age-accf6c3257b2
+- **Résumé** : Liste de 10 bonnes pratiques concrètes pour écrire des specs efficaces à l'ère des agents IA (règle des 5 minutes, Plan/Act mode, atomic slices, modèle System-First, quality gates...).
+- **Points positifs** : format check-list directement actionnable ; couvre des angles peu traités ailleurs (lost-in-the-middle, quality gates, living documentation) ; bonne synthèse finale en 3 principes.
+- **Points négatifs** : certains points recoupent des principes déjà connus sans grand approfondissement (non-goals, constitution) ; aucune source ou étude citée pour étayer des affirmations comme la "règle des 5 minutes".
+- *(Traité le 2026-07-17)*
