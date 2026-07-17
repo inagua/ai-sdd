@@ -34,6 +34,8 @@ Jalons historiques importants du SDD (les dates de publication des articles trai
 
 | Date | Événement |
 |---|---|
+| 1997 | L'IRS (fisc américain) admet publiquement l'échec de son programme **Tax Systems Modernization** (lancé en 1986, basé sur l'approche "Information Engineering") : environ 4 milliards de dollars dépensés sans système utilisable, le projet est abandonné et redémarré à zéro — cité par Wasowski comme premier échec historique du principe "décrire le système comme un modèle et laisser l'outil générer le reste". |
+| 2001 | L'OMG (Object Management Group) formalise la **Model-Driven Architecture (MDA)**, deuxième vague historique de la même idée (le modèle comme source de vérité, le code généré automatiquement) — citée par Wasowski comme précédent direct du SDD. |
 | 2004 | Première occurrence académique documentée du terme : *"Agile Specification-Driven Development"*, article de Jonathan Ostroff, Richard Paige et David Makalsky présenté à la conférence XP2004. |
 | 2016 | Sam Hatoum commence à employer industriellement l'expression "spec-driven development" — sans en revendiquer l'invention, le terme existant déjà académiquement depuis 2004. |
 | 2020 | Sam Hatoum achète le nom de domaine specdriven.com. |
@@ -261,6 +263,18 @@ Angle complémentaire (Wasowski) sur pourquoi le "vibe coding" échoue à consti
 - **Vigilance dormante ("dormant vigilance")** : phénomène cognitif où, après avoir accepté plusieurs blocs de code générés par l'IA, "le cerveau bascule du mode création vers un mode de revue passive" — des erreurs de logique subtiles passent alors inaperçues.
 - Le SDD propose une métaphore de pair programming inversée : l'IA comme **"junior driver"** (elle tape le code), l'humain comme **"senior navigator"** responsable de la vérification, ancré sur des spécifications claires — plutôt que deux pairs interchangeables, une répartition explicite des responsabilités de contrôle.
 - *(Article partiellement accessible — voir la section Sources pour la limite de la source.)*
+
+### SDD, MDD et Information Engineering : l'histoire se répète-t-elle ? (Wasowski)
+
+Angle critique et historique (Wasowski) : le SDD ne serait pas une idée nouvelle mais la **troisième itération** d'un même modèle d'abstraction déjà tenté deux fois et deux fois retombé :
+
+1. **Information Engineering** (années 1980-90) : méthodologie de modélisation formelle comme source de vérité. Échec emblématique : le programme **Tax Systems Modernization** de l'IRS américain (lancé en 1986), dont l'échec est admis publiquement en 1997 après environ 4 milliards de dollars dépensés sans système utilisable *(cf. Timeline)*.
+2. **Model-Driven Architecture / Development (MDA/MDD)**, formalisée par l'OMG en 2001 : même principe (le modèle comme source de vérité, le code généré automatiquement), une génération plus tard — mêmes obstacles rencontrés.
+3. **Spec-Driven Development** aujourd'hui : la spec (souvent en langage naturel) comme nouvelle source de vérité, le code généré par un LLM.
+- Thèse centrale : *"Describe the system as a model and let the tool generate the rest carries a hidden cost"* — le coût caché reste le même à travers les trois vagues, seul l'outil de génération change.
+- Ce que l'IA aurait changé : elle lèverait deux des trois obstacles historiques qui ont fait échouer l'adoption de la MDD (nature exacte des deux obstacles non récupérable, article paywallé) — mais introduirait un obstacle inédit et propre aux LLM : le **non-déterminisme** de la génération à partir de spécifications, absent des générateurs MDA classiques (basés sur des transformations de modèles déterministes).
+- Lecture utile en contrepoint des sections plus optimistes de ce document : un rappel que la promesse "la spec suffit, l'outil fait le reste" a déjà été formulée deux fois à grande échelle et a échoué les deux fois — la vigilance sur ce que le SDD résout *réellement* (l'alignement d'intention) par rapport à ce qu'il ne résout pas (le déterminisme de la génération) reste de mise.
+- *(Article très majoritairement paywallé — seuls l'argument historique général et la citation-clé ont pu être récupérés malgré plusieurs tentatives ; le détail des "trois obstacles" à la MDD et de la comparaison point par point n'est pas accessible.)*
 
 ## Ce qu'est réellement une spec
 
@@ -1010,4 +1024,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Présente le SDD comme document de gouvernance faisant des spécifications structurées le livrable premier du développement logiciel, en réaction à l'échec du "vibe coding" (cycle prompt → sortie → correction qui se dégrade avec la complexité) avec les agents modernes (Claude Code, Copilot, Cursor, Windsurf).
 - **Points positifs** : bonne formule de synthèse ("raw speed without precision is not an asset; it is a liability") qui recoupe et renforce les constats déjà documentés (Rusev, Wasowski) sur les limites du vibe coding en contexte de production.
 - **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seuls l'introduction et le titre de la première sous-section ("The Failure Mode of Vibe Coding") ont pu être récupérés malgré plusieurs tentatives ; le contenu annoncé de 17 minutes de lecture (guide "définitif") reste très largement inaccessible, aucune méthodologie ni framework propre n'a pu être vérifié.
+- *(Traité le 2026-07-17)*
+
+### SDD vs. Model-Driven Development: Why History Is Repeating Itself
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), 9 juillet 2026.
+- **Lien** : https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50
+- **Résumé** : Situe le SDD comme la troisième itération d'un même modèle d'abstraction déjà tenté et déjà retombé deux fois : l'Information Engineering (échec du programme IRS Tax Systems Modernization, admis en 1997, ~4 milliards de dollars) puis la Model-Driven Architecture/Development (OMG, 2001) ; l'IA aurait levé deux des trois obstacles historiques à l'adoption de la MDD, mais introduit un obstacle inédit : le non-déterminisme de la génération par LLM.
+- **Points positifs** : angle historique rare et bien documenté (précédents vérifiables et datés) qui remet utilement en perspective l'enthousiasme du reste du corpus ; recherche complémentaire a permis de confirmer et dater précisément le précédent IRS/Information Engineering (1986-1997, ~4 Md$) et la formalisation MDA par l'OMG (2001).
+- **Points négatifs** : article très majoritairement paywallé — la nature précise des "trois obstacles" à la MDD (dont deux auraient été levés par l'IA) et la comparaison point par point SDD/MDD n'ont pas pu être récupérées malgré plusieurs tentatives.
 - *(Traité le 2026-07-17)*
