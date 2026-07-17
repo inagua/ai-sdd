@@ -12,12 +12,13 @@
 6. [Les 10 piliers du SDD à l'ère du codage par IA](#les-10-piliers-du-sdd-à-lère-du-codage-par-ia)
 7. [Un modèle en couches : Constitution et specs par fonctionnalité](#un-modèle-en-couches--constitution-et-specs-par-fonctionnalité)
 8. [Spec-first API : le cas OpenSpec + Claude Code](#spec-first-api--le-cas-openspec--claude-code)
-9. [Specs et gestion de projet](#specs-et-gestion-de-projet)
-10. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
-11. [Mise en pratique](#mise-en-pratique)
-12. [Au-delà du code](#au-delà-du-code)
-13. [Par où commencer](#par-où-commencer)
-14. [Sources](#sources)
+9. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
+10. [Specs et gestion de projet](#specs-et-gestion-de-projet)
+11. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
+12. [Mise en pratique](#mise-en-pratique)
+13. [Au-delà du code](#au-delà-du-code)
+14. [Par où commencer](#par-où-commencer)
+15. [Sources](#sources)
 
 ## Timeline
 
@@ -25,6 +26,7 @@ Dates clés relatives au SDD, agrégées au fil des articles traités (essentiel
 
 | Date | Événement |
 |---|---|
+| 17 janvier 2026 | Publication de *Unlocking AI-Native Development: Spec-Driven Development for Dummies* (Rick Hightower) — présente SDD-Skill v2.1.0, bâti sur GitHub Spec-Kit |
 | 27 février 2026 | Publication de *Spec-Driven Development with OpenSpec and Claude Code* (Rajan Raj) |
 | 3 avril 2026 | Publication de *Top 10 Things to Master in Specification-Driven Development (SDD) for the AI Coding Age* (Vishal Mysore, alias Visrow) |
 | 10 mai 2026 | Publication de *Spec-Driven Development: A Practical Guide for AI-Accelerated Teams* (Evgeni Rusev) |
@@ -292,6 +294,81 @@ Le SDD appliqué à l'API n'est pas approprié à tous les projets — idéal po
 - *"The spec is the product. Everything else is an implementation detail."*
 - *"Agree on what you're building before you build it, write that agreement down in machine-readable format, and then use tooling to make sure you actually built what you said you would."*
 
+## Outils du terrain : GitHub Spec-Kit et SDD-Skill
+
+Un autre cas concret, cette fois généraliste plutôt que spécifique à l'API : **GitHub Spec-Kit** comme socle méthodologique open-source du SDD, emballé par **SDD-Skill** (Spillwave Solutions, open-source, v2.1.0) en une "compétence d'agent" portable, compatible avec 14+ assistants IA (Claude Code, GitHub Copilot, Cursor, OpenCode, Gemini, Codex...).
+
+- Problème adressé : "les invitations vagues aboutissent à des résultats imprévisibles" — SDD-Skill propose une alternative structurée et traçable.
+- Promesse centrale : *"Spec-Driven Development fait des spécifications des artefacts exécutables pilotant directement la génération de code"*, plutôt que de les reléguer à de simples documents. *"SDD-Skill represents a shift toward truly AI-native development."*
+
+### Installation
+
+```
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+```
+
+Gestionnaire de compétences (skilz) :
+```
+pip install skilz
+skilz install https://github.com/SpillwaveSolutions/sdd-skill
+```
+
+### Workflow Greenfield (nouveau projet) — 6 étapes
+
+1. `specify init` — initialisation.
+2. `/speckit.constitution` — définition des principes du projet *(cf. Constitution, section ci-dessus)*.
+3. `/speckit.specify` — spécification des exigences.
+4. `/speckit.plan` — plan technique.
+5. `/speckit.tasks` — décomposition en tâches.
+6. `/speckit.implement` — implémentation.
+
+Commandes optionnelles : `/speckit.clarify`, `/speckit.analyze`, `/speckit.checklist`.
+
+### Workflow Brownfield (code existant) — 7 étapes
+
+1. `/speckit.brownfield` — analyse du code existant.
+2. Initialisation du SDD dans le répertoire.
+3. Génération d'une **constitution reflétant les patterns actuels** du code (plutôt qu'imposée depuis un vide).
+4. Choix d'une stratégie de rétro-ingénierie.
+5. Documentation facultative des fonctionnalités existantes.
+6. Spécification de la nouvelle fonctionnalité.
+7. Implémentation consciente de l'intégration avec l'existant.
+
+### Pilotage en langage naturel
+
+- Commandes conversationnelles directes : "Ajouter des notifications par email", "Déplacer user-notifications avant profile-management", "Qu'est-ce qui bloque le tableau de bord admin ?", "De quoi dépend user-authentication ?"
+- Réponses sous forme de tableaux de bord, arbres de dépendances, barres de progression — suivi automatique du statut des fonctionnalités (ex. 20 % → 100 %) et détection des blocages.
+
+### Transparence : résumés en 10 points
+
+- Après chaque commande majeure : un résumé en 10 points expliquant décisions, artefacts produits, éléments à revoir, risques, prochaines étapes. Objectif explicite : éliminer la "boîte noire" habituelle des agents IA.
+
+### Écosystème d'intégrations (Spillwave Solutions)
+
+- **Notion Uploader/Downloader** — synchronisation Markdown/images.
+- **Intégration Confluence** — documentation d'entreprise.
+- **Intégration JIRA** — création/lecture de tickets (écho direct au "fossé outillage" et à la Jira Sync Skill vus plus haut).
+- **Agent Skill Viewer** — évaluation de sécurité des compétences installées.
+
+### Avantages revendiqués
+
+- **Prévisibilité** : élimine l'imprévisibilité des prompts vagues.
+- **Qualité accrue** : code plus maintenable et robuste.
+- **Flexibilité** : l'agent aide à "rétablir les specs" en cas de déviation.
+- **Scalabilité multi-projets** : gestion de fonctionnalités complexes sans suivi manuel.
+- **Apprentissage facilité** : rampe d'accès douce vers le SDD complet.
+- **Compatibilité multi-agents** : fonctionne au-delà de Claude Code.
+
+### Limites reconnues par l'auteur
+
+- Fonctionne "légèrement mieux avec Claude Code" — biais potentiel d'implémentation, performance inégale selon les agents (ex. OpenCode "fonctionne bien" mais pas au même niveau).
+- Outil jeune : *"C'était l'une de mes premières compétences écrites. Elle pourrait utiliser de l'amour et du polish."*
+- N'élimine pas le besoin d'apprentissage approfondi du framework GitHub Spec-Kit sous-jacent.
+
+### Synthèse
+
+GitHub Spec-Kit fournit le socle méthodologique open-source du SDD (constitution → specify → plan → tasks → implement) ; SDD-Skill l'emballe en compétence d'agent portable, ajoutant la transparence (résumés en 10 points), le pilotage en langage naturel, et un chemin explicite pour le brownfield — un chaînon souvent négligé par les frameworks purement greenfield.
+
 ## Specs et gestion de projet
 
 Deux modèles valables, selon l'équipe :
@@ -500,4 +577,13 @@ Plan concret pour la semaine :
 - **Résumé** : Liste de 10 bonnes pratiques concrètes pour écrire des specs efficaces à l'ère des agents IA (règle des 5 minutes, Plan/Act mode, atomic slices, modèle System-First, quality gates...).
 - **Points positifs** : format check-list directement actionnable ; couvre des angles peu traités ailleurs (lost-in-the-middle, quality gates, living documentation) ; bonne synthèse finale en 3 principes.
 - **Points négatifs** : certains points recoupent des principes déjà connus sans grand approfondissement (non-goals, constitution) ; aucune source ou étude citée pour étayer des affirmations comme la "règle des 5 minutes".
+- *(Traité le 2026-07-17)*
+
+### Unlocking AI-Native Development: Spec-Driven Development for Dummies
+
+- **Auteur / date** : Rick Hightower, Spillwave Solutions (Medium), 17 janvier 2026.
+- **Lien** : https://pub.spillwave.com/unlocking-ai-native-development-spec-driven-development-for-dummies-84e1eb0c25f3
+- **Résumé** : Présente SDD-Skill, une compétence d'agent open-source bâtie sur GitHub Spec-Kit, qui structure le SDD en commandes slash (`/speckit.constitution`, `.specify`, `.plan`, `.tasks`, `.implement`) pour le greenfield et le brownfield, avec pilotage en langage naturel et résumés de transparence.
+- **Points positifs** : workflows greenfield ET brownfield tous deux détaillés (le brownfield est souvent le parent pauvre des autres articles) ; compatibilité revendiquée avec 14+ agents IA, pas seulement Claude ; honnêteté rare sur les limites de son propre outil ("pourrait utiliser de l'amour et du polish").
+- **Points négatifs** : article à visée promotionnelle pour l'outil de l'auteur (SDD-Skill/Spillwave) ; l'auteur admet lui-même un biais de performance en faveur de Claude Code, ce qui nuance la promesse d'agnosticisme ; peu de recul (outil jeune, retours d'usage limités).
 - *(Traité le 2026-07-17)*
