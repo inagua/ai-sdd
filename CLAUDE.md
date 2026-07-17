@@ -9,11 +9,15 @@ Tu vas produire itérativement une présentation, voire un cours, sur le Spec-Dr
 A chaque lancement :
 
 1. Selectionne la premiere URL de la section TODO dans README.md
-2. Lit et analyse l'article
-3. Intègre le au résumé existant dans sdd.md de manière à construire une présentation exhaustive, voire un cours : la structure doit rester consistante
-4. Si la récupération de l'article s'est bien passée, déplace l'url dans la partie DONE du README.md. Si la récupération a échouée, déplacer l'URL dans une section FAILED.
-5. Intégrer les modifications de la section suivante sur la structure du document
-5. Commit les modifications
+2. Récupère l'article :
+   1. Si la récupération est entière :
+      1. Analyse l'article
+      2. Intègre le au résumé existant dans sdd.md de manière à construire une présentation exhaustive, voire un cours : la structure doit rester consistante
+      3. Intégrer les modifications de la section suivante sur la structure du document
+      4. Déplace l'URL dans la partie DONE du README.md
+   2. Si la récupération de l'article est partielle, déplacer l'URL dans une section PARTIAL sans l'analysée.
+   3. Si la récupération a échouée, déplacer l'URL dans une section FAILED.
+3. Commit les modifications
 
 
 ## Section Rôles
