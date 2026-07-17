@@ -18,13 +18,14 @@
 12. [Outils du terrain : GitHub Spec-Kit et SDD-Skill](#outils-du-terrain--github-spec-kit-et-sdd-skill)
 13. [AgentSpec : le SDD appliqué à l'ingénierie de données](#agentspec--le-sdd-appliqué-à-lingénierie-de-données)
 14. [SAGE : combiner SDD, BDD et Harness Engineering](#sage--combiner-sdd-bdd-et-harness-engineering)
-15. [Specs et gestion de projet](#specs-et-gestion-de-projet)
-16. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
-17. [Mise en pratique](#mise-en-pratique)
-18. [Au-delà du code](#au-delà-du-code)
-19. [Par où commencer](#par-où-commencer)
-20. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
-21. [Sources](#sources)
+15. [AI-DLC : le cycle de vie de développement piloté par l'IA (AWS)](#ai-dlc--le-cycle-de-vie-de-développement-piloté-par-lia-aws)
+16. [Specs et gestion de projet](#specs-et-gestion-de-projet)
+17. [Le fossé outillage : synchroniser specs et outils PM](#le-fossé-outillage--synchroniser-specs-et-outils-pm)
+18. [Mise en pratique](#mise-en-pratique)
+19. [Au-delà du code](#au-delà-du-code)
+20. [Par où commencer](#par-où-commencer)
+21. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
+22. [Sources](#sources)
 
 ## Timeline
 
@@ -37,8 +38,11 @@ Jalons historiques importants du SDD (les dates de publication des articles trai
 | 2020 | Sam Hatoum achète le nom de domaine specdriven.com. |
 | 2025 | Sean Grove donne la conférence *"The New Code"* à l'AI Engineer World's Fair — l'événement le plus souvent cité comme déclencheur de l'adoption grand public du terme par l'industrie de l'IA. |
 | 14 juillet 2025 | AWS lance en preview publique **Kiro**, IDE agentique organisé autour du spec-driven development (annoncé par Nikhil Swaminathan et Deepak Singh). |
+| 31 juillet 2025 | AWS publie l'**AI-Driven Development Life Cycle (AI-DLC)**, méthodologie AI-native en 3 phases (Inception/Mob Elaboration, Construction/Mob Construction, Operations), sur le blog AWS DevOps & Developer Productivity (Raja SP). |
 | 2 septembre 2025 | GitHub annonce **Spec Kit**, toolkit open-source pour le spec-driven development. |
 | 14 novembre 2025 | Première release taguée de GitHub Spec Kit (v0.0.81). |
+| Novembre 2025 | AWS open-source les règles de workflow AI-DLC (dépôt `awslabs/aidlc-workflows`). |
+| 1-5 décembre 2025 | AWS re:Invent 2025 — session dédiée à l'AI-DLC (DVT214, Anupam Mishra et Raja SP), avec des gains de productivité revendiqués de 3-10x (jusqu'à 10-15x sur certains engagements clients, ex. Wipro). |
 | Mars 2026 | Kiro devient disponible en accès général (après une phase réservée aux startups). |
 | 16 juin 2026 | GitHub Spec Kit atteint la v0.11.0, avec intégration de 30+ agents de codage IA (Copilot, Claude Code, Cursor, Gemini CLI, Codex CLI...). |
 
@@ -54,6 +58,7 @@ Personnes notables qui façonnent le mouvement SDD, au fil des articles traités
 - **Nikhil Swaminathan et Deepak Singh** (AWS) — ont annoncé Kiro, l'IDE agentique spec-driven d'Amazon, le 14 juillet 2025.
 - **Rick Hightower** — architecte Claude certifié par Anthropic, ancien cadre technologique (Apple, Capital One, NFL) ; créateur de SDD-Skill (Spillwave Solutions), compétence d'agent bâtie sur GitHub Spec-Kit *(cf. article "Unlocking AI-Native Development")*.
 - **Luan Moreno Maciel** — créateur d'AgentSpec, système spec-driven open-source pour l'ingénierie de données (58 agents spécialisés, 24 domaines de connaissance) *(cf. article "My Workflow with Claude")*.
+- **Raja SP** (Principal Solutions Architect, AWS) — auteur du billet fondateur de l'AI-Driven Development Life Cycle (AI-DLC), publié le 31 juillet 2025 sur le blog AWS DevOps & Developer Productivity ; co-présentateur de la session AI-DLC à re:Invent 2025 avec Anupam Mishra *(cf. article "What is the AI-Driven Development Life Cycle")*.
 
 ## Rôles & Responsabilités
 
@@ -64,6 +69,7 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 - Valide les specs avant implémentation, y compris dans les workflows API-first (revue de conception impliquant systématiquement le produit, cf. OpenSpec).
 - Peut piloter la synchronisation Specs → Jira (push des AC en epics/stories) sans dupliquer manuellement le travail (Rusev, Kishan).
 - Risque identifié en l'absence de synchronisation outillée : maintien d'un "backlog fantôme" en parallèle des specs (Kishan).
+- Dans AI-DLC, l'unité de planification n'est plus l'epic mais la "Unit of Work", produite par l'IA à partir de l'intention métier pendant la phase Inception ("Mob Elaboration") et validée collectivement par l'équipe en temps réel plutôt que rédigée seul en amont (AI-DLC / AWS).
 
 ### Développeur
 - Doit mettre à jour la spec **avant** d'écrire du code — règle unique du workflow quotidien (Rusev).
@@ -87,6 +93,7 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 - Les "replans" délibérés entre phases (Santhoopa) et le tracking automatique de statut des fonctionnalités (Hightower) recoupent directement les rituels de sprint planning/review — le SDD ne remplace pas ces rituels mais leur donne une source de vérité commune plutôt que des tickets qui divergent.
 - Doit arbitrer entre le modèle "Specs + Jira" et le modèle "Specs + dossier `/tasks`" selon la maturité et la taille de l'équipe (Rusev).
 - Quand la synchronisation specs ↔ outil PM fonctionne, les sprint reviews accélèrent : les mêmes items sont en revue que ceux qui pilotent réellement le code, ce qui simplifie l'animation des rituels (Kishan).
+- Dans AI-DLC, le sprint classique est remplacé par le "bolt" — cycle plus court et plus intense, mesuré en heures ou jours ; les rituels "mob elaboration" et "mob construction" reprennent l'esprit du mob programming agile mais appliqué à la collaboration humain-IA plutôt qu'humain-humain (AI-DLC / AWS).
 
 ### Ingénieur Data / Data Engineer
 - Rôle explicitement pris en charge par un framework dédié : AgentSpec applique le SDD à l'ingénierie de données via 58 agents spécialisés (dbt, Spark, Airflow, Terraform...) et 24 domaines de connaissance, remplaçant l'improvisation "à partir de zéro à chaque pipeline" par une base de connaissance persistante (Uriel / AgentSpec).
@@ -160,6 +167,13 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Composants cités : cartographie de résistance de l'équipe, évaluation de maturité/disponibilité, portes de qualité CI/CD, structure de programme pilote.
 - Détail des 7 étapes non accessible (article paywallé) — *(cf. section "Adopter le SDD en équipe" plus haut pour le détail disponible et la limite de la source.)*
 
+### AI-DLC (AWS)
+- Méthodologie officielle AWS (Raja SP, 31 juillet 2025), remplaçant l'intégralité du cycle de vie logiciel plutôt que d'ajouter une étape de spec au processus existant.
+- Workflow en 3 phases : Inception ("Mob Elaboration") → Construction ("Mob Construction") → Operations, avec exécution pilotée par l'IA sous supervision humaine ("AI proposes, human approves").
+- Vocabulaire propre : "bolts" (au lieu de sprints), "Units of Work" (au lieu d'epics).
+- Règles de workflow open-sourcées en novembre 2025 (`awslabs/aidlc-workflows`), utilisables comme steering rules pour agents de codage.
+- *(Détails complets : section "AI-DLC" plus bas.)*
+
 ### Tableau comparatif
 
 | Framework | Créateur | Périmètre | Compatibilité agents | Workflow | Idéal pour |
@@ -170,6 +184,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | AgentSpec | Luan Moreno Maciel | Ingénierie de données | Claude Code (plugin) | Brainstorm → Define → Design → Build → Ship → Iterate | Pipelines de données complexes, équipes data |
 | SAGE | Gustavo Barbosa | Généraliste, multi-plateforme (mobile/backend) | Claude, Cursor, Copilot, ChatGPT | Spec → Assert → Generate → Export | Équipes multi-disciplines (mobile/iOS/backend/QA/PM) sans outil dédié à installer |
 | Runbook de transition (Wasowski) | Jaroslaw Wasowski | Conduite du changement, pas un outil technique | Agnostique | 7 étapes (détail non accessible) sur 6-8 semaines | Équipes en transition vers le SDD à grande échelle |
+| AI-DLC | AWS (Raja SP) | Cycle de vie logiciel complet | Agents de codage IA via steering rules open-source | Inception (Mob Elaboration) → Construction (Mob Construction) → Operations | Organisations voulant remplacer le SDLC/agile classique par un cycle piloté par l'IA |
 | bmad-method | — (non détaillé) | Généraliste (à confirmer) | — | — | À compléter |
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
 | `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
@@ -622,6 +637,31 @@ Gustavo Barbosa (ingénieur Android senior) part d'un problème concret : copier
 - **MCP Confluence/Notion/Obsidian** — publie `doc.md` en externe.
 - Compatible avec Claude, Cursor, GitHub Copilot, ChatGPT ou tout IA suivant des instructions — aucune installation requise. Prompts disponibles dans le dépôt du projet.
 
+## AI-DLC : le cycle de vie de développement piloté par l'IA (AWS)
+
+Contrairement aux frameworks précédents (nés d'une pratique individuelle ou d'un article de blog), l'**AI-Driven Development Life Cycle (AI-DLC)** est une méthodologie officielle d'AWS, publiée le 31 juillet 2025 par Raja SP (Principal Solutions Architect) sur le blog AWS DevOps & Developer Productivity, puis présentée à re:Invent 2025 (session DVT214, avec Anupam Mishra). Elle propose un remplacement complet du cycle de vie logiciel traditionnel plutôt qu'un simple ajout de spec au processus existant — l'article de Dhaval Thakur en offre une vulgarisation grand public.
+
+- Thèse : le SDLC traditionnel est *"lent, rigide et plein de longues réunions"*, avec des rôles humains séquentiels (analystes métier, chefs de projet, développeurs, testeurs) qui se passent le relais. *"AI-DLC throws that old playbook out the window."*
+- Deux dimensions fondatrices : **exécution pilotée par l'IA avec supervision humaine** (l'IA élabore les plans et demande des clarifications, l'humain tranche les décisions critiques) et **collaboration d'équipe dynamique** (l'équipe se réunit en temps réel pendant que l'IA gère les tâches routinières).
+- Principe central : *"l'IA élabore un plan, pose des questions de clarification pour obtenir du contexte, et n'implémente les solutions qu'après validation humaine."* — résumé par la formule "AI proposes, human approves".
+
+### Les trois phases
+
+1. **Inception — "Mob Elaboration"** : l'IA transforme l'intention métier en exigences, user stories et unités de travail détaillées ; toute l'équipe valide collectivement les questions et propositions de l'IA en temps réel.
+2. **Construction — "Mob Construction"** : à partir du contexte validé en Inception, l'IA propose architecture logique, modèles de domaine, code et tests ; l'équipe apporte des clarifications en temps réel sur les décisions techniques et architecturales.
+3. **Operations** : l'IA applique le contexte accumulé pour gérer l'infrastructure as code et les déploiements, sous supervision de l'équipe.
+
+### Vocabulaire et rituels revisités
+
+- Les **sprints** sont remplacés par des **"bolts"** — cycles de travail plus courts et plus intenses, mesurés en heures ou en jours plutôt qu'en semaines.
+- Les **epics** sont remplacés par des **"Units of Work"**.
+- Les rituels classiques (mob elaboration, mob construction) reprennent l'esprit du mob programming agile, mais appliqué à la collaboration humain-IA plutôt qu'humain-humain.
+
+### Diffusion et résultats revendiqués
+
+- Règles de workflow open-sourcées en novembre 2025 (dépôt `awslabs/aidlc-workflows`), utilisables comme "steering rules" pour des agents de codage IA.
+- Gains de productivité revendiqués : 3-10x en général, jusqu'à 10-15x sur certains engagements clients selon AWS (ex. Wipro : environ trois mois de travail planifié compressés en une vingtaine d'heures) — chiffres présentés par AWS, non vérifiés indépendamment.
+
 ## Specs et gestion de projet
 
 Deux modèles valables, selon l'équipe :
@@ -908,4 +948,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Critique la manière dont l'industrie traite les fichiers d'instructions pour agents (`CLAUDE.md`, `AGENTS.md`, `DESIGN.md`, Spec Kit...) comme des alternatives interchangeables et fiables comme de la configuration, alors qu'ils ne sont que du texte injecté au prompt, potentiellement ignoré par le modèle ; appuie l'argument sur un cas documenté de fichier `CLAUDE.md` à 42 000+ tokens/tour et une étude ETH Zurich montrant un surcoût de 20%+ pour les fichiers générés automatiquement sans gain d'efficacité.
 - **Points positifs** : angle rare et concret (taxonomie des formats de spec pour agents, pas seulement la spec produit) ; preuves chiffrées et sourcées (étude ETH Zurich, cas réel documenté) plutôt que des affirmations non étayées ; remet utilement en question un excès d'enthousiasme non critique envers ces fichiers, en cohérence avec l'esprit "MECE"/"pas de bloat" déjà rencontré dans d'autres articles.
 - **Points négatifs** : article majoritairement paywallé — la répartition précise des 6 formats en 2 familles ainsi que la matrice de recommandation finale n'ont pas pu être récupérées malgré plusieurs tentatives ; 2 des 6 formats cités n'ont même pas pu être identifiés par leur nom.
+- *(Traité le 2026-07-17)*
+
+### What is the AI-Driven Development Life Cycle (AI-DLC)
+
+- **Auteur / date** : Dhaval Thakur, Medium, 17 mai 2026.
+- **Lien** : https://dhavalthakur.medium.com/what-is-the-ai-driven-development-life-cycle-ai-dlc-fe14b1fe4c61
+- **Résumé** : Vulgarisation grand public de l'AI-Driven Development Life Cycle (AI-DLC), méthodologie officielle d'AWS en 3 phases (Inception/Mob Elaboration, Construction/Mob Construction, Operations) qui remplace le SDLC traditionnel par une exécution pilotée par l'IA sous supervision humaine ("AI proposes, human approves"), avec sprints devenant "bolts" et epics devenant "Units of Work".
+- **Points positifs** : accessible et court, bon point d'entrée sur un sujet peu couvert ailleurs dans les sources traitées (remplacement du cycle de vie complet plutôt que simple ajout de spec) ; a permis de retrouver et vérifier la source primaire AWS (billet de Raja SP du 31 juillet 2025, session re:Invent 2025 DVT214) qui documente bien mieux le sujet.
+- **Points négatifs** : article court d'un blogueur tiers, pas la source primaire — ne mentionne ni AWS ni Raja SP comme origine, ni dates précises, ni le dépôt open-source `awslabs/aidlc-workflows` ; les chiffres de gains de productivité (3-10x, jusqu'à 10-15x) proviennent de communications AWS non vérifiées indépendamment.
 - *(Traité le 2026-07-17)*

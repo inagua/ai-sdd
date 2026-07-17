@@ -1,6 +1,5 @@
 ## TODO
 
-- https://dhavalthakur.medium.com/what-is-the-ai-driven-development-life-cycle-ai-dlc-fe14b1fe4c61
 - https://medium.com/predict/spec-driven-development-with-ai-coding-agents-the-definitive-guide-453fba1baf39
 - https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50
 - https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734
@@ -22,3 +21,4 @@
 - https://levelup.gitconnected.com/vibe-coding-vs-sdd-ai-pair-programming-and-spec-driven-development-in-practice-fef0eb439f4b
 - https://medium.com/@gustavobarbosab/ai-coding-workflow-harness-engineering-sdd-and-bdd-in-practice-bcd8aefb1646
 - https://medium.com/@wasowski.jarek/6-ai-spec-formats-2-families-1-uncomfortable-truth-efb10bd5cb9b
+- https://dhavalthakur.medium.com/what-is-the-ai-driven-development-life-cycle-ai-dlc-fe14b1fe4c61
