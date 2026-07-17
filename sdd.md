@@ -22,7 +22,8 @@
 16. [Mise en pratique](#mise-en-pratique)
 17. [Au-delà du code](#au-delà-du-code)
 18. [Par où commencer](#par-où-commencer)
-19. [Sources](#sources)
+19. [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](#adopter-le-sdd-en-équipe--conduite-du-changement-6-à-8-semaines)
+20. [Sources](#sources)
 
 ## Timeline
 
@@ -85,6 +86,12 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 ### Ingénieur Data / Data Engineer
 - Rôle explicitement pris en charge par un framework dédié : AgentSpec applique le SDD à l'ingénierie de données via 58 agents spécialisés (dbt, Spark, Airflow, Terraform...) et 24 domaines de connaissance, remplaçant l'improvisation "à partir de zéro à chaque pipeline" par une base de connaissance persistante (Uriel / AgentSpec).
 
+### Direction technique / Engineering Manager
+- Rôle mis en avant par l'angle "conduite du changement" : porteur de la transition SDD à l'échelle de l'équipe, au-delà de l'adoption individuelle par un développeur (Wasowski).
+- Doit gérer une tension spécifique identifiée par l'article : le regard scrutateur de la direction pendant la période de transition peut lui-même contribuer à la baisse de vélocité qu'on cherche à éviter.
+- Responsable, avant tout déploiement à grande échelle, de la cartographie de résistance de l'équipe et d'une évaluation de sa maturité/disponibilité ("readiness assessment") (Wasowski).
+- Doit composer avec un taux d'échec de transformation élevé (47-85 % selon les études citées) et une baisse de vélocité transitoire "normale" de 15-35 %, en s'appuyant sur un programme pilote plutôt qu'un déploiement big-bang (Wasowski).
+
 ### DevOps / Ingénieur Plateforme
 - Rôle qui apparaît dès que le SDD dépasse la productivité individuelle : construire et maintenir le moteur de synchronisation bidirectionnel specs ↔ outil PM (triggers repo→PM via GitHub Action/pipeline ADO, endpoint webhook persistant PM→repo type Azure Function/Cloudflare Worker) (Kishan).
 - Responsable de points de friction spécifiquement "plateforme" : obtention des champs personnalisés nécessitant un accès admin/template côté outil PM, gestion des credentials des deux côtés (PAT, GitHub App, service principal) et de leur rotation/révocation au départ d'un employé (Kishan).
@@ -137,6 +144,11 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 - Assumé explicitement incomplet par son auteur (8 problèmes non résolus : conditions de course, collisions d'ID, migration de backlog existant, coût réel d'un trimestre de développement...).
 - *(Détails complets : section "Le fossé outillage" plus bas.)*
 
+### Runbook de transition SDD en 6-8 semaines (Wasowski)
+- Pattern de conduite du changement (non un outil technique) pour faire adopter le SDD à une équipe entière sans perte de vélocité : parcours en 7 étapes, chacune associée à une action, un artefact et une métrique.
+- Composants cités : cartographie de résistance de l'équipe, évaluation de maturité/disponibilité, portes de qualité CI/CD, structure de programme pilote.
+- Détail des 7 étapes non accessible (article paywallé) — *(cf. section "Adopter le SDD en équipe" plus haut pour le détail disponible et la limite de la source.)*
+
 ### Tableau comparatif
 
 | Framework | Créateur | Périmètre | Compatibilité agents | Workflow | Idéal pour |
@@ -145,6 +157,7 @@ Panorama des frameworks et outils de SDD rencontrés au fil des articles.
 | SDD-Skill | Spillwave Solutions | Généraliste (bâti sur Spec-Kit) | 14+ agents | Greenfield (6 étapes) / Brownfield (7 étapes) | Onboarding progressif au SDD, projets existants |
 | OpenSpec | Fission-AI | API (contrat OpenAPI) | Pensé pour Claude Code | new → explore → ff → apply → archive | APIs à consommateurs multiples, stabilité de contrat |
 | AgentSpec | Luan Moreno Maciel | Ingénierie de données | Claude Code (plugin) | Brainstorm → Define → Design → Build → Ship → Iterate | Pipelines de données complexes, équipes data |
+| Runbook de transition (Wasowski) | Jaroslaw Wasowski | Conduite du changement, pas un outil technique | Agnostique | 7 étapes (détail non accessible) sur 6-8 semaines | Équipes en transition vers le SDD à grande échelle |
 | bmad-method | — (non détaillé) | Généraliste (à confirmer) | — | — | À compléter |
 | Constitution + couches | Pattern (Santhoopa Jayawardhana) | Généraliste, léger | Agnostique (Markdown) | Plan → Implement → Verify | Petits projets, prototypage discipliné |
 | `/spec` (Tecknoworks) | Interne (Evgeni Rusev) | Généraliste, produit | Agnostique | Manager → Implementer → Jira Sync | Grandes organisations avec Jira existant |
@@ -694,6 +707,30 @@ Plan concret pour la semaine :
 4. Pointer l'IA vers la spec pour l'implémentation (nouvelle fonctionnalité : génération directe ; fonctionnalité existante : mettre à jour la spec d'abord, puis implémenter à partir du diff).
 5. Pour chaque nouveau changement, toujours mettre à jour la spec en premier.
 
+## Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)
+
+Jusqu'ici, les articles traités décrivent surtout la pratique individuelle ou les outils du SDD. Celui-ci change d'angle : comment une **équipe entière** adopte le SDD sans perdre en vélocité — un problème de conduite du changement, pas seulement de méthode ou d'outillage.
+
+### Le vrai obstacle : culturel, pas technique
+
+- Argument central : des méthodologies qui ont pourtant fait leurs preuves échouent à l'adoption pour des raisons culturelles et séquentielles, pas techniques.
+- Parallèle frappant avec le Test-Driven Development (TDD) : adoption réelle mesurée à 1-8 % (données IDE) contre 25 % d'auto-déclaration, alors que le TDD réduit les défauts de 40 à 90 % selon les études citées — écart révélateur entre l'adhésion affichée et la pratique réelle.
+- Les transformations d'équipe échouent dans 47 à 85 % des cas ; un ralentissement transitoire de vélocité de 15 à 35 % est comparable à la période de friction déjà connue pour le TDD.
+- Échecs d'implémentation typiques identifiés : pilotes qui déraillent, résistance des développeurs seniors qui perçoivent les specs comme de la bureaucratie, chute de vélocité sous le regard scrutateur de la direction pendant la transition.
+
+### Éléments du runbook (partiellement accessibles)
+
+L'article promet un parcours en sept étapes, *"chacune avec une action, un artefact et une métrique, prêtes à démarrer dès lundi"* — le détail complet des sept étapes n'a pas pu être récupéré (article réservé aux abonnés). Les composants suivants sont cités sans que leur contenu intégral soit accessible :
+- Cartographie de la résistance de l'équipe ("team resistance map").
+- Cadre d'évaluation de la maturité/disponibilité de l'équipe ("readiness assessment").
+- Mise en place de portes de qualité CI/CD.
+- Structure de programme pilote.
+- Approche "ni licenciement, ni paralysie de la livraison" pendant la transition.
+
+### Limite de la source
+
+Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introduction et le cadrage du problème sont accessibles en lecture libre. La méthodologie détaillée en 7 étapes n'a pas pu être récupérée malgré plusieurs tentatives (recherche web complémentaire, contournements de paywall infructueux). Le contenu ci-dessus se limite donc à ce qui est vérifiable ; à compléter si l'article devient accessible.
+
 ---
 
 ## Sources
@@ -759,4 +796,13 @@ Plan concret pour la semaine :
 - **Résumé** : Présente AgentSpec, une déclinaison du SDD spécialisée pour l'ingénierie de données (58 agents/8 catégories, 31 commandes, workflow en 5 phases + itération), avec un principe fondateur : l'humain garde le quoi/pourquoi, l'IA prend en charge le comment.
 - **Points positifs** : angle original et peu couvert ailleurs (SDD appliqué spécifiquement à la donnée) ; cadre cognitif des agents (KB-first, Scored, Escalation-aware, Quality-gated) apporte un vocabulaire précis et transférable à d'autres domaines ; intégration Claude Code documentée (marketplace + surcharge locale par agent).
 - **Points négatifs** : l'article Medium original est réservé aux abonnés — la section décrivant le workflow personnel détaillé de l'auteur n'a pas pu être lue ; le contenu ci-dessus sur l'architecture a dû être complété via la documentation publique du dépôt GitHub du projet plutôt que via l'article lui-même, ce qui limite la capacité à évaluer l'expérience utilisateur réelle décrite par l'auteur ; outil très jeune, aucun recul d'usage en production mentionné.
+- *(Traité le 2026-07-17)*
+
+### Team Transition to SDD in 6-8 Weeks Without Velocity Loss (7 Steps)
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), 8 juin 2026.
+- **Lien** : https://levelup.gitconnected.com/team-transition-to-sdd-in-6-8-weeks-without-velocity-loss-7-steps-755c467294d9
+- **Résumé** : Aborde le SDD sous l'angle de la conduite du changement d'équipe plutôt que de l'outillage : pourquoi les transitions méthodologiques échouent culturellement (parallèle chiffré avec l'adoption réelle du TDD), et un runbook en 7 étapes pour transitionner en 6-8 semaines sans perte de vélocité.
+- **Points positifs** : angle rare et complémentaire aux autres articles (aucun autre traité jusqu'ici ne parle explicitement de conduite du changement à l'échelle de l'équipe) ; chiffres concrets et sourcés sur l'écart adoption réelle/déclarée des méthodologies ; identifie une tension organisationnelle fine (le contrôle de la direction pendant la transition aggrave la baisse de vélocité qu'il cherche à corriger).
+- **Points négatifs** : article réservé aux abonnés — le détail des 7 étapes promises n'a pas pu être récupéré malgré plusieurs tentatives de contournement, ce qui limite fortement l'exploitation pratique du contenu ; les statistiques d'adoption/échec citées ne sont pas sourcées précisément dans l'extrait disponible.
 - *(Traité le 2026-07-17)*

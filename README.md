@@ -1,6 +1,5 @@
 ## TODO
 
-- https://levelup.gitconnected.com/team-transition-to-sdd-in-6-8-weeks-without-velocity-loss-7-steps-755c467294d9
 - https://levelup.gitconnected.com/vibe-coding-vs-sdd-ai-pair-programming-and-spec-driven-development-in-practice-fef0eb439f4b
 - https://medium.com/@gustavobarbosab/ai-coding-workflow-harness-engineering-sdd-and-bdd-in-practice-bcd8aefb1646
 - https://medium.com/@wasowski.jarek/6-ai-spec-formats-2-families-1-uncomfortable-truth-efb10bd5cb9b
@@ -22,3 +21,4 @@
 - https://medium.com/@rajanonly98/spec-driven-development-with-openspec-and-claude-code-c289c4882541
 - https://pub.spillwave.com/unlocking-ai-native-development-spec-driven-development-for-dummies-84e1eb0c25f3
 - https://medium.com/@lorenzouriel/my-workflow-with-claude-spec-driven-development-with-agentspec-82e9003f8445
+- https://levelup.gitconnected.com/team-transition-to-sdd-in-6-8-weeks-without-velocity-loss-7-steps-755c467294d9
