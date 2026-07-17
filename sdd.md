@@ -250,6 +250,7 @@ La gouvernance du SDD ne repose aujourd'hui sur aucun cadre unifié : elle est a
   - **Débat bug vs fonctionnalité** : si le système ne correspond pas à la spec → bug ; si le comportement n'est pas dans la spec → demande de fonctionnalité.
 - Avec une spec, l'IA dispose de la vue complète : **Goals**, **Non-goals**, **Constraints**, **Acceptance criteria** — elle ne devine plus les limites, elle les lit.
 - Simplifie la reprise de tâches par un tiers (junior, autre équipe, IA) : "c'est dans /specs/reporting.md, prends-le en main."
+- Formule qui recoupe l'idée de "spec comme document de gouvernance" : *"raw speed without precision is not an asset; it is a liability"* — sans méthodologie disciplinée pour communiquer les exigences à l'agent, le cycle prompt → sortie → correction d'erreurs → répétition se dégrade à mesure que la complexité augmente (Chandrayan).
 
 ### Vigilance dormante : le vrai coût cognitif du vibe coding
 
@@ -1000,4 +1001,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Vulgarisation grand public de l'AI-Driven Development Life Cycle (AI-DLC), méthodologie officielle d'AWS en 3 phases (Inception/Mob Elaboration, Construction/Mob Construction, Operations) qui remplace le SDLC traditionnel par une exécution pilotée par l'IA sous supervision humaine ("AI proposes, human approves"), avec sprints devenant "bolts" et epics devenant "Units of Work".
 - **Points positifs** : accessible et court, bon point d'entrée sur un sujet peu couvert ailleurs dans les sources traitées (remplacement du cycle de vie complet plutôt que simple ajout de spec) ; a permis de retrouver et vérifier la source primaire AWS (billet de Raja SP du 31 juillet 2025, session re:Invent 2025 DVT214) qui documente bien mieux le sujet.
 - **Points négatifs** : article court d'un blogueur tiers, pas la source primaire — ne mentionne ni AWS ni Raja SP comme origine, ni dates précises, ni le dépôt open-source `awslabs/aidlc-workflows` ; les chiffres de gains de productivité (3-10x, jusqu'à 10-15x) proviennent de communications AWS non vérifiées indépendamment.
+- *(Traité le 2026-07-17)*
+
+### Spec-Driven Development with AI Coding Agents: The Definitive Guide
+
+- **Auteur / date** : Pramod Chandrayan, Predict (Medium), 3 mai 2026.
+- **Lien** : https://medium.com/predict/spec-driven-development-with-ai-coding-agents-the-definitive-guide-453fba1baf39
+- **Résumé** : Présente le SDD comme document de gouvernance faisant des spécifications structurées le livrable premier du développement logiciel, en réaction à l'échec du "vibe coding" (cycle prompt → sortie → correction qui se dégrade avec la complexité) avec les agents modernes (Claude Code, Copilot, Cursor, Windsurf).
+- **Points positifs** : bonne formule de synthèse ("raw speed without precision is not an asset; it is a liability") qui recoupe et renforce les constats déjà documentés (Rusev, Wasowski) sur les limites du vibe coding en contexte de production.
+- **Points négatifs** : article "Member-only story" quasi intégralement paywallé — seuls l'introduction et le titre de la première sous-section ("The Failure Mode of Vibe Coding") ont pu être récupérés malgré plusieurs tentatives ; le contenu annoncé de 17 minutes de lecture (guide "définitif") reste très largement inaccessible, aucune méthodologie ni framework propre n'a pu être vérifié.
 - *(Traité le 2026-07-17)*
