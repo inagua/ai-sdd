@@ -283,6 +283,18 @@ Angle critique et historique (Wasowski) : le SDD ne serait pas une idée nouvell
 - Principe central : **le code devient dérivé de la spec ; la spec devient le contrat.** (Inversion par rapport à l'approche classique où le code est la source de vérité et la doc devient vite obsolète.)
 - Ce qui dérive de la spec : code source, tests, tâches, documentation. Un changement de spec propage un changement dans tout ce qui en dépend.
 
+### Il n'existe pas "un" SDD : trois niveaux, la plupart des équipes bloquées au niveau 1 (Wasowski)
+
+Thèse centrale : le terme "Spec-Driven Development" recouvre en réalité **trois pratiques distinctes** sous une même étiquette, ce qui produit des désalignements dès que deux personnes en discutent en pensant parler de la même chose. La citation d'ouverture de l'article (attribuée à Confucius) donne le ton : *"Le début de la sagesse, c'est d'appeler les choses par leur nom."*
+
+- Les trois niveaux identifiés, par ordre croissant d'engagement :
+  1. **Spec-first** — la spec est écrite avant le code, mais reste un document de départ ; rien ne garantit qu'elle continue à refléter le système une fois l'implémentation lancée.
+  2. **Spec-anchored** — la spec sert de point d'ancrage vérifié en continu pendant le développement (proche, dans ce document, du pattern Constitution + specs par fonctionnalité ou de la boucle Plan → Implement → Verify).
+  3. **Spec-as-source** — la spec devient la véritable source de vérité dont le code est entièrement dérivé et régénérable (proche, dans ce document, de l'esprit d'OpenSpec ou du principe "le diff est le contrat").
+- Constat central : la plupart des équipes opèrent au niveau 1 (spec-first) tout en supportant, sans le savoir, une partie des coûts des niveaux supérieurs — sans en retirer les bénéfices correspondants.
+- Recommandation de l'auteur : avant de vouloir "adopter le SDD", une équipe devrait d'abord identifier à quel niveau elle se situe réellement, puis calculer le coût d'un passage au niveau supérieur, plutôt que de traiter le SDD comme un choix binaire adopté/non adopté.
+- *(Article "Member-only story" très majoritairement paywallé — les définitions précises de chaque niveau telles que formulées par l'auteur, l'analyse des "trois outils réels" citée en apport de preuve, et le détail chiffré n'ont pas pu être récupérés malgré plusieurs tentatives ; les rapprochements avec les patterns déjà traités dans ce document ci-dessus sont une lecture personnelle, pas une citation de l'auteur.)*
+
 ### Spec vs ticket Jira vs PRD
 
 | Artefact | Forme | Horizon temporel |
@@ -1033,4 +1045,13 @@ Article Medium réservé aux abonnés ("Member-only story") ; seuls l'introducti
 - **Résumé** : Situe le SDD comme la troisième itération d'un même modèle d'abstraction déjà tenté et déjà retombé deux fois : l'Information Engineering (échec du programme IRS Tax Systems Modernization, admis en 1997, ~4 milliards de dollars) puis la Model-Driven Architecture/Development (OMG, 2001) ; l'IA aurait levé deux des trois obstacles historiques à l'adoption de la MDD, mais introduit un obstacle inédit : le non-déterminisme de la génération par LLM.
 - **Points positifs** : angle historique rare et bien documenté (précédents vérifiables et datés) qui remet utilement en perspective l'enthousiasme du reste du corpus ; recherche complémentaire a permis de confirmer et dater précisément le précédent IRS/Information Engineering (1986-1997, ~4 Md$) et la formalisation MDA par l'OMG (2001).
 - **Points négatifs** : article très majoritairement paywallé — la nature précise des "trois obstacles" à la MDD (dont deux auraient été levés par l'IA) et la comparaison point par point SDD/MDD n'ont pas pu être récupérées malgré plusieurs tentatives.
+- *(Traité le 2026-07-17)*
+
+### There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), 2 juillet 2026.
+- **Lien** : https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734
+- **Résumé** : Distingue trois niveaux d'engagement SDD sous une même étiquette — spec-first, spec-anchored, spec-as-source — et affirme que la plupart des équipes restent au niveau 1 tout en payant une partie des coûts des niveaux supérieurs sans en tirer les bénéfices.
+- **Points positifs** : taxonomie utile et directement actionnable (permet de situer les patterns déjà rencontrés dans ce document sur une échelle de maturité commune) ; recadre utilement le SDD comme un continuum plutôt qu'un choix binaire adopté/non adopté.
+- **Points négatifs** : article "Member-only story" très majoritairement paywallé — les définitions précises de chaque niveau, l'analyse des "trois outils réels" citée en preuve et les chiffres associés n'ont pas pu être récupérés malgré plusieurs tentatives ; les définitions données dans ce document sont en partie une reconstruction contextuelle, pas une citation directe de l'auteur.
 - *(Traité le 2026-07-17)*

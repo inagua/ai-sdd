@@ -7,7 +7,6 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 
 ### TODO
 
-- https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734
 - https://levelup.gitconnected.com/spec-driven-development-in-open-source-a-different-dynamic-than-in-a-company-a6fae3c46555
 - https://levelup.gitconnected.com/sdd-and-automated-documentation-generation-when-the-spec-becomes-the-source-of-truth-290c380daaac
 - https://medium.com/@enrico.papalini/the-evolution-of-spec-driven-development-c3b5efebb69a
@@ -30,6 +29,7 @@ Projet visant la génération incrémental d'une présentation sur un sujet, bas
 - https://dhavalthakur.medium.com/what-is-the-ai-driven-development-life-cycle-ai-dlc-fe14b1fe4c61
 - https://medium.com/predict/spec-driven-development-with-ai-coding-agents-the-definitive-guide-453fba1baf39
 - https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50
+- https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734
 
 
 ### FAILED
