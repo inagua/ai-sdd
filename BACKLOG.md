@@ -11,7 +11,6 @@ Liste de travail des articles alimentant la base de connaissances [`sdd/`](sdd/0
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- SDD vs. Model-Driven Development: Why History Is Repeating Itself — https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50 (détail des "trois obstacles" à la MDD et comparaison point par point non récupérés)
 - There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One — https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734 (définitions précises des niveaux et analyse des "trois outils réels" non récupérées)
 - Spec-Driven Development in Open Source: A Different Dynamic Than in a Company — https://levelup.gitconnected.com/spec-driven-development-in-open-source-a-different-dynamic-than-in-a-company-a6fae3c46555 (détail de l'exemple chiffré et autres illustrations non récupérés)
 - The Evolution of Spec-Driven Development: Architectures, Methodologies, and Frameworks in AI-Assisted Engineering — https://medium.com/@enrico.papalini/the-evolution-of-spec-driven-development-c3b5efebb69a (seul le résumé/abstract récupéré sur 34 min de contenu annoncé)
