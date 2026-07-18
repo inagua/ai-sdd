@@ -12,6 +12,18 @@ Article déjà partiellement intégré (seuls le cadrage statistique et la thès
 - `BACKLOG.md` : retire l'entrée correspondante de la section PARTIEL.
 - Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
 
+## 2026-07-18 — Spec-Driven Development in Open Source: A Different Dynamic Than in a Company (Wasowski)
+
+Article déjà partiellement intégré (seuls l'argument central et l'exemple chiffré du projet de traduction étaient accessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon.
+
+- `sdd/0500_gouvernance.md` : réécriture complète de la sous-section "Gouvernance en open source vs en entreprise" (trois modèles de gouvernance BDFL/méritocratie/fondation, consensus paresseux, trois cas chiffrés Airflow/CPython/PHP, crise curl liée à l'AI slop, limites de l'IA pour la revue, séquence d'adoption issue-first → ownership → specs lourdes, spectre des réactions 2026, mise en garde finale sur l'absence de preuve solide que la spec réduit les défauts).
+- `sdd/0700_glossaire.md` : ajoute 8 nouvelles entrées (AI slop, BDFL, Edge verification, KEP, Lazy consensus, PEP, Review bandwidth, Synthetic senior).
+- `sdd/sources/spec_driven_development_in_open_source_a_different_dynamic_t.md` : fiche Sources réécrite (résumé, points positifs/négatifs mis à jour, avis sur une possible écriture assistée par IA ajouté).
+- `BACKLOG.md` : retire l'entrée correspondante de la section PARTIEL.
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
+- `sdd/artworks/picture.md` non modifié cette itération (le contenu ajouté — gouvernance open source — ne change pas les concepts visuels centraux du prompt existant).
+- **Commit différé à la demande de l'utilisateur** : en attente de la génération de la nouvelle image header avant de committer.
+
 ## 2026-07-18 — SDD vs. Model-Driven Development: Why History Is Repeating Itself (Wasowski)
 
 Article déjà partiellement intégré (seul l'argument historique général et la citation-clé Böckeler étaient accessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon.
