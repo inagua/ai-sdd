@@ -24,6 +24,7 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
       - Analyse l'article en profondeur.
       - Mets à jour les fichiers pertinents dans sdd/.
       - Crée une fiche dans sdd/sources/[TITRE_ARTICLE].md (Résumé 1-2 lignes, auteur, date, points positifs/négatifs). Donne ton avis sur le fait que l'article est écrit ou pas par une IA.
+      - Met à jour sdd/artworks/picture.md : adapte le(s) prompt(s) d'image header pour qu'ils continuent de refléter fidèlement le contenu et les concepts les plus marquants de la base de connaissances après l'intégration du nouvel article.
       - Déplace l'URL dans DONE.
    - Récupération partielle : Déplace vers PARTIAL.
    - Échec : Déplace vers FAILED.

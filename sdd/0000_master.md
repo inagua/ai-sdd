@@ -2,6 +2,8 @@
 
 > Présentation / cours construit itérativement à partir d'articles sélectionnés. Voir la section **Sources** en bas de fichier pour le détail de chaque article traité.
 
+![](./artworks/picture.png)
+
 ## Table des matières
 
 - [Timeline](0100_timeline.md)

@@ -2,6 +2,8 @@
 
 Base de connaissances exhaustive sur le Spec-Driven Development, construite itérativement à partir de la lecture d'articles, de documentations officielles et de PDF fournis par l'utilisateur. Le contenu est rédigé et maintenu par un agent Claude Code suivant les règles décrites dans [CLAUDE.md](CLAUDE.md).
 
+![](./sdd/artworks/picture.png)
+
 
 ## Contenu
 
@@ -31,11 +33,13 @@ La liste des articles à traiter, en cours de traitement, partiellement récupé
 
 Le détail complet des règles (structure, style, gestion des sources partielles, conventions par section) est dans [CLAUDE.md](CLAUDE.md).
 
+
 ## Prompt type
 
 Pour lancer une itération de traitement, copier-coller simplement :
 
 > Traite le prochain article de la section TODO de BACKLOG.md, ou à défaut le prochain PDF du répertoire `inputs/todo/` s'il y en a, en suivant le workflow décrit dans CLAUDE.md.
+
 
 ## Répertoires annexes
 
