@@ -1,0 +1,9 @@
+### My Workflow with Claude: Spec-Driven Development with AgentSpec
+
+- **Auteur / date** : Lorenzo Uriel, Medium, 17 juin 2026.
+- **Lien** : https://medium.com/@lorenzouriel/my-workflow-with-claude-spec-driven-development-with-agentspec-82e9003f8445
+- **Résumé** : Présente AgentSpec, une déclinaison du SDD spécialisée pour l'ingénierie de données (58 agents/8 catégories, 31 commandes, workflow en 5 phases + itération), avec un principe fondateur : l'humain garde le quoi/pourquoi, l'IA prend en charge le comment. Décrit en détail le workflow personnel réel de l'auteur : les 5 phases avec leurs commandes exactes, les artefacts Markdown nommés produits par chacune, le "contrat cognitif" des agents, et l'extension du framework via Context7 MCP pour des domaines non couverts nativement.
+- **Points positifs** : angle original et peu couvert ailleurs (SDD appliqué spécifiquement à la donnée) ; cadre cognitif des agents (KB-first, Confidence-scored, Escalation-aware, Quality-gated) apporte un vocabulaire précis et transférable à d'autres domaines ; intégration Claude Code documentée (marketplace + surcharge locale par agent) ; **PDF complet fourni par l'utilisateur (2026-07-18)**, ce qui a permis de récupérer intégralement la section personnelle sur le workflow de l'auteur, jusqu'alors inaccessible derrière le paywall Medium — révèle en particulier le mécanisme de "vagues"/artefacts vivants et la citation directe de l'auteur sur la disparition de la documentation obsolète.
+- **Points négatifs** : deux chiffres divergent légèrement entre cette source (5 skills, 23 domaines KB) et la documentation publique du dépôt GitHub consultée précédemment (19 skills, 24 domaines KB) — écart non résolu, signalé dans le texte plutôt que tranché arbitrairement ; outil très jeune, aucun recul d'usage en production mentionné dans l'article.
+- *(Traité le 2026-07-17, complété le 2026-07-18 via PDF intégral fourni par l'utilisateur, archivé dans `inputs/done/`)*
+

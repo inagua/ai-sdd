@@ -1,0 +1,9 @@
+### GitHub Spec-Kit
+- Toolkit open-source de GitHub/Microsoft, annoncé le 2 septembre 2025. Workflow en 4 phases (cyclique selon Böckeler) : **Constitution → Specify → Plan → Tasks** (→ Implement).
+- Intègre 30+ agents de codage IA (Copilot, Claude Code, Cursor, Gemini CLI, Codex CLI...) depuis la v0.11.0 (16 juin 2026).
+- Sert de socle méthodologique à d'autres outils (ex. SDD-Skill s'appuie dessus).
+- Distribué comme CLI (`specify`) ; chaque étape du workflow produit un ou plusieurs fichiers Markdown, et l'outil crée une branche Git dédiée par spec.
+- Concept central : la **"constitution"** — un fichier Markdown de règles immuables, appliqué à chaque changement dans chaque session, qui devient le contrat persistant entre le développeur et l'agent (recoupe le pattern "Constitution + specs par fonctionnalité" documenté plus bas de manière indépendante). Selon Böckeler (Martin Fowler, oct. 2025), l'outil aspire à l'approche "spec-anchored" mais son fonctionnement par branche par spec le rapproche en pratique plutôt du niveau "spec-first".
+- **Version étendue à 7 étapes** décrite par Microsoft (Apoorv Gupta, 10 juin 2026) : Constitution → Specify → **Clarify** (résolution des ambiguïtés) → Plan → Tasks → Implement → **Validate** (vérification du résultat par rapport à la spec). Les deux étapes supplémentaires (Clarify, Validate) n'apparaissent pas dans le workflow en 4-6 étapes décrit par SDD-Skill/Böckeler — signe que le socle Spec-Kit continue d'évoluer et que différentes sources en documentent des versions différentes selon la date de rédaction.
+- Décrit par MarkTechPost (mai 2026) comme "l'outil à la communauté la plus adoptée" du panorama SDD, alors à 93 000 étoiles GitHub (v0.8.7) — cohérent avec la croissance observée jusqu'aux 121 000+ étoiles rapportées par la documentation officielle deux mois plus tard (juillet 2026).
+
