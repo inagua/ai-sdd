@@ -3,6 +3,9 @@
 Liste de travail des articles alimentant la base de connaissances [`sdd/`](sdd/0000_master.md). Chaque URL est traitée puis déplacée dans la section correspondante selon le résultat de la récupération (voir le workflow décrit dans [CLAUDE.md](CLAUDE.md)).
 
 
+Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
+
+
 ## TODO
 
 
@@ -11,7 +14,7 @@ Liste de travail des articles alimentant la base de connaissances [`sdd/`](sdd/0
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One — https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734 (définitions précises des niveaux et analyse des "trois outils réels" non récupérées)
+(Aucun article en attente de complément à ce jour — tous les articles PARTIEL précédents ont été retraités intégralement via des PDF fournis par l'utilisateur.)
 
 
 ## DONE

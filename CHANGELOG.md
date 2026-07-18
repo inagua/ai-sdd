@@ -2,6 +2,18 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-18 — There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One (Wasowski)
+
+Article déjà partiellement intégré (définitions précises des niveaux, analyse des "trois outils réels" et chiffres associés tous inaccessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon. Dernier article de la section PARTIEL — le backlog n'a plus d'article partiellement traité en attente.
+
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : réécriture complète de la sous-section "Il n'existe pas 'un' SDD" (les deux questions qui distinguent les niveaux, test de diagnostic unique, outils par niveau, coût/bénéfice détaillé par niveau — spec drift, spec rot, non-déterminisme + ombre MDD —, trois chiffres de productivité expliqués, cas de production Attractor/StrongDM, piège du saut 1→2, grille de décision par risque système, modèle "on-the-loop").
+- `sdd/0700_glossaire.md` : ajoute 3 nouvelles entrées (Attractor/StrongDM, On-the-loop, spec rot).
+- `sdd/sources/there_is_no_single_sdd_three_levels_exist_and_most_teams_are.md` : fiche Sources réécrite (résumé, points positifs/négatifs, avis sur une possible écriture assistée par IA).
+- `sdd/artworks/picture.md` : enrichit le prompt d'image header — les portes de passage de l'autoroute "SPEC-DRIVEN" sont désormais labellisées LVL1/LVL2/LVL3 pour illustrer la thèse des trois niveaux.
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/` (`inputs/todo/` est maintenant vide).
+- `BACKLOG.md` : retire l'entrée correspondante — la section PARTIEL est maintenant vide.
+- **Commit différé à la demande de l'utilisateur** : `picture.md` ayant été modifié, en attente de la génération de la nouvelle image header avant de committer.
+
 ## 2026-07-18 — SDD and Automated Documentation Generation: When the Spec Becomes the Source of Truth (Wasowski)
 
 Article déjà partiellement intégré (seuls le cadrage statistique et la thèse centrale étaient accessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon.
