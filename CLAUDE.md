@@ -6,7 +6,8 @@ Tu es un expert en ingénierie logicielle, agilité et architecture de l'informa
 ## Structure du Repository
 
 Le projet est organisé de manière modulaire pour faciliter la maintenance :
-- `README.md` : Liste des articles (TODO, DONE, PARTIAL, FAILED).
+- `README.md` : présentation du projet et de sa structure (pas la liste des articles).
+- `BACKLOG.md` : Liste des articles (TODO, DONE, PARTIAL, FAILED).
 - `sdd/0000_master.md` : Le hub central contenant la table des matières et les liens vers les sections.
 - `sdd/` : Fichiers isolés (glossaire.md, roles.md, frameworks.md, gouvernance.md, timeline.md, actors.md).
 - `sdd/frameworks/` : Fiches de synthèse individuelles pour chaque framework rencontré.
@@ -16,7 +17,8 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
 ## Workflow Itératif
 
 À chaque itération :
-1. Sélection : Choisis la première URL de la section TODO du README.md.
+1. Sélection : Choisis la première URL de la section TODO du BACKLOG.md, ou à défaut le premier PDF du répertoire `inputs/todo/`.
+   - **Détection de doublon** : si cet article a déjà été traité auparavant (même URL, même titre, ou contenu déjà couvert par une fiche existante dans `sdd/sources/`), ne pas le retraiter. Retire simplement l'URL de la section TODO, ou déplace le fichier PDF vers `inputs/done/`, sans analyse ni modification de `sdd/`.
 2. Traitement :
    - Récupération réussie :
       - Analyse l'article en profondeur.
