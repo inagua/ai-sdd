@@ -11,8 +11,6 @@ Liste de travail des articles alimentant la base de connaissances [`sdd/`](sdd/0
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- 6 AI Spec Formats, 2 Families, 1 Uncomfortable Truth — https://medium.com/@wasowski.jarek/6-ai-spec-formats-2-families-1-uncomfortable-truth-efb10bd5cb9b (répartition précise des 6 formats et matrice de recommandation non récupérées)
-- Spec-Driven Development with AI Coding Agents: The Definitive Guide — https://medium.com/predict/spec-driven-development-with-ai-coding-agents-the-definitive-guide-453fba1baf39 (guide de 17 min quasi intégralement inaccessible, seule l'intro récupérée)
 - SDD vs. Model-Driven Development: Why History Is Repeating Itself — https://levelup.gitconnected.com/sdd-vs-model-driven-development-why-history-is-repeating-itself-948ce89a6b50 (détail des "trois obstacles" à la MDD et comparaison point par point non récupérés)
 - There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One — https://levelup.gitconnected.com/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734 (définitions précises des niveaux et analyse des "trois outils réels" non récupérées)
 - Spec-Driven Development in Open Source: A Different Dynamic Than in a Company — https://levelup.gitconnected.com/spec-driven-development-in-open-source-a-different-dynamic-than-in-a-company-a6fae3c46555 (détail de l'exemple chiffré et autres illustrations non récupérés)

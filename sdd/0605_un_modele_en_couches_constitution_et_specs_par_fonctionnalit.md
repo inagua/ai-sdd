@@ -50,6 +50,30 @@ Workflow inversé pour un projet existant sans specs :
 - **Remplaçabilité de l'agent** — propriété durable et clé : l'intention vit dans le repository (specs + skills), pas dans la mémoire d'un agent particulier. Aucun verrouillage sur un outil unique : changer d'agent de codage réutilise la même Constitution, les mêmes skills, le travail continue sans rupture.
 - *"Specs are the durable asset. The agent is just the worker that happens to be on shift."*
 
+### Le modèle en quatre phases avec portes humaines (Chandrayan, PDF complet fourni par l'utilisateur)
+
+Variante indépendante de la même boucle Plan → Implement → Verify, avec un nom pour le mécanisme de contrôle humain à chaque étape : le **Human Intervention Point (HIP)**, présenté explicitement comme un point de précision qui prévient la propagation d'erreurs en aval, pas une simple case bureaucratique à cocher.
+
+| Phase | Point d'intervention humaine | Artefact produit | Coût si sautée |
+|---|---|---|---|
+| Specify | Relecture des hallucinations et du périmètre | `SPEC.md` | Mauvais produit construit, mais vite |
+| Plan | Approbation architecturale | `PLAN.md` | Dette structurelle encodée dans le code |
+| Task Breakdown | Revue de la granularité | `TASK_LIST.md` | Code enchevêtré, difficile à tester |
+| Implement | Revue de code ciblée + vérification | Codebase vérifiée | Dérive de spec, cas limites manqués |
+
+- **Règle critique** : ne jamais passer à la phase Plan si la phase Specify contient une ambiguïté — *"an ambiguous specification does not produce an ambiguous implementation, it produces a confident but wrong one."*
+- **Granularité des tâches** : la variable la plus sous-estimée du SDD selon l'auteur — si une tâche oblige l'agent à garder plus de trois préoccupations indépendantes en tête simultanément, elle est trop grosse.
+- **Mise à jour bidirectionnelle de la spec** : quand l'agent prend une décision d'implémentation absente de la spec (choix de bibliothèque, gestion d'un cas limite), cette décision doit être immédiatement reportée dans la spec — recoupe directement la règle "zéro code ombragé" de Visrow et le principe de documentation vivante de Wasowski, formulés indépendamment.
+
+### L'architecture à trois rôles : Coordinator, Implementor, Verifier (Chandrayan, PDF complet fourni par l'utilisateur)
+
+Un agent unique gérant une base de code entreprise se heurte à une contrainte cognitive insurmontable (fenêtre de contexte) dès que le système dépasse 100 000+ fichiers. L'orchestration multi-agent répond à cela en reproduisant la structure d'une équipe d'ingénierie performante plutôt qu'en confiant tout à un seul agent :
+
+- **Coordinator** : fait office de chef de projet et d'architecte — détient la vue globale (spec complète, liste de tâches, contraintes architecturales), décompose et délègue des sous-spécifications aux agents Implementor, surveille les conflits entre chantiers parallèles.
+- **Implementor** : agent spécialiste recevant une sous-spécification représentant une tâche unique ou un petit cluster de tâches liées ; opère dans un **Git worktree isolé** pour éviter les conditions de course au niveau fichier avec d'autres Implementors en parallèle ; n'a aucune connaissance du travail hors de sa tâche assignée — une limitation voulue, pas subie, qui rend l'output déterministe, testable et revuable.
+- **Verifier** : objectif opposé à celui de l'Implementor — cherche activement les échecs plutôt que de chercher à terminer la tâche (pattern adversarial emprunté à la vérification formelle et à la recherche en sécurité). Vérifie l'implémentation contre les critères d'acceptation de la spec (lacunes fonctionnelles, violations de politique de sécurité, dépassements de contraintes de performance, dérive de spec) ; ne corrige jamais le code lui-même, rapporte au Coordinator une description structurée de l'échec tracée jusqu'à une exigence précise de la spec. Principe explicite : *"an agent that writes and verifies its own code will consistently find its output satisfactory"* — la valeur du Verifier vient précisément de son indépendance vis-à-vis de l'Implementor.
+- **Exécution parallèle via Git worktrees** : plusieurs agents Implementor travaillent simultanément sur des fonctionnalités différentes, chacun dans un répertoire de travail séparé pointant vers le même dépôt ; le Coordinator fusionne les worktrees terminés après approbation du Verifier, en conservant une branche principale propre. Recoupe et généralise le pattern Subagent-Driven Development de Superpowers (contexte isolé par micro-tâche + Git worktrees), avec une répartition de rôles plus explicite (coordination / implémentation / vérification adversariale) que la version Superpowers.
+
 ### Synthèse : trois problèmes, trois solutions
 
 | Problème | Vibe coding | Spec-Driven Development |
