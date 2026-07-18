@@ -1,0 +1,6 @@
+### Karpathy Skills (Papalini)
+
+- Dérivé des commentaires d'Andrej Karpathy sur les pièges du codage par IA — un exercice de gouvernance minimaliste : aucun runtime, aucune machine à états, aucune dépendance. Un unique fichier `CLAUDE.md` (ou extension IDE légère) qui injecte quatre principes dans le prompt système de n'importe quel LLM.
+- Les quatre principes, chacun associé à un anti-pattern visé et une stratégie corrective : *Think Before Coding* (suppositions silencieuses → expliciter les hypothèses, remonter les compromis) ; *Simplicity First* (sur-complication → code minimal, zéro fonctionnalité spéculative) ; *Surgical Changes* (refactoring sauvage → ne toucher que la logique demandée, respecter le style existant) ; *Goal-Driven Execution* (définitions floues du "terminé" → écrire les tests d'abord, définir des critères de succès vérifiables).
+- Distribué comme plugin Claude Code, bundle de règles Cursor, ou simple fichier de skill brut ; accompagné d'un `EXAMPLES.md` avec 8 paires avant/après.
+- Trait distinctif : composabilité universelle — les quatre principes se superposent à n'importe quel autre framework. Limite distinctive : inapplicabilité forcée — la conformité dépend entièrement de la bonne volonté du LLM à respecter des instructions Markdown, aucune garantie programmatique.

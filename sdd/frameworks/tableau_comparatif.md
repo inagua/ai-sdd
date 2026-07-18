@@ -23,4 +23,12 @@
 | MUSUBIX | nahisaho (communauté) | Neuro-symbolique (LLM + Knowledge Graph) | Agnostique | Vérification par contraintes symboliques (OWL 2 RL) avant génération | Systèmes critiques pour la sécurité et réseaux mission-critique |
 | cc-sdd | gotalab | Généraliste, minimaliste, multi-IDE | Claude Code, Cursor, Windsurf, Copilot... | `/kiro-discovery` → requirements → design → tasks | Équipes distribuées utilisant des outils IA hétérogènes |
 | JDS | Josip Musa | Généraliste, adaptation de Superpowers | GitHub Copilot | think → plan → execute | Environnements de travail GitHub Copilot |
+| Karpathy Skills | Communauté (Karpathy) | Couche comportementale minimaliste | Universel (fichier `CLAUDE.md` unique) | Quatre principes injectés au prompt système | Superposer une discipline légère à n'importe quel autre framework |
+| Agent Skills | Addy Osmani | Boîte à outils SDLC complète, léger | Claude Code natif + Cursor/Copilot/Windsurf/Gemini CLI/OpenCode/Kiro | Define → Spec → Plan → Tasks (21 skills, 3 personas, 7 commandes) | Équipes solo/petites voulant une gouvernance comportementale renforcée sans runtime |
+| AI-RPI Protocol | Communauté | Gouvernance de dépôt, généraliste | Agnostique (15 sous-agents) | Research → Plan → Implement, cérémonie adaptative 3 niveaux | Organisations voulant doser la rigueur au risque de chaque tâche |
+| GSD-2 | Communauté | Runtime d'exécution complet | CLI + VS Code + Web UI + TUI + MCP + Telegram | Machine à états sur disque, planification progressive (ADR-011) | Équipes voulant autonomie complète avec mémoire durable et budget maîtrisé |
+| Ralph Copilot | Communauté (pattern Huntley) | Boucle autonome minimaliste | Filesystem + Git uniquement | Plan → Coordinate → Execute → Review, commit atomique | Autonomie complète sans infrastructure lourde |
+| Spec Loop Engine | Communauté | Runtime d'exécution durable | Codex CLI / Claude CLI / shell | Exécution de phases séquentielle à schémas JSON stricts | Exécutions de nuit nécessitant une reprise après crash garantie |
+| AIDD | Communauté | Discipline autonome légère | CLI-first | vision.md précédence → implémentation → portes qualité CI | Terrain intermédiaire entre boucle minimaliste et runtime lourd ; ne pas confondre avec AI-DLC (AWS) |
+| Enterprise SDD | Enrico Papalini (projet personnel) | Généraliste, synthèse des 11 frameworks ci-dessus | Non vérifié indépendamment | Combine les primitives des 11 frameworks du panorama Papalini | À évaluer avec prudence : pas encore de preuve d'adoption hors de son auteur |
 

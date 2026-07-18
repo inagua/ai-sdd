@@ -34,3 +34,18 @@ Article déjà partiellement intégré (seul l'argument historique général et 
 - `sdd/artworks/picture.md` : enrichit le prompt d'image header avec un clin d'œil visuel à la thèse "l'histoire se répète" (trois fantômes 4GL/CASE/MDA sur un tapis roulant en arrière-plan).
 - `BACKLOG.md` : retire l'entrée correspondante de la section PARTIEL.
 - Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
+
+## 2026-07-18 — The Evolution of Spec-Driven Development: Architectures, Methodologies, and Frameworks in AI-Assisted Engineering (Papalini)
+
+Article déjà partiellement intégré (seuls le rapport CodeRabbit et la thèse centrale sur le context rot étaient accessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon. Le plus riche article traité à ce jour (34 min, onze frameworks comparés sur 14 dimensions).
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section "Les limites cognitives des agents IA et la menace du context rot" (naissance du vibe coding par Karpathy, mur des trois mois d'Osmani, non-déterminisme de Fowler, étude Chroma détaillée, Lost in the Middle de Stanford, budget d'attention d'Anthropic, context compounding).
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : ajoute une note de convergence frappante entre les six éléments d'une spec de Chandrayan et ceux d'Osmani/Papalini (quasi identiques, sources indépendantes) ; ajoute une quatrième confirmation de la typologie à trois niveaux (Fowler/Thoughtworks) ; nouvelle sous-section SDD vs TDD/BDD/MDD avec la citation de Rebecca Parsons sur les hallucinations comme fonctionnalité.
+- `sdd/0605_un_modele_en_couches...md` : ajoute la confirmation quasi mot pour mot du pattern Coordinator/Implementor/Verifier par une source indépendante (Papalini, "the adversarial agent pattern").
+- **Correction factuelle importante** : le glossaire attribuait par erreur le terme "context rot" à Papalini (faute d'accès complet à l'article) — corrigé : le terme a été formalisé par une équipe de recherche Chroma (Hong, Troynikov, Huber, juillet 2025).
+- `sdd/frameworks/` : ajoute 8 nouveaux frameworks (Karpathy Skills, Agent Skills, AI-RPI Protocol, GSD-2, Ralph Copilot, Spec Loop Engine, AIDD, Enterprise SDD) et une synthèse cross-framework à 3 Magic Quadrants ; enrichit GSD (renommé GSD v1), Spec Kit, OpenSpec et bmad-method avec des détails supplémentaires ; met à jour le tableau comparatif et la table des matières.
+- `sdd/0700_glossaire.md` : ajoute 8 nouvelles entrées (Attention budget, Context compounding, Anti-rationalization table, Four-layer reference architecture, Magic Quadrant (SDD), Vision precedence) et enrichit 3 entrées existantes (Context rot, Lost in the Middle, Coordinator/Implementor/Verifier).
+- `sdd/sources/the_evolution_of_spec_driven_development_architectures_metho.md` : fiche Sources réécrite (résumé, points positifs/négatifs, avis sur une possible écriture assistée par IA — indices marqués : conflit d'intérêt via l'auto-promotion du livre et du framework personnel de l'auteur, gabarit rhétorique répété d'un article à l'autre).
+- `sdd/artworks/picture.md` non modifié cette itération (le panorama de frameworks ne change pas les thèmes visuels déjà couverts).
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
+- `BACKLOG.md` : retire l'entrée correspondante de la section PARTIEL.
