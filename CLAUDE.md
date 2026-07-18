@@ -23,14 +23,15 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
    - Récupération réussie :
       - Analyse l'article en profondeur.
       - Mets à jour les fichiers pertinents dans sdd/.
-      - Crée une fiche dans sdd/sources/[TITRE_ARTICLE].md (Résumé 1-2 lignes, auteur, date, points positifs/négatifs).
+      - Crée une fiche dans sdd/sources/[TITRE_ARTICLE].md (Résumé 1-2 lignes, auteur, date, points positifs/négatifs). Donne ton avis sur le fait que l'article est écrit ou pas par une IA.
       - Déplace l'URL dans DONE.
    - Récupération partielle : Déplace vers PARTIAL.
    - Échec : Déplace vers FAILED.
 3. Refactoring de structure (tous les 3 articles) :
    - Analyse la cohérence du plan global.
    - Si nécessaire, propose des ajustements de structure au 0000_master.md pour améliorer la clarté.
-4. Commit : Enregistre les modifications.
+4. Met à jour un fichier CHANGELOG.md avec l'article analysé et les parties qui ont été modifiées par cette analyse.
+5. Commit : Enregistre les modifications.
 
 Si la récupération a été réussie, génère un document sdd.pdf avec l'intégralité du contenu.
 
