@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development Is Also Breaking the Iron Triangle (codetodeploy)
+
+Récupération intégrale et réussie. Dernier article de la vague de 11 URLs ajoutées à BACKLOG.md TODO — la section TODO est maintenant vide.
+
+- `sdd/0611_specs_et_gestion_de_projet.md` : nouvelle sous-section sur le triangle de fer (scope/coût/temps) et le risque qu'une spec détaillée retarde la clarification de l'intention plutôt que de l'accélérer.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+- Génère `sdd.pdf` (dernier article de la vague — un seul PDF pour l'ensemble, conformément à la règle CLAUDE.md).
+
 ## 2026-07-19 — Spec-Driven Development: When Intent Becomes the Source Code (Data Science Collective)
 
 Récupération intégrale et réussie. Article de synthèse, sans apport factuel nouveau.
