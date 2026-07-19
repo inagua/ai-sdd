@@ -26,6 +26,8 @@ Pour chaque unité de travail, trois fichiers :
 - **`plan.md`** — l'approche technique, à **relire avant** de coder : étapes séquencées, fichiers à modifier (ex. créer la table `expenses`, définir un client DB typé, ajouter les endpoints `POST`/`GET`).
 - **`validation.md`** — critères de succès mesurables sous forme de checklist testable (ex. "POST valide retourne 201", "montant négatif retourne 400", "date manquante par défaut à aujourd'hui"). Convertit un "ça a l'air fini" en "c'est fini" — chaque case non cochée après implémentation est un bug à corriger immédiatement.
 
+**Convergence exacte à signaler (Dr. Leon Eversberg, PDF complet fourni par l'utilisateur)** : un cours DeepLearning.AI/JetBrains ("Spec-Driven Development with Coding Agents", instructeur Paul Everitt) décrit très exactement la même architecture à deux couches, avec les **mêmes noms de fichiers** — Constitution en trois fichiers `mission.md`/`tech-stack.md`/`roadmap.md`, puis specs par fonctionnalité en trois fichiers `plan.md`/`requirements.md`/`validation.md`. Concordance si précise (jusqu'aux noms de fichiers) qu'il s'agit très probablement de la même source pédagogique ou d'un même lignage, plutôt qu'une invention indépendante deux fois de suite — l'antériorité exacte entre le cours JetBrains et le pattern documenté sous le nom de Santhoopa Jayawardhana n'a pas pu être établie. Détail supplémentaire apporté par cette source : il est recommandé d'effacer le contexte de l'agent et de repartir à neuf entre deux phases de fonctionnalité, en ne gardant que les spécifications courantes dans la fenêtre de contexte.
+
 ### Exemple de bout en bout (tracker de dépenses)
 
 1. Écrire la Constitution avec l'agent.

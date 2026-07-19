@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Beyond Vibe Coding (Eversberg) — complété
+
+Article déjà partiellement intégré (seule l'introduction était accessible, jugée sans angle nouveau) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (2/4 du lot). En réalité riche en contenu pratique non anticipé.
+
+- `sdd/0605_un_modele_en_couches_constitution_et_specs_par_fonctionnalit.md` : ajoute une convergence exacte (mêmes noms de fichiers) entre le pattern Constitution déjà documenté (Santhoopa Jayawardhana) et un cours DeepLearning.AI/JetBrains cité par cette source.
+- `sdd/frameworks/openspec_fission_ai.md` : ajoute le tutoriel pratique complet (installation, structure proposal.md/design.md/tasks.md, scénarios Gherkin, retour d'expérience avec frictions réelles, conclusion personnelle de l'auteur préférant AGENTS.md).
+- `sdd/sources/beyond_vibe_coding_a_guide_to_spec_driven_development_with_ai.md` : fiche Sources entièrement réécrite.
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- `sdd.pdf` non régénéré cette itération (2/4 du lot).
+
 ## 2026-07-19 — The SDD Bootcamp Without Illusions (Wasowski) — complété
 
 Article déjà partiellement intégré (seule l'introduction était accessible) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (lot de 4 PDF correspondant aux 4 articles PARTIEL).
