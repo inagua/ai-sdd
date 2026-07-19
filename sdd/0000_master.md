@@ -115,3 +115,4 @@
   - [Inside the ADLC: How an AI-Native Development Lifecycle Works](sources/inside_the_adlc_how_an_ai_native_development_lifecycle_works.md)
   - [Spec-Driven Development: When Intent Becomes the Source Code](sources/spec_driven_development_when_intent_becomes_the_source_code.md)
   - [Spec-Driven Development Is Also Breaking the Fifty-Year-Old Iron Triangle](sources/spec_driven_development_is_also_breaking_the_fifty_year_old.md)
+  - [Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants](sources/spec_driven_development_from_code_to_contract_piskala.md)

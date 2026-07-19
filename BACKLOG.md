@@ -64,6 +64,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Inside the ADLC: How an AI-Native Development Lifecycle Works — https://pub.towardsai.net/inside-the-adlc-how-an-ai-native-development-lifecycle-works-8ccd1a52e8ba
 - Spec-Driven Development: When Intent Becomes the Source Code — https://medium.com/data-science-collective/spec-driven-development-when-intent-becomes-the-source-code-3af39f86b9d3
 - Spec-Driven Development Is Also Breaking the Fifty-Year-Old Iron Triangle — https://medium.com/codetodeploy/spec-driven-development-is-also-breaking-the-fifty-year-old-iron-triangle-78431acba162
+- Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants (Piskala, arXiv:2602.00180, PDF fourni par l'utilisateur)
 - ADLC in 3 Moves: Turning Your Dev Process into a Thinking System — https://medium.com/@niarsdet/adlc-in-3-moves-turning-your-dev-process-into-a-thinking-system-84f61dd53881 (complété via PDF fourni par l'utilisateur)
 - Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths — https://medium.com/@wasowski.jarek/comparing-15-spec-driven-development-frameworks-sdd-c052df529274 (complété via PDF fourni par l'utilisateur)
 

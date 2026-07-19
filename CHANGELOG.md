@@ -2,6 +2,19 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development: From Code to Contract (Piskala, arXiv:2602.00180)
+
+Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Ce papier n'a pas de correspondance dans les entrées PARTIEL du BACKLOG — traité en tant que nouvel article DONE sur demande explicite, car déjà cité de seconde main dans ce corpus via Wasowski (source primaire de la typologie à trois niveaux).
+
+- `sdd/0800_guides.md` : remplace "The SDD Bootcamp Without Illusions" (Wasowski) à la 5ᵉ place du classement des guides.
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : confirme la typologie via la source primaire, ajoute l'arbre de décision à 4 questions, la distinction SDD/documents traditionnels, trois études de cas chiffrées.
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : signale une convergence non commentée avec le workflow en 4 temps de Wasowski, ajoute la critique de Bryan Finster ("just BDD with branding"), un chiffre empirique distinct (jusqu'à 50% de réduction d'erreur), et deux pièges supplémentaires (spec comme bureaucratie, fausse confiance).
+- `sdd/0500_gouvernance.md` : ajoute l'étude de cas chiffrée (contract testing, microservices financiers, -75% de temps de cycle d'intégration).
+- `sdd/0700_glossaire.md` : enrichit "Contract test" avec Specmatic/Pact.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF académique).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-19 — Comparing 15 SDD Frameworks (Wasowski) — complété via PDF
 
 Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Article très dense, mise à jour la plus large de ce corpus depuis plusieurs itérations.
