@@ -101,3 +101,4 @@
   - [Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers)](sources/spec_driven_development_for_product_managers.md)
   - [The Book I Didn't Plan to Write: Why Spec-Driven Development Deserves Its Own Manual](sources/the_book_i_didnt_plan_to_write_why_spec_driven_development_de.md)
   - [Spec-Driven Development Workflow: From Requirements to Code](sources/spec_driven_development_workflow_from_requirements_to_code.md)
+  - [ADLC in 3 Moves: Turning Your Dev Process into a Thinking System](sources/adlc_in_3_moves_turning_your_dev_process_into_a_thinking_syst.md)

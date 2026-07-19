@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — ADLC in 3 Moves (Niar)
+
+Récupération partielle (paywall, seule l'introduction et le premier des trois "moves" annoncés accessibles).
+
+- `sdd/0700_glossaire.md` : ajoute l'entrée ADLC (Agentic Development Life Cycle, Niar), distincte d'AI-DLC (AWS) — risque de confusion signalé, comme déjà fait pour AIDD vs AI-DLC.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-19 — Spec-Driven Development Workflow: From Requirements to Code (Glukhov)
 
 Récupération partielle (paywall, seule l'introduction accessible).
