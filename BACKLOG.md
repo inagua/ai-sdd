@@ -7,7 +7,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
-- https://medium.com/@kishan17.3/vibe-coding-vs-spec-driven-development-9a000ac74c9b
 - https://joshmcdonald.medium.com/spec-driven-development-and-managing-software-projects-in-2026-using-ai-development-tools-dbce2680f602
 - https://levelup.gitconnected.com/sdd-spec-driven-development-ai-agents-00f41cb44738
 - https://levelup.gitconnected.com/reflection-sdd-use-a-reflection-harness-to-level-up-your-openspec-workflow-c62de4175b7c
@@ -49,6 +48,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - https://developer.microsoft.com/blog/spec-driven-development-ai-native-engineering/
 - https://www.marktechpost.com/2026/05/08/9-best-ai-tools-for-spec-driven-development-in-2026-kiro-bmad-gsd-and-more-compare/
 - Spec-Driven Development with Brownfield Projects — https://medium.com/intent-driven-dev/spec-driven-development-with-brownfield-projects-f13ad57dab2a
+- Vibe Coding vs Spec-Driven Development — https://medium.com/@kishan17.3/vibe-coding-vs-spec-driven-development-9a000ac74c9b
 
 
 ## FAILED

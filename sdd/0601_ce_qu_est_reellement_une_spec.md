@@ -94,6 +94,15 @@ Thèse centrale : le terme "Spec-Driven Development" recouvre en réalité **tro
 - Documentation technique = **comment** (architecture, contrats d'API, modèles de données, déploiement) — vit séparément (`docs/`, ADR, wiki).
 - Test pratique : si la spec mentionne un endpoint API, un schéma de base de données ou un choix de framework, elle a dérivé vers le territoire technique.
 
+### Vibe coding vs SDD : l'exemple du workflow de paiement (Kishan)
+
+Illustration concrète et courte de la distinction vibe coding/SDD déjà largement développée ailleurs dans ce corpus, via un exemple métier plutôt qu'une thèse nouvelle.
+
+- Sur un workflow de paiement codé "au feeling" (vibe coding), les défauts typiques cités : gestion d'erreurs floue, acceptation de données invalides, logique de nouvelle tentative (retry) manquante, attentes désalignées entre frontend et backend.
+- En SDD, ces quatre points sont fixés en amont, par accord explicite avant le code : chemins de succès, règles de validation, comportement de retry, formats de données — chacun devenant un critère d'acceptation vérifiable plutôt qu'une supposition individuelle.
+- Recommandation de clôture, résumant une position déjà rencontrée ailleurs dans ce corpus (prototypage rapide vs production) : *"vibe code an idea until it proves itself, then spec-drive the version you plan to ship."* Vibe coding réservé aux prototypes/expérimentations/projets personnels ; SDD réservé aux fonctionnalités de production, au travail cross-équipe et aux domaines régulés.
+- Outils cités sans détail technique : Speckit (déjà documenté ailleurs dans ce corpus sous le nom GitHub Spec-Kit) et "HVECore" — nom non recoupé par ailleurs, à traiter avec prudence (possible outil interne/propriétaire, non vérifiable indépendamment).
+
 ### Documentation automatisée : la spec comme source de vérité (Wasowski, PDF complet fourni par l'utilisateur)
 
 Article intégralement récupéré via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (seuls le cadrage statistique et la thèse centrale étaient accessibles) est résolue.

@@ -23,6 +23,15 @@ Récupération intégrale et réussie.
 - `sdd/artworks/picture.md` non modifié (pas d'élément visuel nouveau évident pour ce contenu).
 - `BACKLOG.md` : déplace l'URL de TODO vers DONE.
 
+## 2026-07-19 — Vibe Coding vs Spec-Driven Development (Kishan)
+
+Récupération intégrale et réussie.
+
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : nouvelle sous-section courte "Vibe coding vs SDD : l'exemple du workflow de paiement" (illustration concrète, contenu à faible nouveauté conceptuelle, cross-référencé plutôt que dupliqué).
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié (contenu généraliste, pas de nouvel élément visuel).
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-18 — There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One (Wasowski)
 
 Article déjà partiellement intégré (définitions précises des niveaux, analyse des "trois outils réels" et chiffres associés tous inaccessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon. Dernier article de la section PARTIEL — le backlog n'a plus d'article partiellement traité en attente.

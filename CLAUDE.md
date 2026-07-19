@@ -34,7 +34,7 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
 4. Met à jour un fichier CHANGELOG.md avec l'article analysé et les parties qui ont été modifiées par cette analyse.
 5. Commit : Enregistre les modifications.
 
-Si la récupération a été réussie, génère un document sdd.pdf avec l'intégralité du contenu. Ce PDF intègre l'image header dans artworks et est versionné : numéro de version, date et changelog. Il n'a pas besoin d'être lu comme input dans le workflow.
+Si la récupération a été réussie, génère un document sdd.pdf avec l'intégralité du contenu. Ce PDF intègre l'image header dans artworks et est versionné : numéro de version, date et changelog. Il n'a pas besoin d'être lu comme input dans le workflow. Si plusieurs articles sont à traiter, générer le PDF à la fin uniquement, une seule fois.
 
 
 ## Directives par section
