@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — AI Won't Replace Product Managers (Shailesh Sharma)
+
+Récupération intégrale et réussie.
+
+- `sdd/0300_roles_responsabilites.md` : enrichit la section Product Manager/Product Owner avec la dissociation jugement/artefact et les cinq compétences à haute valeur identifiées par l'auteur.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Spec-Driven Development Must Change in 2026 — Let's Use Zachman Framework (visrow)
 
 Récupération intégrale et réussie.

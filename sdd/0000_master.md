@@ -104,3 +104,4 @@
   - [ADLC in 3 Moves: Turning Your Dev Process into a Thinking System](sources/adlc_in_3_moves_turning_your_dev_process_into_a_thinking_syst.md)
   - [Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out](sources/spec_kit_vs_openspec_i_built_the_same_app_twice_to_find_out.md)
   - [Spec-Driven Development Must Change in 2026 — Let's Use Zachman Framework](sources/spec_driven_development_must_change_in_2026_lets_use_zachman.md)
+  - [AI Won't Replace Product Managers — But It Is Changing What PMs Get Paid For](sources/ai_wont_replace_product_managers_but_it_is_changing_what_pms.md)
