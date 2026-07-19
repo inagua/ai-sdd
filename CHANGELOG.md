@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Inside the ADLC (Towards AI)
+
+Récupération intégrale et réussie. Troisième variante distincte de l'acronyme "ADLC" documentée dans ce corpus.
+
+- `sdd/0700_glossaire.md` : restructure l'entrée ADLC en deux versions (Niar vs "Inside the ADLC"), signale la collision d'acronyme comme la troisième de ce type dans le corpus.
+- Nouvelle fiche framework `sdd/frameworks/adlc_inside_the_adlc.md` (pipeline à 9 phases, 16 agents, paliers de modèles).
+- `sdd/frameworks/tableau_comparatif.md` : ajoute une ligne pour ce framework.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Spec-Driven Development in Regulated Industries (Wasowski)
 
 Récupération partielle (paywall, seule l'introduction accessible, ~10% du contenu).

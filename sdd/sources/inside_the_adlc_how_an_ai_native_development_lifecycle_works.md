@@ -1,0 +1,9 @@
+### Inside the ADLC: How an AI-Native Development Lifecycle Works
+
+- **Auteur / date** : Towards AI, 23 avril 2026 (~10 min de lecture).
+- **Lien** : https://pub.towardsai.net/inside-the-adlc-how-an-ai-native-development-lifecycle-works-8ccd1a52e8ba
+- **Résumé** : Décrit un pipeline concret et entièrement outillé baptisé ADLC, piloté par Claude Code, qui exécute de bout en bout une demande de fonctionnalité (d'un message Slack jusqu'au déploiement en production) en neuf phases avec seulement quatre points de pause légitimes. Outillage détaillé : 14 skills invocables, 16 agents spécialisés répartis par palier de modèle (Haiku/Sonnet/Opus), restrictions d'outils par rôle, répertoire `.adlc/` et coordination multi-dépôts.
+- **Points positifs** : rare exemple de pipeline SDD documenté avec un luxe de détails opérationnels (noms de commandes, structure de répertoire, paliers de modèles précis) plutôt qu'une description conceptuelle ; nouvelle collision d'acronyme utile à signaler (troisième variante d'"ADLC" dans ce corpus après celle de Niar, en plus d'AI-DLC d'AWS).
+- **Points négatifs** : acronyme "ADLC" réutilisé sans lien avec la version de Niar déjà documentée dans ce corpus, risque de confusion accru ; auteur/identité réelle non clairement établie (byline générique "Towards AI") ; pas de preuve d'adoption au-delà de l'expérience de son ou ses auteurs.
+- **Sur une possible écriture assistée ou générée par IA** : probablement écrit par un humain — précision technique avec arbitrages délibérés expliqués, voix narrative avec personnalité ("kick off five REQs on a Friday afternoon"), reconnaissance explicite de la difficulté de certains aspects (coordination multi-dépôts) suggérant une expérience vécue plutôt qu'une génération synthétique.
+- *(Traité le 2026-07-19 — récupération intégrale et réussie)*

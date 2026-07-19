@@ -40,6 +40,7 @@
   - [Spec Loop Engine (Papalini)](frameworks/spec_loop_engine.md)
   - [AIDD (Papalini)](frameworks/aidd.md)
   - [Enterprise SDD (Papalini, projet personnel)](frameworks/enterprise_sdd_papalini.md)
+  - [ADLC ("Inside the ADLC", pattern personnel)](frameworks/adlc_inside_the_adlc.md)
   - [Synthèse cross-framework : Magic Quadrants (Papalini)](frameworks/synthese_cross_framework_papalini.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
@@ -107,3 +108,4 @@
   - [AI Won't Replace Product Managers — But It Is Changing What PMs Get Paid For](sources/ai_wont_replace_product_managers_but_it_is_changing_what_pms.md)
   - [Spec-Driven Development Is Waterfall in Markdown](sources/spec_driven_development_is_waterfall_in_markdown.md)
   - [Spec-Driven Development in Regulated Industries: Audit, Traceability, and Proof of Compliance](sources/spec_driven_development_in_regulated_industries_audit_tracea.md)
+  - [Inside the ADLC: How an AI-Native Development Lifecycle Works](sources/inside_the_adlc_how_an_ai_native_development_lifecycle_works.md)
