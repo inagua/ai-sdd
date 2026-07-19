@@ -40,7 +40,7 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
 
 Si la récupération a été réussie, génère un document `sdd.pdf` avec l'intégralité du contenu. Ce PDF intègre notamment :
 - L'image header dans artworks.
-- Une table des matières.
+- Une table des matières: une entrée par ligne, exclure la liste des Sources à la fin de la table des matières (garder uniquement la racine "Sources").
 - Un versioning : numéro de version, date et changelog.
 - Une pagination : numéroté les pages
 
