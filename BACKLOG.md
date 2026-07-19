@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://levelup.gitconnected.com/spec-driven-development-in-regulated-industries-audit-traceability-and-proof-of-compliance-c61c46f715a1
 - https://pub.towardsai.net/inside-the-adlc-how-an-ai-native-development-lifecycle-works-8ccd1a52e8ba
 - https://medium.com/data-science-collective/spec-driven-development-when-intent-becomes-the-source-code-3af39f86b9d3
 - https://medium.com/codetodeploy/spec-driven-development-is-also-breaking-the-fifty-year-old-iron-triangle-78431acba162
@@ -23,6 +22,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers) — https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d (la partie "solution" annoncée par le titre non récupérée, seul le diagnostic du problème est accessible)
 - Spec-Driven Development Workflow: From Requirements to Code — https://levelup.gitconnected.com/spec-driven-development-workflow-from-requirements-to-code-80b53f73fc00 (détail des 5 phases et de leurs artefacts non récupéré)
 - ADLC in 3 Moves: Turning Your Dev Process into a Thinking System — https://medium.com/@niarsdet/adlc-in-3-moves-turning-your-dev-process-into-a-thinking-system-84f61dd53881 (les deux autres "moves" annoncés par le titre non récupérés, article majoritairement paywallé)
+- Spec-Driven Development in Regulated Industries: Audit, Traceability, and Proof of Compliance — https://levelup.gitconnected.com/spec-driven-development-in-regulated-industries-audit-traceability-and-proof-of-compliance-c61c46f715a1 (seule l'introduction accessible, ~10% du contenu sur 13 min de lecture annoncées)
 
 
 ## DONE

@@ -106,3 +106,4 @@
   - [Spec-Driven Development Must Change in 2026 — Let's Use Zachman Framework](sources/spec_driven_development_must_change_in_2026_lets_use_zachman.md)
   - [AI Won't Replace Product Managers — But It Is Changing What PMs Get Paid For](sources/ai_wont_replace_product_managers_but_it_is_changing_what_pms.md)
   - [Spec-Driven Development Is Waterfall in Markdown](sources/spec_driven_development_is_waterfall_in_markdown.md)
+  - [Spec-Driven Development in Regulated Industries: Audit, Traceability, and Proof of Compliance](sources/spec_driven_development_in_regulated_industries_audit_tracea.md)

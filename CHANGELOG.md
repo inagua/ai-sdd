@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development in Regulated Industries (Wasowski)
+
+Récupération partielle (paywall, seule l'introduction accessible, ~10% du contenu).
+
+- `sdd/0500_gouvernance.md` : ajoute la chaîne exigence→code→test comme obligation légale dans plusieurs régimes (DO-178C, ISO 26262, IEC 62304, MiFID II, EU AI Act avec échéances précises) et le principe "authorship can be machine-generated; responsibility never can".
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-19 — Spec-Driven Development Is Waterfall in Markdown (Alvis Ng)
 
 Récupération intégrale et réussie. Critique la plus frontale du corpus contre le SDD.
