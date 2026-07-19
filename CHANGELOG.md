@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Reflection SDD (Qian) — complété
+
+Article déjà partiellement intégré (contenu jugé insuffisant à partir de la seule intro) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (3/4 du lot). S'avère être l'un des articles les plus techniquement denses du corpus.
+
+- `sdd/0605_un_modele_en_couches_constitution_et_specs_par_fonctionnalit.md` : nouvelle sous-section "Le harnais de réflexion" (diagnostic de la revue d'exigences oubliée, agent de réflexion sur LLM différent, verrouillage en skill obligatoire avec règles dures, plafond anti-boucle MAX_ROUNDS=5, mécanisme de gel séquentiel artefact par artefact réduisant le coût de cohérence de N×N à des paires, explore-brief.md et review-log.md).
+- `sdd/0700_glossaire.md` : ajoute Reflection harness.
+- `sdd/sources/reflection_sdd_use_a_reflection_harness_to_level_up_your_open.md` : fiche Sources entièrement réécrite.
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- `sdd.pdf` non régénéré cette itération (3/4 du lot).
+
 ## 2026-07-19 — Beyond Vibe Coding (Eversberg) — complété
 
 Article déjà partiellement intégré (seule l'introduction était accessible, jugée sans angle nouveau) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (2/4 du lot). En réalité riche en contenu pratique non anticipé.
