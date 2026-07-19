@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development and Managing Software Projects in 2026 Using AI Development Tools (McDonald)
+
+Récupération intégrale et réussie.
+
+- `sdd/0605_un_modele_en_couches_constitution_et_specs_par_fonctionnalit.md` : nouvelle sous-section "Trois workflows selon l'échelle de la tâche" (vibe coding / SDD en 4 étapes / Design-Driven Parallelism, distincte de la typologie de Böckeler ; agent hooks, revue collective).
+- `sdd/0700_glossaire.md` : ajoute Agent hooks.
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+- `sdd.pdf` non régénéré cette itération (nouvelle règle CLAUDE.md : un seul PDF généré à la fin d'un lot de plusieurs articles).
+
 ## 2026-07-19 — The SDD Bootcamp Without Illusions (Wasowski)
 
 Premier article de la nouvelle vague ajoutée à la section TODO de BACKLOG.md. Récupération partielle (article "Member-only story", seule l'introduction accessible).

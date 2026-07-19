@@ -89,3 +89,4 @@
   - [The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement](sources/the_sdd_bootcamp_without_illusions_a_four_week_program_certif.md)
   - [Spec-Driven Development with Brownfield Projects](sources/spec_driven_development_with_brownfield_projects.md)
   - [Vibe Coding vs Spec-Driven Development](sources/vibe_coding_vs_spec_driven_development_kishan.md)
+  - [Spec-Driven Development and Managing Software Projects in 2026 Using AI Development Tools](sources/spec_driven_development_and_managing_software_projects_in_20.md)
