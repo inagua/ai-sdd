@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Stop vibe coding. Start spec-driven development. (Product Managers Club) — complété via PDF
+
+Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Dernier PDF d'`inputs/todo/articles/` correspondant à une entrée PARTIEL — la section PARTIEL de BACKLOG.md est maintenant vide, comme la section TODO.
+
+- `sdd/0300_roles_responsabilites.md` : ajoute les trois étapes de préparation PM (test de clarté "nouvel ingénieur", contexte comme checklist de pré-vol, alignement des parties prenantes avant rédaction) et les trois critères d'une bonne spec.
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : ajoute une sixième confirmation indépendante du tableau comparatif vibe coding/SDD (six dimensions).
+- Fiche Sources mise à jour (récupération intégrale au lieu de partielle).
+- `BACKLOG.md` : déplace l'URL de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-19 — Spec-Driven Development in Regulated Industries (Wasowski) — complété via PDF
 
 Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Mise à jour dense.

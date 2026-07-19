@@ -15,8 +15,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers) — https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d (la partie "solution" annoncée par le titre non récupérée, seul le diagnostic du problème est accessible)
-
 
 ## DONE
 
@@ -67,6 +65,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths — https://medium.com/@wasowski.jarek/comparing-15-spec-driven-development-frameworks-sdd-c052df529274 (complété via PDF fourni par l'utilisateur)
 - Spec-Driven Development Workflow: From Requirements to Code — https://levelup.gitconnected.com/spec-driven-development-workflow-from-requirements-to-code-80b53f73fc00 (complété via PDF fourni par l'utilisateur)
 - Spec-Driven Development in Regulated Industries: Audit, Traceability, and Proof of Compliance — https://levelup.gitconnected.com/spec-driven-development-in-regulated-industries-audit-traceability-and-proof-of-compliance-c61c46f715a1 (complété via PDF fourni par l'utilisateur)
+- Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers) — https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d (complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED
