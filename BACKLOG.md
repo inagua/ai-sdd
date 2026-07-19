@@ -7,7 +7,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
-- https://shreyashupare.medium.com/using-speckit-for-spec-driven-development-18059c0e86e8
 
 
 ## PARTIEL
@@ -49,6 +48,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development with Brownfield Projects — https://medium.com/intent-driven-dev/spec-driven-development-with-brownfield-projects-f13ad57dab2a
 - Vibe Coding vs Spec-Driven Development — https://medium.com/@kishan17.3/vibe-coding-vs-spec-driven-development-9a000ac74c9b
 - Spec-Driven Development and Managing Software Projects in 2026 Using AI Development Tools — https://joshmcdonald.medium.com/spec-driven-development-and-managing-software-projects-in-2026-using-ai-development-tools-dbce2680f602
+- Using Speckit for Spec-driven Development — https://shreyashupare.medium.com/using-speckit-for-spec-driven-development-18059c0e86e8
 
 
 ## FAILED

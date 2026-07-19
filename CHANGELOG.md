@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Using Speckit for Spec-driven Development (Hupare)
+
+Récupération intégrale et réussie. Dernier article du lot ajouté à BACKLOG.md TODO — la section TODO est maintenant vide.
+
+- `sdd/frameworks/github_spec_kit.md` : ajoute une troisième version du nombre de phases de Spec Kit (jusqu'à 9, numérotées depuis 0), révélant deux phases inédites (Analyze, Checklist) non documentées par les sources précédentes (qui en comptaient 4 puis 7) ; ajoute les prérequis d'installation concrets.
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE — la section TODO est maintenant vide.
+- Génère `sdd.pdf` (récupération réussie, dernier article du lot — un seul PDF pour tout le lot, conformément à la règle CLAUDE.md).
+
 ## 2026-07-19 — Spec-Driven Development in Hardware: Software Is One of Five Disciplines (Wasowski)
 
 Récupération partielle (paywall), mais contenu jugé assez distinctif (premier angle matériel/hardware de ce corpus) pour justifier une courte intégration.
