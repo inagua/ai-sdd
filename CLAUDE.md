@@ -12,6 +12,7 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
 - `sdd/` : Fichiers isolés (glossaire.md, roles.md, frameworks.md, gouvernance.md, timeline.md, actors.md).
 - `sdd/frameworks/` : Fiches de synthèse individuelles pour chaque framework rencontré.
 - `sdd/sources/` : Fiches de synthèse individuelles pour chaque source traitée.
+- `sdd/0800_guides.md` : Classement des 5 guides les plus intéressants parmi les articles traités.
 
 
 ## Workflow Itératif
@@ -45,6 +46,7 @@ Si la récupération a été réussie, génère un document sdd.pdf avec l'inté
 - **Gouvernance** : Analyse l'impact du SDD sur l'architecture, le testing, la sécurité, etc., et comment l'encadrer.
 - **Timeline** : Événements clés uniquement. Si une date manque, tente une recherche externe ou signale l'absence de donnée.
 - **Actors** : Personnes clés avec court résumé biographique/professionnel.
+- **Guides** : Si l'article traité est un guide complet et autonome (couvre le sujet de bout en bout, utilisable seul sans dépendre du reste du corpus), évalue s'il mérite une place dans le classement. Maintiens une **liste ordonnée des 5 guides les plus intéressants**, chacun avec le titre, l'auteur, une courte description et ce qui le rend intéressant (angle, exhaustivité, actionnabilité...). Si un nouveau guide surpasse le 5ᵉ de la liste, il le remplace ; sinon, ne pas modifier la section.
 
 
 ## Règles de maintenance
