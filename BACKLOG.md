@@ -13,7 +13,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- Spec-Driven Development in Hardware: Software Is One of Five Disciplines — https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef (les quatre disciplines non-logicielles et le détail de la "couche de contexte" non récupérés)
+(Aucun article en attente de complément à ce jour — les 4 articles PARTIEL précédents ont tous été retraités intégralement via des PDF fournis par l'utilisateur.)
 
 
 ## DONE
@@ -49,6 +49,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Beyond Vibe Coding: A Guide to Spec-Driven Development with AI Agents — https://levelup.gitconnected.com/sdd-spec-driven-development-ai-agents-00f41cb44738
 - Reflection SDD: Use a Reflection Harness to Level Up Your OpenSpec Workflow — https://levelup.gitconnected.com/reflection-sdd-use-a-reflection-harness-to-level-up-your-openspec-workflow-c62de4175b7c
 - The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement — https://medium.com/@wasowski.jarek/the-sdd-bootcamp-without-illusions-a-four-week-program-certification-and-honest-measurement-782ee4abd751
+- Spec-Driven Development in Hardware: Software Is One of Five Disciplines — https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef
 
 
 ## FAILED

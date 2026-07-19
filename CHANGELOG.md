@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development in Hardware (Wasowski) — complété
+
+Article déjà partiellement intégré (seule l'introduction était accessible) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (4/4 du lot, dernier article). `inputs/todo/` et la section PARTIEL de BACKLOG.md sont maintenant vides.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : réécriture complète de la sous-section "Le SDD dans le matériel" (cinq disciplines identifiées, métaphore de la table à cinq pieds/product context layer, traçabilité verticale vs horizontale, asymétrie de coût matériel réelle vs "leprechaun" logiciel de Bossavit, exemple chiffré du faisceau de câblage d'avion 530 km, modèle en V et MBSE, SysML v2, débat hardware-as-code non tranché).
+- `sdd/0700_glossaire.md` : ajoute 6 nouvelles entrées (BOM, ECAD/MCAD, Horizontal traceability, LRU, MBSE, Product Context Layer).
+- `sdd/sources/spec_driven_development_in_hardware_software_is_one_of_five_d.md` : fiche Sources entièrement réécrite.
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/` — `inputs/todo/` est maintenant vide.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE — la section PARTIEL est maintenant vide.
+- Génère `sdd.pdf` (dernier article du lot de 4 PDF PARTIEL — un seul PDF pour l'ensemble, conformément à la règle CLAUDE.md).
+
 ## 2026-07-19 — Reflection SDD (Qian) — complété
 
 Article déjà partiellement intégré (contenu jugé insuffisant à partir de la seule intro) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (3/4 du lot). S'avère être l'un des articles les plus techniquement denses du corpus.
