@@ -7,7 +7,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
-- https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef
 - https://shreyashupare.medium.com/using-speckit-for-spec-driven-development-18059c0e86e8
 
 
@@ -18,6 +17,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement — https://medium.com/@wasowski.jarek/the-sdd-bootcamp-without-illusions-a-four-week-program-certification-and-honest-measurement-782ee4abd751 (programme semaine par semaine, exercices, modèle de certification et méthodes de mesure non récupérés)
 - Beyond Vibe Coding: A Guide to Spec-Driven Development with AI Agents — https://levelup.gitconnected.com/sdd-spec-driven-development-ai-agents-00f41cb44738 ("Core Pillars of Spec-Driven Development" et contenu au-delà de l'intro non récupérés ; contenu accessible sans angle nouveau par rapport au reste du corpus)
 - Reflection SDD: Use a Reflection Harness to Level Up Your OpenSpec Workflow — https://levelup.gitconnected.com/reflection-sdd-use-a-reflection-harness-to-level-up-your-openspec-workflow-c62de4175b7c (section "Why This Works" et détails d'implémentation du harnais de réflexion non récupérés)
+- Spec-Driven Development in Hardware: Software Is One of Five Disciplines — https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef (les quatre disciplines non-logicielles et le détail de la "couche de contexte" non récupérés)
 
 
 ## DONE

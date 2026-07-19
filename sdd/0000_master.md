@@ -92,3 +92,4 @@
   - [Spec-Driven Development and Managing Software Projects in 2026 Using AI Development Tools](sources/spec_driven_development_and_managing_software_projects_in_20.md)
   - [Beyond Vibe Coding: A Guide to Spec-Driven Development with AI Agents](sources/beyond_vibe_coding_a_guide_to_spec_driven_development_with_ai.md)
   - [Reflection SDD: Use a Reflection Harness to Level Up Your OpenSpec Workflow](sources/reflection_sdd_use_a_reflection_harness_to_level_up_your_open.md)
+  - [Spec-Driven Development in Hardware: Software Is One of Five Disciplines](sources/spec_driven_development_in_hardware_software_is_one_of_five_d.md)

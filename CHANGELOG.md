@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development in Hardware: Software Is One of Five Disciplines (Wasowski)
+
+Récupération partielle (paywall), mais contenu jugé assez distinctif (premier angle matériel/hardware de ce corpus) pour justifier une courte intégration.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section "Le SDD dans le matériel : le logiciel n'est qu'une discipline parmi cinq" (anecdote "first article", thèse de la couche de contexte au-dessus des cinq disciplines).
+- `sdd/0700_glossaire.md` : ajoute First article (manufacturing).
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+- `sdd.pdf` non régénéré (récupération partielle).
+
 ## 2026-07-19 — Reflection SDD: Use a Reflection Harness to Level Up Your OpenSpec Workflow (Qian)
 
 Récupération partielle (paywall, seule l'introduction accessible). Contenu insuffisant pour intégration dans `sdd/` au-delà de la fiche Sources.
