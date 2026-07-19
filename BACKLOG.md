@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@raphaellondner/spec-kit-vs-openspec-i-built-the-same-app-twice-to-find-out-0fcdcfa08b46
 - https://medium.com/@visrow/spec-driven-development-must-change-in-2026-lets-use-zachman-framework-4d1a6ae30658
 - https://medium.com/agileinsider/ai-wont-replace-product-managers-but-it-is-changing-what-pms-get-paid-for-ac8059223444
 - https://medium.com/@iamalvisng/spec-driven-development-is-waterfall-in-markdown-e2921554a600
@@ -66,6 +65,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot — https://levelup.gitconnected.com/exploring-spec-driven-development-sdd-a-practical-guide-with-github-speckit-and-copilot-72fd9a70535a
 - Spec-driven development with GitHub Copilot — https://medium.com/tricks-and-tooling-in-tech/spec-driven-development-with-github-copilot-cbe1653114dd
 - The Book I Didn't Plan to Write: Why Spec-Driven Development Deserves Its Own Manual — https://medium.com/@enrico.papalini/the-book-i-didnt-plan-to-write-why-spec-driven-development-deserves-its-own-manual-046c0543e838
+- Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out — https://medium.com/@raphaellondner/spec-kit-vs-openspec-i-built-the-same-app-twice-to-find-out-0fcdcfa08b46
 
 
 ## FAILED

@@ -1,0 +1,9 @@
+### Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out
+
+- **Auteur / date** : Raphaël Londner, Medium.
+- **Lien** : https://medium.com/@raphaellondner/spec-kit-vs-openspec-i-built-the-same-app-twice-to-find-out-0fcdcfa08b46
+- **Résumé** : L'auteur construit deux fois la même application (un tracker d'objectifs avec persistance PostgreSQL, design Google Stitch) — une fois avec GitHub Spec Kit, une fois avec OpenSpec — en mesurant précisément la consommation de tokens (Grafana, ccusage) à chaque étape. Spec Kit consomme ~8,4M tokens au total contre ~5,8M pour OpenSpec (~30% de moins), mais le processus de clarification séquentiel de Spec Kit réduit les regrets d'implémentation par rapport aux questions posées en bloc par OpenSpec.
+- **Points positifs** : rare exemple de comparaison empirique chiffrée entre deux frameworks SDD sur la même tâche (plutôt qu'une description théorique) ; transparence sur les chiffres bruts (tokens par étape, coûts API équivalents) et sur les incertitudes de mesure ("I'm not sure why the dashboard mentions a $0.16 API cost") ; verdict nuancé et actionnable plutôt qu'un vainqueur unique.
+- **Points négatifs** : étude à N=1 (une seule application, un seul auteur) — les résultats de consommation de tokens pourraient varier fortement selon la complexité du projet ; les chiffres d'étoiles GitHub cités sont un instantané de plus qui s'ajoute à d'autres déjà relevés dans ce corpus à des dates différentes.
+- **Sur une possible écriture assistée ou générée par IA** : très probablement écrit par un humain — récit à la première personne avec frustrations authentiques (bug de design, confusion sur les métriques), aveux d'incertitude, opinions subjectives assumées ("I'm honestly not a big fan of..."), détails de débogage concrets et imparfaits, absence du ton lissé/template habituel des articles suspects.
+- *(Traité le 2026-07-19 — récupération intégrale et réussie)*

@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out (Londner)
+
+Récupération intégrale et réussie. Première comparaison empirique chiffrée (tokens, coûts API) entre deux frameworks SDD sur une tâche identique.
+
+- `sdd/frameworks/github_spec_kit.md` : ajoute les résultats de la confrontation (8,4M tokens, 103 000 étoiles GitHub à la date de l'article, avantage clarification séquentielle/audit trail).
+- `sdd/frameworks/openspec_fission_ai.md` : ajoute les résultats symétriques (5,8M tokens, ~30% plus économe, 49 200 étoiles, friction sur la clarification en bloc).
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — ADLC in 3 Moves (Niar)
 
 Récupération partielle (paywall, seule l'introduction et le premier des trois "moves" annoncés accessibles).

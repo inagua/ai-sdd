@@ -102,3 +102,4 @@
   - [The Book I Didn't Plan to Write: Why Spec-Driven Development Deserves Its Own Manual](sources/the_book_i_didnt_plan_to_write_why_spec_driven_development_de.md)
   - [Spec-Driven Development Workflow: From Requirements to Code](sources/spec_driven_development_workflow_from_requirements_to_code.md)
   - [ADLC in 3 Moves: Turning Your Dev Process into a Thinking System](sources/adlc_in_3_moves_turning_your_dev_process_into_a_thinking_syst.md)
+  - [Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out](sources/spec_kit_vs_openspec_i_built_the_same_app_twice_to_find_out.md)
