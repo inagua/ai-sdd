@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development Must Change in 2026 — Let's Use Zachman Framework (visrow)
+
+Récupération intégrale et réussie.
+
+- `sdd/0602_ce_qui_va_dans_une_spec_et_ce_qui_n_y_va_pas.md` : ajoute une section "Alternative structurelle" présentant le Zachman Framework (What/How/Where/Who/When/Why + Integrations) appliqué aux specs.
+- `sdd/0700_glossaire.md` : ajoute l'entrée "Zachman Framework (appliqué à la spec)".
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out (Londner)
 
 Récupération intégrale et réussie. Première comparaison empirique chiffrée (tokens, coûts API) entre deux frameworks SDD sur une tâche identique.
