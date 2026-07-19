@@ -7,6 +7,11 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
+- https://medium.com/@wasowski.jarek/comparing-15-spec-driven-development-frameworks-sdd-c052df529274
+- https://levelup.gitconnected.com/exploring-spec-driven-development-sdd-a-practical-guide-with-github-speckit-and-copilot-72fd9a70535a
+- https://medium.com/tricks-and-tooling-in-tech/spec-driven-development-with-github-copilot-cbe1653114dd
+- https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d
+
 
 
 ## PARTIEL
