@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths (Wasowski)
+
+Récupération partielle (paywall, seule l'introduction accessible). Premier article de la nouvelle vague ajoutée à BACKLOG.md TODO.
+
+- `sdd/frameworks/musubix_nahisaho_musubix.md` : ajoute le chiffre de 28 étoiles GitHub et le contraste avec Superpowers.
+- `sdd/frameworks/superpowers_jesse_vincent_prime_radiant.md` : ajoute le chiffre de 166 000 étoiles (avril 2026), cohérent avec la croissance vers 219 000+ (juin 2026, Papalini).
+- Nouvelle fiche Sources.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-19 — Spec-Driven Development in Hardware (Wasowski) — complété
 
 Article déjà partiellement intégré (seule l'introduction était accessible) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (4/4 du lot, dernier article). `inputs/todo/` et la section PARTIEL de BACKLOG.md sont maintenant vides.
