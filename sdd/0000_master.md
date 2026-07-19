@@ -96,3 +96,4 @@
   - [Spec-Driven Development in Hardware: Software Is One of Five Disciplines](sources/spec_driven_development_in_hardware_software_is_one_of_five_d.md)
   - [Using Speckit for Spec-driven Development](sources/using_speckit_for_spec_driven_development.md)
   - [Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths](sources/comparing_15_spec_driven_development_frameworks_sdd.md)
+  - [Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot](sources/exploring_spec_driven_development_sdd_a_practical_guide_with.md)

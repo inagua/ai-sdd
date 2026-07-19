@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot (Bao)
+
+Récupération intégrale et réussie, mais contenu généraliste sans angle nouveau par rapport au reste du corpus.
+
+- Nouvelle fiche Sources uniquement.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths (Wasowski)
 
 Récupération partielle (paywall, seule l'introduction accessible). Premier article de la nouvelle vague ajoutée à BACKLOG.md TODO.
