@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development in Regulated Industries (Wasowski) — complété via PDF
+
+Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Mise à jour dense.
+
+- `sdd/0500_gouvernance.md` : remplace le bullet partiel par une sous-section complète — squelette commun à onze régimes (ajoute IEC 61508, DORA, SOX, GDPR, 21 CFR Part 11), paliers de rigueur (DAL/ASIL/classe de sécurité), dead code, spec descriptive vs prescriptive, Git comme piste d'audit, comparaison chiffrée CSDD (73%) vs Veracode (45%/72%), spec vivante vs artefact immuable (cas assureur britannique), signature non délégable par secteur, GDPR Art.22/SCHUFA, EU AI Act Article 14, traçabilité à double modèle et heuristique du "jour X", PCCP.
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : ajoute le rapport Veracode comme quatrième étude empirique distincte sur la qualité du code IA.
+- `sdd/0700_glossaire.md` : ajoute "Dead code (secteur régulé)", "Descriptive vs prescriptive (spec)", "Dual-model traceability / heuristique du jour X", "PCCP".
+- Fiche Sources mise à jour (récupération intégrale au lieu de partielle).
+- `BACKLOG.md` : déplace l'URL de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-19 — Spec-Driven Development Workflow: From Requirements to Code (Glukhov) — complété via PDF
 
 Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue.
