@@ -11,6 +11,18 @@ Premier article de la nouvelle vague ajoutée à la section TODO de BACKLOG.md. 
 - `sdd/artworks/picture.md` non modifié (contenu trop mince pour justifier un nouvel élément visuel).
 - `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
 
+## 2026-07-19 — Spec-Driven Development with Brownfield Projects (Krishnan)
+
+Récupération intégrale et réussie.
+
+- `sdd/0605_un_modele_en_couches_constitution_et_specs_par_fonctionnalit.md` : nouvelle section "Débats & Nuances" opposant le reverse-engineering complet en amont (Santhoopa) à l'approche incrémentale changement par changement (Krishnan, characterization tests de Michael Feathers, OpenSpec `/opsx:explore`/`/opsx:continue`, Repomix MCP).
+- `sdd/frameworks/openspec_fission_ai.md` : ajoute le détail de l'usage brownfield incrémental.
+- `sdd/0200_actors.md` : ajoute Michael Feathers.
+- `sdd/0700_glossaire.md` : ajoute Characterization test, Repomix MCP.
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié (pas d'élément visuel nouveau évident pour ce contenu).
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-18 — There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One (Wasowski)
 
 Article déjà partiellement intégré (définitions précises des niveaux, analyse des "trois outils réels" et chiffres associés tous inaccessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon. Dernier article de la section PARTIEL — le backlog n'a plus d'article partiellement traité en attente.

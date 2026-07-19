@@ -37,12 +37,20 @@ Pour chaque unité de travail, trois fichiers :
 
 ### Application aux codebases legacy
 
-Workflow inversé pour un projet existant sans specs :
+Workflow inversé pour un projet existant sans specs (Santhoopa Jayawardhana) :
 1. Pointer l'agent vers le code existant et la documentation fragmentaire.
 2. Lui demander de **générer les spécifications à partir du code existant**.
 3. Reconstruire la mission, inférer la tech stack, écrire les requirements implicites.
 4. Relire et corriger la Constitution générée jusqu'à ce qu'elle corresponde à la réalité.
 5. Ajouter les nouvelles fonctionnalités via la boucle Plan → Implement → Verify habituelle.
+
+**Débats & Nuances : reverse-engineering complet en amont, ou specs incrémentales par changement ?** (Hari Krishnan, "Intent Driven Dev", mars 2026)
+
+Un article distinct s'oppose explicitement à l'étape 2-3 ci-dessus (générer les specs depuis tout le code existant en amont) plutôt que de la compléter :
+- **Contre le reverse-engineering complet en amont**, deux raisons données : (1) problème de précision — les specs générées par IA depuis du code manquent souvent l'intention originale du développeur et les nuances implicites, créant un désalignement entre la spec et la réalité ; (2) problème d'impraticabilité — cette approche reproduit l'inefficacité que les praticiens du TDD évitent déjà sur du code legacy, via les **"characterization tests"** de Michael Feathers (documenter le comportement actuel de façon incrémentale, pas exhaustive en amont).
+- **Approche alternative recommandée** : écrire des spécifications uniquement pour les changements individuels à venir, plutôt que pour tout le système. Cela borne le périmètre et maintient la précision contextuelle, construit progressivement la couverture de spec dans les zones fréquemment modifiées, et transforme naturellement les sections brownfield en "zones greenfield" au fil du temps.
+- **Mise en œuvre pratique avec OpenSpec** : `/opsx:explore` pour comprendre le code existant, puis `/opsx:continue` pour progresser artefact par artefact ; le serveur **Repomix MCP** pour transmettre le contexte du code existant à l'agent, ancrant son analyse dans la réalité du système plutôt que dans des suppositions.
+- **Nuance plutôt que contradiction frontale** : les deux articles s'accordent sur le diagnostic (le brownfield est plus difficile que le greenfield, cf. la réserve déjà documentée chez Wasowski dans "Il n'existe pas 'un' SDD") mais divergent sur la tactique — reconstruction complète en amont (Santhoopa) vs construction incrémentale changement par changement (Krishnan). Le second semble mieux aligné avec le principe déjà établi ailleurs dans ce corpus ("appliquer le minimum de rigueur qui élimine l'ambiguïté pour le contexte, pas une once de plus"), mais aucun des deux articles ne teste empiriquement l'autre approche pour trancher.
 
 ### Portabilité : Agent Skills et remplaçabilité de l'agent
 

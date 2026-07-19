@@ -1,0 +1,9 @@
+### Spec-Driven Development with Brownfield Projects
+
+- **Auteur / date** : Hari Krishnan, "Intent Driven Dev" (Medium), 10 mars 2026 (~4 min de lecture).
+- **Lien** : https://medium.com/intent-driven-dev/spec-driven-development-with-brownfield-projects-f13ad57dab2a
+- **Résumé** : S'oppose au reverse-engineering complet des specs depuis du code legacy en amont (imprécis, l'IA manque l'intention originale ; impraticable, reproduit l'inefficacité que le TDD évite déjà via les characterization tests de Michael Feathers) et recommande d'écrire des specs uniquement pour les changements individuels à venir, transformant progressivement le brownfield en zones greenfield ; illustre avec un usage incrémental d'OpenSpec (`/opsx:explore`, `/opsx:continue`) combiné au serveur Repomix MCP.
+- **Points positifs** : article court mais intégralement accessible, argumentation resserrée et concrète (citation nommée de Feathers, commandes précises d'OpenSpec) ; identifie une divergence méthodologique réelle avec le pattern "Constitution + couches" déjà documenté dans ce corpus (Santhoopa Jayawardhana), traitée comme un débat plutôt qu'une contradiction à ignorer.
+- **Points négatifs** : article court (4 min), l'argument reste largement analogique (comparaison au TDD/characterization tests) sans données chiffrées propres pour appuyer la recommandation ; aucune indication sur la taille ou le type de codebase où cette approche a été testée en pratique.
+- **Sur une possible écriture assistée ou générée par IA** : structure sobre et argumentative, moins formulaïque que les articles de Wasowski ou Papalini déjà traités (pas de citation de clôture attribuée, pas d'encadré visuel récurrent) ; rien dans le texte ne suggère fortement une écriture assistée par IA au-delà de ce qu'on observe dans l'écriture technique courante.
+- *(Traité le 2026-07-19)*

@@ -87,3 +87,4 @@
   - [Spec-Driven Development: A Spec-First Approach to AI-Native Engineering (Microsoft for Developers)](sources/spec_driven_development_a_spec_first_approach_to_ai_native_e.md)
   - [9 Best AI Tools for Spec-Driven Development in 2026: Kiro, BMAD, GSD, and More Compare](sources/9_best_ai_tools_for_spec_driven_development_in_2026_kiro_bma.md)
   - [The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement](sources/the_sdd_bootcamp_without_illusions_a_four_week_program_certif.md)
+  - [Spec-Driven Development with Brownfield Projects](sources/spec_driven_development_with_brownfield_projects.md)
