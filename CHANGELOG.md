@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development Workflow: From Requirements to Code (Glukhov) — complété via PDF
+
+Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue.
+
+- `sdd/0602_ce_qui_va_dans_une_spec_et_ce_qui_n_y_va_pas.md` : ajoute la chaîne de quatre artefacts (Requirements/Design/Tasks/Validation) alternative au template minimal unique, la règle de dimensionnement des tâches, le piège des listes de tâches qui explosent, le "spec-to-code diff", et six erreurs courantes.
+- `sdd/0700_glossaire.md` : enrichit "Spec theater/documentation theater" avec la définition complète, ajoute l'entrée "Spec-to-code diff".
+- Fiche Sources mise à jour (récupération intégrale au lieu de partielle).
+- `BACKLOG.md` : déplace l'URL de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-19 — Spec-Driven Development: From Code to Contract (Piskala, arXiv:2602.00180)
 
 Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Ce papier n'a pas de correspondance dans les entrées PARTIEL du BACKLOG — traité en tant que nouvel article DONE sur demande explicite, car déjà cité de seconde main dans ce corpus via Wasowski (source primaire de la typologie à trois niveaux).
