@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@iamalvisng/spec-driven-development-is-waterfall-in-markdown-e2921554a600
 - https://levelup.gitconnected.com/spec-driven-development-in-regulated-industries-audit-traceability-and-proof-of-compliance-c61c46f715a1
 - https://pub.towardsai.net/inside-the-adlc-how-an-ai-native-development-lifecycle-works-8ccd1a52e8ba
 - https://medium.com/data-science-collective/spec-driven-development-when-intent-becomes-the-source-code-3af39f86b9d3
@@ -66,6 +65,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec Kit vs. OpenSpec: I Built the Same App Twice to Find Out — https://medium.com/@raphaellondner/spec-kit-vs-openspec-i-built-the-same-app-twice-to-find-out-0fcdcfa08b46
 - Spec-Driven Development Must Change in 2026 — Let's Use Zachman Framework — https://medium.com/@visrow/spec-driven-development-must-change-in-2026-lets-use-zachman-framework-4d1a6ae30658
 - AI Won't Replace Product Managers — But It Is Changing What PMs Get Paid For — https://medium.com/agileinsider/ai-wont-replace-product-managers-but-it-is-changing-what-pms-get-paid-for-ac8059223444
+- Spec-Driven Development Is Waterfall in Markdown — https://medium.com/@iamalvisng/spec-driven-development-is-waterfall-in-markdown-e2921554a600
 
 
 ## FAILED

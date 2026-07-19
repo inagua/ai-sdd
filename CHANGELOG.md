@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development Is Waterfall in Markdown (Alvis Ng)
+
+Récupération intégrale et réussie. Critique la plus frontale du corpus contre le SDD.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section "SDD est du waterfall en markdown" ; signale une discordance chiffrée avec le test Scott Logic déjà documenté (37min/32min vs "10x plus lent" ici).
+- `sdd/frameworks/tessl_framework.md` : ajoute le financement de 125 M$ cité par l'auteur.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — AI Won't Replace Product Managers (Shailesh Sharma)
 
 Récupération intégrale et réussie.

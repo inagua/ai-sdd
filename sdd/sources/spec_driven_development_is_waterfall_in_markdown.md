@@ -1,0 +1,9 @@
+### Spec-Driven Development Is Waterfall in Markdown
+
+- **Auteur / date** : Alvis Ng, Medium.
+- **Lien** : https://medium.com/@iamalvisng/spec-driven-development-is-waterfall-in-markdown-e2921554a600
+- **Résumé** : Critique frontale du SDD, présenté comme une rechute dans le waterfall reformulée en Markdown — pari que la documentation exhaustive comble l'écart entre intention et exécution, une erreur déjà commise à l'ère Confluence. Cite Spec Kit (77 000 étoiles GitHub), le financement de Tessl (125 M$) et l'IDE Kiro d'AWS comme preuves de traction commerciale malgré, selon l'auteur, l'absence de gain réel — citant un test Scott Logic mesurant des projets SDD "10 fois plus lents".
+- **Points positifs** : critique la plus radicale et la mieux sourcée (chiffres concrets) rencontrée jusqu'ici dans ce corpus sur le scepticisme envers le SDD ; reconnaît honnêtement l'attrait initial de l'approche avant de le contester.
+- **Points négatifs** : le chiffre-clé ("10x plus lent", Scott Logic) contredit frontalement une autre mesure Scott Logic/Spec Kit déjà documentée dans ce corpus (~37 min vs ~32 min, soit quelques dizaines de % de surcharge) — discordance signalée dans [Pourquoi le Spec-Driven Development](../0600_pourquoi_le_spec_driven_development.md) sans pouvoir être tranchée faute d'accès à l'étude Scott Logic originale citée par les deux auteurs ; argumentation à charge, peu d'exploration des contextes où le SDD pourrait réussir.
+- **Sur une possible écriture assistée ou générée par IA** : probablement écrit par un humain — sophistication contextuelle, construction rhétorique progressive et scepticisme réfléchi caractéristiques d'un rédacteur technique expérimenté, plutôt que les signatures de pattern-matching typiques d'un texte généré.
+- *(Traité le 2026-07-19 — récupération intégrale et réussie)*
