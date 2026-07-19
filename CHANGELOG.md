@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Reflection SDD: Use a Reflection Harness to Level Up Your OpenSpec Workflow (Qian)
+
+Récupération partielle (paywall, seule l'introduction accessible). Contenu insuffisant pour intégration dans `sdd/` au-delà de la fiche Sources.
+
+- Nouvelle fiche Sources uniquement.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+- `sdd.pdf` non régénéré.
+
 ## 2026-07-19 — Beyond Vibe Coding: A Guide to Spec-Driven Development with AI Agents (Eversberg)
 
 Récupération partielle (paywall, seule l'introduction accessible). Aucun contenu nouveau à intégrer dans `sdd/` — tout ce qui est accessible est déjà largement documenté ailleurs dans ce corpus.
