@@ -46,6 +46,7 @@
   - [CSDD — Constitutional Spec-Driven Development (Marri, académique)](frameworks/csdd_constitutional_sdd_marri.md)
   - [Intent (Augment Code)](frameworks/intent_augment_code.md)
   - [Frameworks mineurs additionnels (panorama des 15, Wasowski)](frameworks/frameworks_mineurs_panorama_wasowski.md)
+  - [TDAD — Test-Driven AI Agent Definition (Rehan)](frameworks/tdad_rehan.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
 - [Pourquoi le Spec-Driven Development](0600_pourquoi_le_spec_driven_development.md)
@@ -116,3 +117,4 @@
   - [Spec-Driven Development: When Intent Becomes the Source Code](sources/spec_driven_development_when_intent_becomes_the_source_code.md)
   - [Spec-Driven Development Is Also Breaking the Fifty-Year-Old Iron Triangle](sources/spec_driven_development_is_also_breaking_the_fifty_year_old.md)
   - [Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants](sources/spec_driven_development_from_code_to_contract_piskala.md)
+  - [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](sources/the_productivity_reliability_paradox_farrag.md)

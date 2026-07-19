@@ -2,6 +2,20 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — The Productivity-Reliability Paradox (Farrag, arXiv:2605.01160)
+
+Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Premier PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL — mise à jour la plus dense de ce corpus après celle de Wasowski sur les 15 frameworks.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : deux nouvelles sous-sections majeures — le Productivity-Reliability Paradox (définition, trois variables modératrices, dimension sécurité, contrainte de fenêtre de contexte, goulot d'étranglement de la revue de code, courbe en J) et l'AI-Augmented Methodology Taxonomy (transformation de six méthodologies sous trois paliers d'IA).
+- `sdd/0500_gouvernance.md` : nouvelle sous-section sur le Specification Governance Model (fondement TCE, quatre mécanismes de gouvernance, guide de décision pratique, étude pilote illustrative).
+- Nouvelle fiche framework `sdd/frameworks/tdad_rehan.md` (TDAD).
+- `sdd/frameworks/tableau_comparatif.md` : ajoute une ligne pour TDAD.
+- `sdd/0300_roles_responsabilites.md` : ajoute le "skill pipeline problem" (données marché du travail) au rôle Développeur.
+- `sdd/0700_glossaire.md` : ajoute AAMT, Code review bottleneck, Context window constraint, J-Curve, PRP, SGM, Skill pipeline problem, Verification tax ; enrichit TDD avec un renvoi à TDAD.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF académique).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-19 — Stop vibe coding. Start spec-driven development. (Product Managers Club) — complété via PDF
 
 Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Dernier PDF d'`inputs/todo/articles/` correspondant à une entrée PARTIEL — la section PARTIEL de BACKLOG.md est maintenant vide, comme la section TODO.

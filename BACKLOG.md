@@ -66,6 +66,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development Workflow: From Requirements to Code — https://levelup.gitconnected.com/spec-driven-development-workflow-from-requirements-to-code-80b53f73fc00 (complété via PDF fourni par l'utilisateur)
 - Spec-Driven Development in Regulated Industries: Audit, Traceability, and Proof of Compliance — https://levelup.gitconnected.com/spec-driven-development-in-regulated-industries-audit-traceability-and-proof-of-compliance-c61c46f715a1 (complété via PDF fourni par l'utilisateur)
 - Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers) — https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d (complété via PDF fourni par l'utilisateur)
+- The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development (Farrag, arXiv:2605.01160, PDF fourni par l'utilisateur)
 
 
 ## FAILED
