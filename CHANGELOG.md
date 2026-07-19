@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — The SDD Bootcamp Without Illusions (Wasowski) — complété
+
+Article déjà partiellement intégré (seule l'introduction était accessible) ; retraité intégralement à partir du PDF complet fourni dans `inputs/todo/` (lot de 4 PDF correspondant aux 4 articles PARTIEL).
+
+- `sdd/0616_adopter_le_sdd_en_equipe_conduite_du_changement_6_a_8_semain.md` : réécriture complète (modèle de Dreyfus appliqué au SDD, 4 semaines détaillées avec artefacts et pièges, convergence triple sur les six éléments d'une spec, variante Coordinator/Realizer/Verifier, plan de mesure complet, étude Microsoft Research 4 867 développeurs en contrepoint de METR).
+- `sdd/0700_glossaire.md` : ajoute 5 nouvelles entrées (Activation Gap, Dreyfus model, Share Test, Spec theater) et enrichit Coordinator/Implementor/Verifier.
+- `sdd/sources/the_sdd_bootcamp_without_illusions_a_four_week_program_certif.md` : fiche Sources réécrite.
+- Déplace le PDF de `inputs/todo/` vers `inputs/done/`.
+- `BACKLOG.md` : retire l'entrée de la section PARTIEL.
+- `sdd.pdf` non régénéré cette itération (un seul PDF à la fin du lot de 4).
+
 ## 2026-07-19 — Using Speckit for Spec-driven Development (Hupare)
 
 Récupération intégrale et réussie. Dernier article du lot ajouté à BACKLOG.md TODO — la section TODO est maintenant vide.
