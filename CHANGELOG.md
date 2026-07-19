@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Stop vibe coding. Start spec-driven development. (Product Managers Club)
+
+Récupération partielle (paywall, seule l'introduction/le diagnostic accessible). Dernier article de la vague ajoutée à BACKLOG.md TODO — la section TODO est maintenant vide.
+
+- `sdd/0300_roles_responsabilites.md` : ajoute la formule "engineers aren't the bottleneck anymore, your specs are" au rôle Product Manager/Product Owner.
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+- Génère `sdd.pdf` (dernier article de la vague — un seul PDF pour l'ensemble, conformément à la règle CLAUDE.md).
+
 ## 2026-07-19 — Spec-driven development with GitHub Copilot (Bermudez)
 
 Récupération intégrale et réussie.

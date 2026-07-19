@@ -98,3 +98,4 @@
   - [Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths](sources/comparing_15_spec_driven_development_frameworks_sdd.md)
   - [Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot](sources/exploring_spec_driven_development_sdd_a_practical_guide_with.md)
   - [Spec-driven development with GitHub Copilot](sources/spec_driven_development_with_github_copilot.md)
+  - [Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers)](sources/spec_driven_development_for_product_managers.md)
