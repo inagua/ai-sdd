@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Beyond Vibe Coding: A Guide to Spec-Driven Development with AI Agents (Eversberg)
+
+Récupération partielle (paywall, seule l'introduction accessible). Aucun contenu nouveau à intégrer dans `sdd/` — tout ce qui est accessible est déjà largement documenté ailleurs dans ce corpus.
+
+- Nouvelle fiche Sources uniquement.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+- `sdd.pdf` non régénéré (récupération partielle).
+
 ## 2026-07-19 — Spec-Driven Development and Managing Software Projects in 2026 Using AI Development Tools (McDonald)
 
 Récupération intégrale et réussie.
