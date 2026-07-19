@@ -48,6 +48,7 @@
   - [Frameworks mineurs additionnels (panorama des 15, Wasowski)](frameworks/frameworks_mineurs_panorama_wasowski.md)
   - [TDAD — Test-Driven AI Agent Definition (Rehan)](frameworks/tdad_rehan.md)
   - [Spec Growth Engine (Grabowski)](frameworks/spec_growth_engine_grabowski.md)
+  - [traceSDD (Panda)](frameworks/tracesdd_panda.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
 - [Pourquoi le Spec-Driven Development](0600_pourquoi_le_spec_driven_development.md)
@@ -120,3 +121,4 @@
   - [Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants](sources/spec_driven_development_from_code_to_contract_piskala.md)
   - [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](sources/the_productivity_reliability_paradox_farrag.md)
   - [The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture for AI-Assisted Software Development](sources/the_spec_growth_engine_grabowski.md)
+  - [Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code](sources/citation_discipline_in_spec_driven_development_panda.md)

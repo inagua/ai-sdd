@@ -2,6 +2,18 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Citation Discipline in Spec-Driven Development (Panda, arXiv:2606.30689)
+
+Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Troisième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL.
+
+- Nouvelle fiche framework `sdd/frameworks/tracesdd_panda.md` (traceSDD, citations REQ-XXX.Y.Z obligatoires, orphan-REQ check).
+- `sdd/frameworks/tableau_comparatif.md` : ajoute une ligne pour traceSDD.
+- `sdd/0500_gouvernance.md` : nouvelle sous-section sur le compromis déterminisme/détection (LSS, TDR, FPR, analyse en sous-groupes, recommandation à trois paliers), premier chiffrage empirique de ce corpus comparant Spec Kit et OpenSpec sur un protocole contrôlé identique.
+- `sdd/0700_glossaire.md` : ajoute LSS, Orphan-REQ check, TDR.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF académique).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-20 — The Spec Growth Engine (Grabowski, arXiv:2606.27045)
 
 Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Deuxième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL.
