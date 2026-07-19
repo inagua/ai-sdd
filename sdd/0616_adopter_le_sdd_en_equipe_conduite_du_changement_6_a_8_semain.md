@@ -37,5 +37,15 @@ Cinq points à cocher avant de démarrer : diagnostic avant outillage (un chiffr
 
 Citation de conclusion de l'auteur, après dix ans à observer des pratiques d'ingénierie réussir ou échouer : *"an implementation doesn't fall apart on the tool — it falls apart on the sequence and on the moment the leader loses their nerve."*
 
+### Le bootcamp de quatre semaines ne suffit pas (Wasowski)
+
+Complément critique sur la promesse marketing courante des fournisseurs de formation SDD, selon laquelle quatre semaines suffiraient à la maîtrise.
+
+- Définition retenue du SDD par l'auteur : *"the approach where a versioned, executable specification, not the code, is the source of truth an AI agent must read before generating anything."*
+- Thèse : quatre semaines construisent de la familiarité, pas de la maîtrise — *"four weeks build familiarity, not mastery."*
+- Cas observé : une équipe formée est retombée dans le vibe coding trois mois après la formation, acceptant du code généré par IA directement depuis des prompts en langage naturel, sans revue architecturale — *"nobody noticed when it happened"*. Présenté non comme un échec pédagogique isolé mais comme un résultat prévisible du format court.
+- Recoupe l'étude METR déjà citée abondamment dans ce corpus (développeurs expérimentés 19 % plus lents avec l'IA) comme preuve que la familiarité affichée après une formation courte ne garantit pas une maîtrise réelle.
+- *Limite de la source* : article "Member-only story" majoritairement paywallé — seule l'introduction (thèse, définition, anecdote de régression) a pu être récupérée malgré plusieurs tentatives ; le programme semaine par semaine, les exercices, le modèle de certification et les méthodes de mesure annoncés en titre restent inaccessibles. À compléter si l'article devient accessible.
+
 ---
 

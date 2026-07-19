@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — The SDD Bootcamp Without Illusions (Wasowski)
+
+Premier article de la nouvelle vague ajoutée à la section TODO de BACKLOG.md. Récupération partielle (article "Member-only story", seule l'introduction accessible).
+
+- `sdd/0616_adopter_le_sdd_en_equipe_conduite_du_changement_6_a_8_semain.md` : nouvelle sous-section "Le bootcamp de quatre semaines ne suffit pas" (familiarité vs maîtrise, anecdote de régression au vibe coding 3 mois après formation, recoupement avec l'étude METR déjà citée).
+- `sdd/sources/the_sdd_bootcamp_without_illusions_a_four_week_program_certif.md` : nouvelle fiche Sources (résumé, points positifs/négatifs, avis sur une possible écriture assistée par IA).
+- `sdd/artworks/picture.md` non modifié (contenu trop mince pour justifier un nouvel élément visuel).
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-18 — There Is No Single SDD — Three Levels Exist, and Most Teams Are Stuck on Level One (Wasowski)
 
 Article déjà partiellement intégré (définitions précises des niveaux, analyse des "trois outils réels" et chiffres associés tous inaccessibles derrière le paywall) ; retraité intégralement à la demande de l'utilisateur à partir du PDF complet fourni dans `inputs/todo/`, malgré la règle de détection de doublon. Dernier article de la section PARTIEL — le backlog n'a plus d'article partiellement traité en attente.

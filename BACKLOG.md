@@ -7,7 +7,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
-- https://medium.com/@wasowski.jarek/the-sdd-bootcamp-without-illusions-a-four-week-program-certification-and-honest-measurement-782ee4abd751
 - https://medium.com/intent-driven-dev/spec-driven-development-with-brownfield-projects-f13ad57dab2a
 - https://medium.com/@kishan17.3/vibe-coding-vs-spec-driven-development-9a000ac74c9b
 - https://joshmcdonald.medium.com/spec-driven-development-and-managing-software-projects-in-2026-using-ai-development-tools-dbce2680f602
@@ -21,7 +20,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-(Aucun article en attente de complément à ce jour — tous les articles PARTIEL précédents ont été retraités intégralement via des PDF fournis par l'utilisateur.)
+- The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement — https://medium.com/@wasowski.jarek/the-sdd-bootcamp-without-illusions-a-four-week-program-certification-and-honest-measurement-782ee4abd751 (programme semaine par semaine, exercices, modèle de certification et méthodes de mesure non récupérés)
 
 
 ## DONE

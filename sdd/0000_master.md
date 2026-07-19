@@ -86,3 +86,4 @@
   - [Kiro Specs — Best Practices (documentation officielle AWS)](sources/kiro_specs_best_practices_documentation_officielle_aws.md)
   - [Spec-Driven Development: A Spec-First Approach to AI-Native Engineering (Microsoft for Developers)](sources/spec_driven_development_a_spec_first_approach_to_ai_native_e.md)
   - [9 Best AI Tools for Spec-Driven Development in 2026: Kiro, BMAD, GSD, and More Compare](sources/9_best_ai_tools_for_spec_driven_development_in_2026_kiro_bma.md)
+  - [The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement](sources/the_sdd_bootcamp_without_illusions_a_four_week_program_certif.md)
