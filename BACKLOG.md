@@ -7,7 +7,14 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
-
+- https://medium.com/@wasowski.jarek/the-sdd-bootcamp-without-illusions-a-four-week-program-certification-and-honest-measurement-782ee4abd751
+- https://medium.com/intent-driven-dev/spec-driven-development-with-brownfield-projects-f13ad57dab2a
+- https://medium.com/@kishan17.3/vibe-coding-vs-spec-driven-development-9a000ac74c9b
+- https://joshmcdonald.medium.com/spec-driven-development-and-managing-software-projects-in-2026-using-ai-development-tools-dbce2680f602
+- https://levelup.gitconnected.com/sdd-spec-driven-development-ai-agents-00f41cb44738
+- https://levelup.gitconnected.com/reflection-sdd-use-a-reflection-harness-to-level-up-your-openspec-workflow-c62de4175b7c
+- https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef
+- https://shreyashupare.medium.com/using-speckit-for-spec-driven-development-18059c0e86e8
 
 
 ## PARTIEL
