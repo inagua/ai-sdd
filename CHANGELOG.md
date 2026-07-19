@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development: When Intent Becomes the Source Code (Data Science Collective)
+
+Récupération intégrale et réussie. Article de synthèse, sans apport factuel nouveau.
+
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : ajoute une reformulation convergente de la typologie à trois niveaux avec citations mémorables ("Intent is the new source code").
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Inside the ADLC (Towards AI)
 
 Récupération intégrale et réussie. Troisième variante distincte de l'acronyme "ADLC" documentée dans ce corpus.

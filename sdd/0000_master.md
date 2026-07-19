@@ -109,3 +109,4 @@
   - [Spec-Driven Development Is Waterfall in Markdown](sources/spec_driven_development_is_waterfall_in_markdown.md)
   - [Spec-Driven Development in Regulated Industries: Audit, Traceability, and Proof of Compliance](sources/spec_driven_development_in_regulated_industries_audit_tracea.md)
   - [Inside the ADLC: How an AI-Native Development Lifecycle Works](sources/inside_the_adlc_how_an_ai_native_development_lifecycle_works.md)
+  - [Spec-Driven Development: When Intent Becomes the Source Code](sources/spec_driven_development_when_intent_becomes_the_source_code.md)
