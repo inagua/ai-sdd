@@ -2,6 +2,23 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Comparing 15 SDD Frameworks (Wasowski) — complété via PDF
+
+Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Article très dense, mise à jour la plus large de ce corpus depuis plusieurs itérations.
+
+- `sdd/frameworks/superpowers_jesse_vincent_prime_radiant.md` : ajoute le détail des 4 vagues, le HARD-GATE verbatim, la citation de Kent Beck, la critique HackerNews.
+- `sdd/frameworks/musubix_nahisaho_musubix.md` : ajoute l'origine EARS (Rolls-Royce), la matrice de traçabilité détaillée, les niveaux de criticité des 9 articles, le mode brownfield ; signale une incohérence de nommage MUSUBI vs MUSUBIX.
+- `sdd/frameworks/tessl_framework.md` : ajoute la syntaxe `.spec.md`, le Spec Registry (citation Podjarny), le Split Manifest System, l'Eval Framework.
+- `sdd/frameworks/github_spec_kit.md` : ajoute les 9 articles constitutionnels verbatim, signale une troisième mesure discordante du surcoût Spec-Kit (33,5min/8min qualifié à tort de "10x" par l'auteur lui-même) et la trajectoire de croissance des étoiles GitHub.
+- `sdd/frameworks/openspec_fission_ai.md`, `gsd.md`, `bmad_method.md`, `cc_sdd_gotalab_cc_sdd.md`, `don_cheli_doncheli_don_cheli_sdd.md` : ajoutent des chiffres d'étoiles GitHub plus récents et le positionnement dans la taxonomie de Piskala.
+- Nouvelles fiches framework : `csdd_constitutional_sdd_marri.md`, `intent_augment_code.md`, `frameworks_mineurs_panorama_wasowski.md` (SpecSwarm, OWASP Security Skill, Agent OS v3, Shotgun CLI, WordPress SDD Constitution).
+- `sdd/frameworks/tableau_comparatif.md` : ajoute 5 nouvelles lignes.
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : cinquième confirmation indépendante de la typologie à trois niveaux (Piskala, arXiv:2602.00180).
+- `sdd/0700_glossaire.md` : enrichit EARS (origine Rolls-Royce), MCP (gouvernance Linux Foundation), AGENTS.md/Closest-file-wins (adoption), Constitution (formalisation CSDD).
+- Fiche Sources mise à jour (récupération intégrale au lieu de partielle).
+- `BACKLOG.md` : déplace l'URL de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-19 — ADLC in 3 Moves (Niar) — complété via PDF
 
 Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Premier PDF traité parmi ceux d'`inputs/todo/articles/` correspondant à des entrées PARTIEL de BACKLOG.md.

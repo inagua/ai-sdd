@@ -6,4 +6,5 @@
 - **Innovation signature : convergence cross-IA** — les plans sont revus par un second modèle (souvent d'un fournisseur différent) et itérés jusqu'à résolution de toutes les préoccupations de sévérité élevée ; aucun autre framework du panorama Papalini n'offre ce mécanisme.
 - Contrôle opérationnel distinctif : budget de taille d'agent appliqué en CI (limites de lignes par palier : XL=1600, Large=1000, Défaut=500), empêchant le gonflement des fichiers d'agent dans le temps. SDK TypeScript (`@gsd-build/sdk`) avec 90+ gestionnaires de requêtes. Innovations secondaires : pipelines spike/sketch pour l'expérimentation de faisabilité en pré-phase, variantes de maquettes HTML.
 - *Distinct de GSD-2 (section suivante), réécriture architecturalement différente du même projet.*
+- **Chiffre plus récent (Wasowski, avril 2026)** : ~48 000 étoiles GitHub — cohérent avec les 61 000 déjà documentées via MarkTechPost à une date ultérieure. Classé Spec-First (niveau 1) dans la taxonomie à trois niveaux de Piskala (2026).
 
