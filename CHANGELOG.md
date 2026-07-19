@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — ADLC in 3 Moves (Niar) — complété via PDF
+
+Récupération intégrale via PDF fourni par l'utilisateur — la limite de paywall précédemment signalée (fiche PARTIEL) est résolue. Premier PDF traité parmi ceux d'`inputs/todo/articles/` correspondant à des entrées PARTIEL de BACKLOG.md.
+
+- `sdd/0700_glossaire.md` : enrichit l'entrée ADLC (version Niar) avec les huit phases complètes, les trois "moves" et les scores objectifs (confidence/risk/stability) ; signale que quatre organisations externes (EPAM, Arthur.ai, Salesforce, Wakapi) utilisent déjà indépendamment "Agentic Development Lifecycle".
+- Nouvelle fiche framework `sdd/frameworks/adlc_niar.md`.
+- `sdd/frameworks/tableau_comparatif.md` : ajoute une ligne pour ce framework.
+- Fiche Sources mise à jour (récupération intégrale au lieu de partielle).
+- `BACKLOG.md` : déplace l'URL de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-19 — Spec-Driven Development Is Also Breaking the Iron Triangle (codetodeploy)
 
 Récupération intégrale et réussie. Dernier article de la vague de 11 URLs ajoutées à BACKLOG.md TODO — la section TODO est maintenant vide.

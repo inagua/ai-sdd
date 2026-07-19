@@ -41,6 +41,7 @@
   - [AIDD (Papalini)](frameworks/aidd.md)
   - [Enterprise SDD (Papalini, projet personnel)](frameworks/enterprise_sdd_papalini.md)
   - [ADLC ("Inside the ADLC", pattern personnel)](frameworks/adlc_inside_the_adlc.md)
+  - [ADLC (Agentic Development Life Cycle, Niar)](frameworks/adlc_niar.md)
   - [Synthèse cross-framework : Magic Quadrants (Papalini)](frameworks/synthese_cross_framework_papalini.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
