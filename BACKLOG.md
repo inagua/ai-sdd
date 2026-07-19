@@ -7,7 +7,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 
 ## TODO
-- https://medium.com/tricks-and-tooling-in-tech/spec-driven-development-with-github-copilot-cbe1653114dd
 - https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d
 
 
@@ -54,6 +53,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - The SDD Bootcamp Without Illusions: A Four-Week Program, Certification, and Honest Measurement — https://medium.com/@wasowski.jarek/the-sdd-bootcamp-without-illusions-a-four-week-program-certification-and-honest-measurement-782ee4abd751
 - Spec-Driven Development in Hardware: Software Is One of Five Disciplines — https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef
 - Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot — https://levelup.gitconnected.com/exploring-spec-driven-development-sdd-a-practical-guide-with-github-speckit-and-copilot-72fd9a70535a
+- Spec-driven development with GitHub Copilot — https://medium.com/tricks-and-tooling-in-tech/spec-driven-development-with-github-copilot-cbe1653114dd
 
 
 ## FAILED

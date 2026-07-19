@@ -30,6 +30,7 @@ Impact du SDD, rôle par rôle, tel que documenté dans les articles traités ju
 ### Architecte
 - Le mode "Plan/Architect" des outils IA modernes (Visrow) lui donne un point de contrôle formel avant génération de code : relecture des risques de sécurité, de l'alignement avec la tech stack.
 - Dans AgentSpec, une catégorie entière d'agents (8 "Architecte") est dédiée aux schémas et pipelines ; la phase DESIGN produit systématiquement des Architecture Decision Records (ADR).
+- Dans un SDLC spec-driven organisé par rôles (Edgar Bermudez), produit un **ARD (Architecture Requirements Document)** en aval du PRD rédigé par le Product Analyst, avant que les agents développeurs ne reçoivent des spécifications organisées — répartition qui recoupe le pattern déjà documenté ailleurs dans ce corpus (PM produit le PRD/la spec, l'architecte la conception technique).
 
 ### Scrum Master / Coach Agile
 - Les "replans" délibérés entre phases (Santhoopa) et le tracking automatique de statut des fonctionnalités (Hightower) recoupent directement les rituels de sprint planning/review — le SDD ne remplace pas ces rituels mais leur donne une source de vérité commune plutôt que des tickets qui divergent.

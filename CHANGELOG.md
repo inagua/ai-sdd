@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-driven development with GitHub Copilot (Bermudez)
+
+Récupération intégrale et réussie.
+
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : ajoute le répertoire `.github/agents/` (Copilot) à la section sur les formats de specs pour agents IA.
+- `sdd/0300_roles_responsabilites.md` : ajoute l'ARD (Architecture Requirements Document) au rôle Architecte.
+- `sdd/0700_glossaire.md` : ajoute ARD et `.github/agents/`.
+- Nouvelle fiche Sources avec avis sur une possible écriture assistée par IA.
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot (Bao)
 
 Récupération intégrale et réussie, mais contenu généraliste sans angle nouveau par rapport au reste du corpus.
