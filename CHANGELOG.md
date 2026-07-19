@@ -2,6 +2,18 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — The Spec Growth Engine (Grabowski, arXiv:2606.27045)
+
+Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Deuxième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL.
+
+- Nouvelle fiche framework `sdd/frameworks/spec_growth_engine_grabowski.md` (Spec Graph, Spine, tranches verticales hardest-first, porte de dérive, gouvernance HARD/SOFT/AUTO, Capability Registry).
+- `sdd/frameworks/tableau_comparatif.md` : ajoute une ligne pour Spec Growth Engine.
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : sixième confirmation indépendante de la typologie de Böckeler, positionnement Kiro/Spec Kit/Tessl/Spec Growth Engine.
+- `sdd/0700_glossaire.md` : enrichit "Drift gate" (mécanisme Intent Graph vs Evidence Graph) et "Context rot" (chiffre LongCodeBench 29%→3%, heuristique "Dumb Zone").
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF académique).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-20 — The Productivity-Reliability Paradox (Farrag, arXiv:2605.01160)
 
 Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Premier PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL — mise à jour la plus dense de ce corpus après celle de Wasowski sur les 15 frameworks.
