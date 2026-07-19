@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@enrico.papalini/the-book-i-didnt-plan-to-write-why-spec-driven-development-deserves-its-own-manual-046c0543e838
 - https://levelup.gitconnected.com/spec-driven-development-workflow-from-requirements-to-code-80b53f73fc00
 - https://medium.com/@niarsdet/adlc-in-3-moves-turning-your-dev-process-into-a-thinking-system-84f61dd53881
 - https://medium.com/@raphaellondner/spec-kit-vs-openspec-i-built-the-same-app-twice-to-find-out-0fcdcfa08b46
@@ -66,6 +65,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development in Hardware: Software Is One of Five Disciplines — https://medium.com/@wasowski.jarek/spec-driven-development-in-hardware-software-is-one-of-five-disciplines-fd2a637aefef
 - Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot — https://levelup.gitconnected.com/exploring-spec-driven-development-sdd-a-practical-guide-with-github-speckit-and-copilot-72fd9a70535a
 - Spec-driven development with GitHub Copilot — https://medium.com/tricks-and-tooling-in-tech/spec-driven-development-with-github-copilot-cbe1653114dd
+- The Book I Didn't Plan to Write: Why Spec-Driven Development Deserves Its Own Manual — https://medium.com/@enrico.papalini/the-book-i-didnt-plan-to-write-why-spec-driven-development-deserves-its-own-manual-046c0543e838
 
 
 ## FAILED

@@ -99,3 +99,4 @@
   - [Exploring Spec Driven Development (SDD): A Practical Guide with GitHub SpecKit and Copilot](sources/exploring_spec_driven_development_sdd_a_practical_guide_with.md)
   - [Spec-driven development with GitHub Copilot](sources/spec_driven_development_with_github_copilot.md)
   - [Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers)](sources/spec_driven_development_for_product_managers.md)
+  - [The Book I Didn't Plan to Write: Why Spec-Driven Development Deserves Its Own Manual](sources/the_book_i_didnt_plan_to_write_why_spec_driven_development_de.md)

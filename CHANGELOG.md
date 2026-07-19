@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — The Book I Didn't Plan to Write (Papalini)
+
+Récupération intégrale et réussie. Premier article d'une nouvelle vague de 11 URLs ajoutées à BACKLOG.md TODO. Article très majoritairement promotionnel (annonce d'un livre compagnon).
+
+- `sdd/0100_timeline.md` : ajoute l'annonce de l'"Agentic AI Foundation" (décembre 2025), non recoupée indépendamment.
+- `sdd/0603_ce_qui_fait_une_bonne_spec.md` : ajoute les cinq principes (vision-first, structure professionnelle, modularité, garde-fous, itération continue).
+- Nouvelle fiche Sources — conflit d'intérêt relevé (même profil promotionnel que "The Evolution of Spec-Driven Development" déjà traité).
+- `sdd/artworks/picture.md` non modifié.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-19 — Stop vibe coding. Start spec-driven development. (Product Managers Club)
 
 Récupération partielle (paywall, seule l'introduction/le diagnostic accessible). Dernier article de la vague ajoutée à BACKLOG.md TODO — la section TODO est maintenant vide.
