@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-19 — Spec-Driven Development Workflow: From Requirements to Code (Glukhov)
+
+Récupération partielle (paywall, seule l'introduction accessible).
+
+- `sdd/0700_glossaire.md` : enrichit l'entrée "Spec theater" avec le synonyme "documentation theater" (Glukhov) — troisième nom indépendant pour la même dérive (avec SpecFall).
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-19 — The Book I Didn't Plan to Write (Papalini)
 
 Récupération intégrale et réussie. Premier article d'une nouvelle vague de 11 URLs ajoutées à BACKLOG.md TODO. Article très majoritairement promotionnel (annonce d'un livre compagnon).

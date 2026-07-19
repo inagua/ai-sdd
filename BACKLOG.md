@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://levelup.gitconnected.com/spec-driven-development-workflow-from-requirements-to-code-80b53f73fc00
 - https://medium.com/@niarsdet/adlc-in-3-moves-turning-your-dev-process-into-a-thinking-system-84f61dd53881
 - https://medium.com/@raphaellondner/spec-kit-vs-openspec-i-built-the-same-app-twice-to-find-out-0fcdcfa08b46
 - https://medium.com/@visrow/spec-driven-development-must-change-in-2026-lets-use-zachman-framework-4d1a6ae30658
@@ -27,6 +26,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 
 - Comparing 15 Spec-Driven Development Frameworks, Artifacts, and Decision Paths — https://medium.com/@wasowski.jarek/comparing-15-spec-driven-development-frameworks-sdd-c052df529274 (liste des 15 frameworks, matrice de comparaison à 8 dimensions et chemins de décision non récupérés)
 - Stop vibe coding. Start spec-driven development. (Spec-Driven Development for Product Managers) — https://medium.com/@pmclub/spec-driven-development-for-product-managers-244aeab04d7d (la partie "solution" annoncée par le titre non récupérée, seul le diagnostic du problème est accessible)
+- Spec-Driven Development Workflow: From Requirements to Code — https://levelup.gitconnected.com/spec-driven-development-workflow-from-requirements-to-code-80b53f73fc00 (détail des 5 phases et de leurs artefacts non récupéré)
 
 
 ## DONE
