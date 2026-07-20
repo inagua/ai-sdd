@@ -135,3 +135,4 @@
   - [Spec-Driven Development Isn't Broken. It Will Collapse.](sources/spec_driven_development_isnt_broken_it_will_collapse.md)
   - [What is Spec-Driven Development and How to Implement It with Kiro](sources/what_is_spec_driven_development_and_how_to_implement_it_with_kiro.md)
   - [Running a Small Team on a Big Project: Spec-Driven Development with Claude Code](sources/running_a_small_team_on_a_big_project_spec_driven_development_claude_code.md)
+  - [Spec-Driven Development vs Vibe Coding: Waterfall?](sources/spec_driven_development_vs_vibe_coding_waterfall_glukhov.md)

@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Spec-Driven Development vs Vibe Coding: Waterfall? (Rost Glukhov)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible). Cinquième article de la liste TODO.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : ajoute une confirmation communautaire indépendante ("Waterfall Strikes Back", Hacker News) à la critique déjà documentée via Alvis Ng.
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-20 — Running a Small Team on a Big Project: Spec-Driven Development with Claude Code (Joshua McDonald)
 
 Récupération intégrale et réussie. Quatrième article de la liste TODO — le plus opérationnellement détaillé traité à ce jour pour un pattern d'équipe unique.

@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
 - https://medium.com/@enrico.papalini/how-to-evolve-a-spec-driven-development-framework-28bfb16a2f1d
 - https://medium.com/@treybigsby/spec-driven-development-is-the-wrong-answer-to-the-right-question-819f58703303
 - https://levelup.gitconnected.com/spec-driven-development-2026-2030-forecasts-trends-and-two-scenarios-for-the-future-5291772e6b30
@@ -26,6 +25,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 
 - The Spec-Driven Development Won. Now Comes the Hard Part. — https://medium.com/@enrico.papalini/the-spec-driven-development-won-now-comes-the-hard-part-048a75336cb4
 - Spec-Driven Development Isn't Broken. It Will Collapse. — https://medium.com/activated-thinker/spec-driven-development-isnt-broken-it-will-collapse-c00609f72496
+- Spec-Driven Development vs Vibe Coding: Waterfall? — https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
 
 
 ## DONE
