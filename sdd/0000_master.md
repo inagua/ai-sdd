@@ -128,3 +128,4 @@
   - [Formal Specification Driven Development (Fofung)](sources/formal_specification_driven_development_fofung.md)
   - [GitHub Spec Kit: A Guide to Spec-Driven AI Development](sources/github_spec_kit_a_guide_to_spec_driven_ai_development.md)
   - [FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research](sources/fsaim_spec_driven_ai_governance_layer_wojarnik.md)
+  - [The Future of Software Engineering — Retreat Findings (ThoughtWorks)](sources/the_future_of_software_engineering_retreat_thoughtworks.md)

@@ -2,6 +2,20 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — The Future of Software Engineering — Retreat Findings (ThoughtWorks)
+
+Récupération intégrale et réussie d'un rapport de synthèse de retraite de praticiens seniors (Chatham House Rule, février 2026, PDF fourni par l'utilisateur). Neuvième et dernier PDF traité dans `inputs/todo/papers/` (répertoire désormais vide), sans correspondance PARTIEL. Contribution la plus directement recoupante avec la thèse centrale de ce corpus.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section "Où va la rigueur ? Cinq destinations" (revue de spec en amont, tests comme artefacts de premier rang/TDD comme prompt engineering, systèmes de types et contraintes, cartographie des risques/blast radius, compréhension continue) + cadrage "code review unbundling".
+- `sdd/0300_roles_responsabilites.md` : trois nouvelles sous-sections (le "middle loop", Staff Engineer/friction killer, juniors plus précieux) + enrichissement Product Manager (convergence PM/développeur, objets frontière).
+- `sdd/0500_gouvernance.md` : enrichissement Sécurité (retard sécurité agent, exemple accès email) + nouvelle sous-section "Organisation multi-agents" (topologies d'agent/loi de Conway, auto-réparation, subconscient d'agent, incident commander, risques de coordination, système d'exploitation agentique/work ledger, essaims/patrol workers, agile et régression de taille de batch DORA).
+- `sdd/0700_glossaire.md` : dix nouvelles entrées (Agent experience, Agent subconscious, Agent topologies, Blast radius, Boundary objects, Cognitive debt, Code review unbundling, Middle loop, Patrol workers on loops, Work ledger).
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF fourni par l'utilisateur).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+- `sdd/artworks/picture.md` non modifié cette itération (concepts nouveaux nombreux mais abstraits/organisationnels, pas de métaphore visuelle unique assez forte pour justifier une refonte du prompt déjà dense).
+
 ## 2026-07-20 — FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research (Grzegorz Wojarnik)
 
 Récupération intégrale et réussie d'une note de position académique (SSRN, mai 2026, PDF fourni par l'utilisateur). Huitième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Deuxième extension de domaine du SDD documentée dans ce corpus (après le matériel via Wasowski) : ici vers la gouvernance de la recherche scientifique empirique plutôt que la génération de code.
