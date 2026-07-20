@@ -1,0 +1,9 @@
+### How to Evolve a Spec-Driven Development Framework (Without Breaking It!)
+
+- **Auteur / date** : Enrico Papalini, Medium, 13 juin 2026 (10 min).
+- **Lien** : https://medium.com/@enrico.papalini/how-to-evolve-a-spec-driven-development-framework-28bfb16a2f1d
+- **Résumé** : Article payant, seule l'amorce est accessible. Étude de cas en "27 vagues" sur l'évolution de son propre framework personnel, l'**Enterprise SDD** (déjà documenté dans ce corpus, voir fiche [Enterprise SDD](frameworks/enterprise_sdd_papalini.md)) — l'auteur promet de montrer les fonctionnalités rejetées aux côtés de celles adoptées, les rejets étant selon lui "là où vit le vrai travail de conception". Section "Why Frameworks Rot" annoncée mais non accessible.
+- **Points positifs** : mise en garde citable et généralisable dès l'amorce sur le risque de "junk drawer" — un framework maison qui absorbe chaque nouveauté hebdomadaire de l'écosystème sans discipline de rejet explicite finit par devenir un tiroir fourre-tout plutôt qu'un système cohérent ; complète utilement la fiche déjà existante d'Enterprise SDD avec une trace de sa méthode d'évolution.
+- **Points négatifs** : récupération très partielle — le détail des 27 vagues elles-mêmes, les fonctionnalités précisément rejetées et la section "Why Frameworks Rot" ne sont pas accessibles ; article d'auto-promotion du propre framework personnel de l'auteur, déjà signalé comme non éprouvé indépendamment ailleurs dans ce corpus.
+- **Sur une possible écriture assistée ou générée par IA** : cohérent stylistiquement avec les autres articles de la série Papalini déjà traités (ton programmatique, méta-référence à son propre projet) ; indéterminable au-delà de ce constat sur un si court extrait.
+- *(Traité le 2026-07-20 — récupération partielle, paywall Medium)*

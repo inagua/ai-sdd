@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — How to Evolve a Spec-Driven Development Framework (Papalini)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible). Sixième article de la liste TODO. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente, aucun ajustement nécessaire.
+
+- `sdd/frameworks/enterprise_sdd_papalini.md` : ajoute la méthode d'évolution en 27 vagues et la mise en garde "junk drawer" contre l'absorption indisciplinée de nouveautés.
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-20 — Spec-Driven Development vs Vibe Coding: Waterfall? (Rost Glukhov)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible). Cinquième article de la liste TODO.
