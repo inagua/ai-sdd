@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Running a Small Team on a Big Project: Spec-Driven Development with Claude Code (Joshua McDonald)
+
+Récupération intégrale et réussie. Quatrième article de la liste TODO — le plus opérationnellement détaillé traité à ce jour pour un pattern d'équipe unique.
+
+- Nouvelle fiche framework `sdd/frameworks/spec_driven_parallelism_claude_code_mcdonald.md` : 5 skills en chaîne, 5 hooks déterministes, revue à 4 couches, sous-agents Implementer/Integrator, exemple travaillé chiffré, modes d'échec et mitigations.
+- `sdd/frameworks/tableau_comparatif.md` : ajoute la ligne "Spec-Driven Parallelism (McDonald)".
+- `sdd/0700_glossaire.md` : enrichit "Agent hooks" avec l'exemple concret des 5 hooks nommés ; ajoute 2 nouvelles entrées (Data contracts, Mini spec).
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche framework et la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — What is Spec-Driven Development and How to Implement It with Kiro (Carlos Biagolini)
 
 Récupération intégrale et réussie (après résolution d'une redirection Medium). Troisième article de la liste TODO.
