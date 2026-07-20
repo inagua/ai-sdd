@@ -59,6 +59,7 @@ Si plusieurs articles sont à traiter, générer le PDF à la fin uniquement, un
 - **Gouvernance** : Analyse l'impact du SDD sur l'architecture, le testing, la sécurité, etc., et comment l'encadrer.
 - **Timeline** : Événements clés uniquement. Si une date manque, tente une recherche externe ou signale l'absence de donnée.
 - **Actors** : Personnes clés avec court résumé biographique/professionnel.
+- **Tendances & Prédictions** : Garder une liste courte, de maximum 7 éléments, des nouvelles tendances ou de ce qui va impacter le domaine, avec une courte description et de l'impact attendu.
 - **Guides** : Si l'article traité est un guide complet et autonome (couvre le sujet de bout en bout, utilisable seul sans dépendre du reste du corpus), évalue s'il mérite une place dans le classement. Maintiens une **liste ordonnée des 5 guides les plus intéressants**, chacun avec le titre, l'auteur, une courte description et ce qui le rend intéressant (angle, exhaustivité, actionnabilité...). Si un nouveau guide surpasse le 5ᵉ de la liste, il le remplace ; sinon, ne pas modifier la section.
 
 
