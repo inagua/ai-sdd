@@ -132,3 +132,4 @@
   - [The Future of Software Engineering — Retreat Findings (ThoughtWorks)](sources/the_future_of_software_engineering_retreat_thoughtworks.md)
   - [The Spec-Driven Development Won. Now Comes the Hard Part.](sources/the_spec_driven_development_won_now_comes_the_hard_part.md)
   - [Spec-Driven Development Isn't Broken. It Will Collapse.](sources/spec_driven_development_isnt_broken_it_will_collapse.md)
+  - [What is Spec-Driven Development and How to Implement It with Kiro](sources/what_is_spec_driven_development_and_how_to_implement_it_with_kiro.md)

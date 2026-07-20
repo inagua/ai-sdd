@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://aws.plainenglish.io/what-is-spec-driven-development-and-how-to-implement-it-with-kiro-b5846bd55869
 - https://joshmcdonald.medium.com/running-a-small-team-on-a-big-project-spec-driven-development-with-claude-code-9a1b97f58551
 - https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
 - https://medium.com/@enrico.papalini/how-to-evolve-a-spec-driven-development-framework-28bfb16a2f1d
@@ -85,6 +84,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code (Panda, arXiv:2606.30689, PDF fourni par l'utilisateur)
 - Spec-Driven Development Using Coding Agents (Arun Gupta, VP Developer Experience, JetBrains — diaporama, PDF fourni par l'utilisateur)
 - From Document to Code: Unit Tests Derived from Spec Driven Design (Nagib Sabbag Filho, Leaders.Tec.Br, DOI 10.5281/zenodo.18046902, PDF fourni par l'utilisateur)
+- What is Spec-Driven Development and How to Implement It with Kiro — https://aws.plainenglish.io/what-is-spec-driven-development-and-how-to-implement-it-with-kiro-b5846bd55869
 - Formal Specification Driven Development (Titus Dohnfon Fofung, thèse de M.S., Southern Polytechnic State University, août 2015, PDF fourni par l'utilisateur)
 - GitHub Spec Kit: A Guide to Spec-Driven AI Development (IntuitionLabs.ai, 10/7/2025, révisé 21/02/2026, PDF fourni par l'utilisateur)
 - FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research (Grzegorz Wojarnik, University of Szczecin, SSRN, mai 2026, PDF fourni par l'utilisateur)

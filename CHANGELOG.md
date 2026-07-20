@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — What is Spec-Driven Development and How to Implement It with Kiro (Carlos Biagolini)
+
+Récupération intégrale et réussie (après résolution d'une redirection Medium). Troisième article de la liste TODO.
+
+- `sdd/frameworks/kiro_aws.md` : enrichissement conséquent — trois piliers Specs/Steering/Hooks détaillés, séquence de démarrage sur projet existant, deux cas d'usage chiffrés (agent pharma 3 semaines/95% de code généré, MVP fitness <2h), bonnes pratiques de gestion de specs à l'échelle équipe, mise en garde de clôture sur les limites du SDD.
+- Nouvelle fiche Sources (non éligible au classement Guides — article centré sur un seul outil).
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — Spec-Driven Development Isn't Broken. It Will Collapse. (Kapil Viren Ahuja)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible). Deuxième article de la liste TODO.
