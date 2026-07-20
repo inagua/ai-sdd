@@ -2,6 +2,19 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Spec-Driven Development Using Coding Agents (Arun Gupta, JetBrains)
+
+Récupération intégrale et réussie (diaporama PDF fourni par l'utilisateur, pas d'URL). Quatrième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL.
+
+- `sdd/0100_timeline.md` : confirme indépendamment l'existence de l'Agentic AI Foundation, signale une incohérence avec l'attribution Linux Foundation d'`AGENTS.md` déjà documentée.
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : ajoute l'analogie du chantier de jardin, le SDLC Research/Standardize/Define/Loop, les sept critères de spec réutilisable, citations DORA 2025 et Karpathy.
+- `sdd/0602_ce_qui_va_dans_une_spec_et_ce_qui_n_y_va_pas.md` : ajoute la technique "langage mou → impératifs mesurables" et un exemple réel de dérive d'agent.
+- `sdd/frameworks/agent_skills.md` : enrichit avec l'initiative agentskills.io et le workflow concret en 8 étapes.
+- `sdd/0700_glossaire.md` : ajoute AntiGravity, enrichit DESIGN.md (workflow Figma→ui-spec.md) et Closest-file-wins (incohérence Agentic AI Foundation/Linux Foundation).
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, diaporama fourni par l'utilisateur).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-20 — Citation Discipline in Spec-Driven Development (Panda, arXiv:2606.30689)
 
 Récupération intégrale et réussie (PDF académique fourni par l'utilisateur). Troisième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL.
