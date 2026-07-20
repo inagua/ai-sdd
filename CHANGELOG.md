@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Specification-Driven Development Makes Sense. I Have Questions. (Reiniertl)
+
+Récupération intégrale et réussie. Neuvième article de la liste TODO. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente, aucun ajustement nécessaire.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section — distinction génération (résolue) vs. gouvernance (non résolue) de la spec ; problème de la validation circulaire (même LLM auteur/implémenteur/validateur) ; asymétrie humain/LLM face à un document obsolète ; trois suppositions implicites du SDD confrontées à la réalité.
+- `sdd/0700_glossaire.md` : nouvelle entrée "Validation circulaire".
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios (Wasowski)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de deux redirections). Huitième article de la liste TODO.

@@ -139,3 +139,4 @@
   - [How to Evolve a Spec-Driven Development Framework](sources/how_to_evolve_a_spec_driven_development_framework.md)
   - [Spec-Driven Development is the Wrong Answer to the Right Question](sources/spec_driven_development_is_the_wrong_answer_to_the_right_question.md)
   - [Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios](sources/spec_driven_development_2026_2030_forecasts_trends_wasowski.md)
+  - [Specification-Driven Development Makes Sense. I Have Questions.](sources/spec_driven_development_makes_sense_i_have_questions_reiniertl.md)
