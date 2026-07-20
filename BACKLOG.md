@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@amitsriv99/adlc-the-fundamental-shift-in-software-development-is-coming-4ecb3e58e3d3
 - https://levelup.gitconnected.com/token-economics-of-spec-driven-development-caching-routing-and-break-even-6707f907e7f1
 
 
@@ -83,6 +82,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Running a Small Team on a Big Project: Spec-Driven Development with Claude Code — https://joshmcdonald.medium.com/running-a-small-team-on-a-big-project-spec-driven-development-with-claude-code-9a1b97f58551
 - Why I Created ZeeSpec: Spec-Driven Development for the AI Era — https://medium.com/@visrow/why-i-created-zeespec-spec-driven-development-for-the-ai-era-5eca3d9596c4
 - A CTO's Guide to Spec-Driven Development (SDD) — https://medium.com/@nearform/a-ctos-guide-to-spec-driven-development-sdd-11ff06b77e4c
+- ADLC — The Fundamental Shift in Software Development is Coming! — https://medium.com/@amitsriv99/adlc-the-fundamental-shift-in-software-development-is-coming-4ecb3e58e3d3
 - Spec-Driven Development is the Wrong Answer to the Right Question — https://medium.com/@treybigsby/spec-driven-development-is-the-wrong-answer-to-the-right-question-819f58703303
 - Specification-Driven Development Makes Sense. I Have Questions. — https://medium.com/@reiniertl/spec-driven-development-makes-sense-i-have-questions-aa6dcd191eb6
 - Formal Specification Driven Development (Titus Dohnfon Fofung, thèse de M.S., Southern Polytechnic State University, août 2015, PDF fourni par l'utilisateur)

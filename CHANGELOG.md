@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — ADLC — The Fundamental Shift in Software Development is Coming! (Amit Srivastava)
+
+Récupération intégrale et réussie. Douzième article de la liste TODO — quatrième usage indépendant de l'acronyme "ADLC" documenté dans ce corpus.
+
+- `sdd/0700_glossaire.md` : ajoute la version Srivastava à l'entrée ADLC (architecture à deux boucles imbriquées expérimentation/runtime, convergence avec le "middle loop" ThoughtWorks, absorption du program management), met à jour le décompte de la collision d'acronyme (quatrième, pas troisième).
+- Nouvelle fiche Sources, signalant les statistiques d'adoption non sourcées à traiter avec prudence.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — A CTO's Guide to Spec-Driven Development (SDD) (Nearform)
 
 Récupération intégrale et réussie. Onzième article de la liste TODO. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
