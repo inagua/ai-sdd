@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — The Spec-Driven Development Won. Now Comes the Hard Part. (Papalini)
+
+Récupération partielle (paywall Medium member-only, seule l'amorce accessible). Premier article traité de la nouvelle liste TODO (13 URLs ajoutées au BACKLOG).
+
+- `sdd/0100_timeline.md` : ajoute un jalon (11 juin 2026) pour la déclaration de clôture du débat "SDD oui/non" par Papalini, avec les trois thèmes annoncés (doctrine fournisseur, IDE optionnel, gouvernance comme goulot).
+- Nouvelle fiche Sources, notant explicitement la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-20 — The Future of Software Engineering — Retreat Findings (ThoughtWorks)
 
 Récupération intégrale et réussie d'un rapport de synthèse de retraite de praticiens seniors (Chatham House Rule, février 2026, PDF fourni par l'utilisateur). Neuvième et dernier PDF traité dans `inputs/todo/papers/` (répertoire désormais vide), sans correspondance PARTIEL. Contribution la plus directement recoupante avec la thèse centrale de ce corpus.
