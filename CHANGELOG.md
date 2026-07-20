@@ -2,6 +2,18 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Formal Specification Driven Development (Titus Dohnfon Fofung)
+
+Récupération intégrale et réussie (thèse de M.S. académique fournie par l'utilisateur, Southern Polytechnic State University, août 2015, pré-IA). Sixième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Révèle une troisième lignée académique indépendante du terme "spec-driven", antérieure à l'ère des LLM.
+
+- `sdd/0100_timeline.md` : ajoute deux jalons (2013, thèse de Rutledge proposant le FSDD ; août 2015, étude quantitative de Fofung).
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section "Une troisième lignée académique pré-IA : FSDD, TDD+BDD+méthodes formelles" — protocole expérimental, résultats chiffrés (MI/CCP/DOI/CC/LOC), limites de validité, distinction explicite avec les quatre études de qualité déjà recensées pour l'ère IA.
+- `sdd/0700_glossaire.md` : nouvelle entrée FSDD (Formal Specification-Driven Development).
+- `sdd/artworks/picture.md` : ajoute un quatrième fantôme "FSDD '13" au tapis roulant historique du prompt d'image header.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF académique).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-20 — From Document to Code (Nagib Sabbag Filho)
 
 Récupération intégrale et réussie (PDF académique fourni par l'utilisateur, revue de faible visibilité). Cinquième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Article court, apport factuel limité — mise à jour minimale et honnête plutôt que forcée.

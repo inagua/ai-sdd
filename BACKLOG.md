@@ -71,6 +71,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code (Panda, arXiv:2606.30689, PDF fourni par l'utilisateur)
 - Spec-Driven Development Using Coding Agents (Arun Gupta, VP Developer Experience, JetBrains — diaporama, PDF fourni par l'utilisateur)
 - From Document to Code: Unit Tests Derived from Spec Driven Design (Nagib Sabbag Filho, Leaders.Tec.Br, DOI 10.5281/zenodo.18046902, PDF fourni par l'utilisateur)
+- Formal Specification Driven Development (Titus Dohnfon Fofung, thèse de M.S., Southern Polytechnic State University, août 2015, PDF fourni par l'utilisateur)
 
 
 ## FAILED
