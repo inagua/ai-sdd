@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Why I Created ZeeSpec: Spec-Driven Development for the AI Era (Vishal Mysore / visrow)
+
+Récupération intégrale et réussie. Dixième article de la liste TODO — même auteur que le Zachman Framework déjà documenté dans ce corpus.
+
+- Nouvelle fiche framework `sdd/frameworks/zeespec_visrow.md` : récit d'origine, définition système en 5W1H, insight des "intersections"/contraintes, détection de lacune bloquante.
+- `sdd/frameworks/tableau_comparatif.md` : ajoute la ligne ZeeSpec.
+- `sdd/0700_glossaire.md` : enrichit l'entrée Zachman Framework avec un pointeur vers l'implémentation concrète ZeeSpec.
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche framework et la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — Specification-Driven Development Makes Sense. I Have Questions. (Reiniertl)
 
 Récupération intégrale et réussie. Neuvième article de la liste TODO. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente, aucun ajustement nécessaire.
