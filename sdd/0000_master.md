@@ -71,6 +71,7 @@
 - [Adopter le SDD en équipe : conduite du changement (6 à 8 semaines)](0616_adopter_le_sdd_en_equipe_conduite_du_changement_6_a_8_semain.md)
 - [Glossaire](0700_glossaire.md)
 - [Guides](0800_guides.md)
+- [Tendances & Prédictions](0900_tendances_predictions.md)
 - [Sources](sources/sources.md)
   - [Spec-Driven Development: A Practical Guide for AI-Accelerated Teams](sources/spec_driven_development_a_practical_guide_for_ai_accelerated.md)
   - [The Missing Half of Spec-Driven Development](sources/the_missing_half_of_spec_driven_development.md)
