@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/activated-thinker/spec-driven-development-isnt-broken-it-will-collapse-c00609f72496
 - https://aws.plainenglish.io/what-is-spec-driven-development-and-how-to-implement-it-with-kiro-b5846bd55869
 - https://joshmcdonald.medium.com/running-a-small-team-on-a-big-project-spec-driven-development-with-claude-code-9a1b97f58551
 - https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
@@ -28,6 +27,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
 - The Spec-Driven Development Won. Now Comes the Hard Part. — https://medium.com/@enrico.papalini/the-spec-driven-development-won-now-comes-the-hard-part-048a75336cb4
+- Spec-Driven Development Isn't Broken. It Will Collapse. — https://medium.com/activated-thinker/spec-driven-development-isnt-broken-it-will-collapse-c00609f72496
 
 
 ## DONE

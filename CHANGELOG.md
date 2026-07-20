@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Spec-Driven Development Isn't Broken. It Will Collapse. (Kapil Viren Ahuja)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible). Deuxième article de la liste TODO.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section critique — la spec peut être parfaitement respectée et pourtant s'effondrer face à un changement de contexte d'infrastructure non anticipé (anecdote Vercel→GCP) ; mention de la méthode alternative IDSD non détaillée.
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-20 — The Spec-Driven Development Won. Now Comes the Hard Part. (Papalini)
 
 Récupération partielle (paywall Medium member-only, seule l'amorce accessible). Premier article traité de la nouvelle liste TODO (13 URLs ajoutées au BACKLOG).

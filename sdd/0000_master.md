@@ -131,3 +131,4 @@
   - [FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research](sources/fsaim_spec_driven_ai_governance_layer_wojarnik.md)
   - [The Future of Software Engineering — Retreat Findings (ThoughtWorks)](sources/the_future_of_software_engineering_retreat_thoughtworks.md)
   - [The Spec-Driven Development Won. Now Comes the Hard Part.](sources/the_spec_driven_development_won_now_comes_the_hard_part.md)
+  - [Spec-Driven Development Isn't Broken. It Will Collapse.](sources/spec_driven_development_isnt_broken_it_will_collapse.md)

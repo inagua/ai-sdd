@@ -198,6 +198,10 @@ Prise de position plus radicale que les critiques nuancées déjà documentées 
 - Nuance reconnue par l'auteur lui-même : le SDD "donnait une impression de rigueur" au départ — l'article ne nie pas l'attrait initial, mais conteste que la charge documentaire supplémentaire réduise réellement les bugs ou accélère la livraison.
 - Recommandation de l'auteur : rejeter la prémisse selon laquelle la documentation remplace la compréhension, et revenir à des approches plus itératives et communicantes plutôt qu'à un empilement de fichiers Markdown supplémentaires.
 
+### "SDD ne va pas se briser, il va s'effondrer" (Kapil Viren Ahuja) — critique par l'exemple, récupération partielle
+
+Article accessible seulement en amorce (paywall Medium), mais dont l'anecdote d'ouverture mérite d'être conservée : l'auteur rapporte trois mois passés à construire des systèmes d'agents ("Phoenix") en suivant le SDD à la lettre — code conforme à la spec, critères d'acceptation tous remplis — pour aboutir à *"something completely wrong"* : un changement d'infrastructure de déploiement en cours de projet (Vercel → GCP) a fait s'effondrer intégralement le cadre de spécification, alors qu'aucun critère d'acceptation écrit n'avait anticipé cette dépendance implicite. Angle distinct des critiques déjà documentées (Alvis Ng, Finster, Böckeler) : ici, ce n'est pas la lourdeur ou le manque de nouveauté du SDD qui est en cause, mais sa fragilité face à un changement de contexte non capturé par la spec elle-même — une spec peut être parfaitement respectée et pourtant "juste dans le mauvais univers". L'auteur propose une méthode alternative baptisée **IDSD**, présentée comme "the method that replaces spec-driven development" — non documentée plus avant dans ce corpus faute d'accès à l'article complet ; à recouper si une version intégrale devient disponible.
+
 ### "Just BDD with branding" : une critique plus mesurée (Bryan Finster, cité par Piskala)
 
 Contrepoint plus modéré que la critique frontale d'Alvis Ng ci-dessus, rapporté par Piskala (arXiv:2602.00180) dans son propre rapport par ailleurs favorable au SDD — l'auteur cite explicitement ce scepticisme sans le rejeter :
