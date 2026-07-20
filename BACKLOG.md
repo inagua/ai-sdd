@@ -8,6 +8,19 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
+- https://medium.com/@enrico.papalini/the-spec-driven-development-won-now-comes-the-hard-part-048a75336cb4
+- https://medium.com/activated-thinker/spec-driven-development-isnt-broken-it-will-collapse-c00609f72496
+- https://aws.plainenglish.io/what-is-spec-driven-development-and-how-to-implement-it-with-kiro-b5846bd55869
+- https://joshmcdonald.medium.com/running-a-small-team-on-a-big-project-spec-driven-development-with-claude-code-9a1b97f58551
+- https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
+- https://medium.com/@enrico.papalini/how-to-evolve-a-spec-driven-development-framework-28bfb16a2f1d
+- https://medium.com/@treybigsby/spec-driven-development-is-the-wrong-answer-to-the-right-question-819f58703303
+- https://levelup.gitconnected.com/spec-driven-development-2026-2030-forecasts-trends-and-two-scenarios-for-the-future-5291772e6b30
+- https://medium.com/@reiniertl/spec-driven-development-makes-sense-i-have-questions-aa6dcd191eb6
+- https://medium.com/@visrow/why-i-created-zeespec-spec-driven-development-for-the-ai-era-5eca3d9596c4
+- https://medium.com/@nearform/a-ctos-guide-to-spec-driven-development-sdd-11ff06b77e4c
+- https://medium.com/@amitsriv99/adlc-the-fundamental-shift-in-software-development-is-coming-4ecb3e58e3d3
+- https://levelup.gitconnected.com/token-economics-of-spec-driven-development-caching-routing-and-break-even-6707f907e7f1
 
 
 
