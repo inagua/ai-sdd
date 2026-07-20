@@ -137,3 +137,4 @@
   - [Running a Small Team on a Big Project: Spec-Driven Development with Claude Code](sources/running_a_small_team_on_a_big_project_spec_driven_development_claude_code.md)
   - [Spec-Driven Development vs Vibe Coding: Waterfall?](sources/spec_driven_development_vs_vibe_coding_waterfall_glukhov.md)
   - [How to Evolve a Spec-Driven Development Framework](sources/how_to_evolve_a_spec_driven_development_framework.md)
+  - [Spec-Driven Development is the Wrong Answer to the Right Question](sources/spec_driven_development_is_the_wrong_answer_to_the_right_question.md)

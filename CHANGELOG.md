@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Spec-Driven Development is the Wrong Answer to the Right Question (Trey Bigsby)
+
+Récupération intégrale et réussie. Septième article de la liste TODO.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section — ni Plan Mode ni SDD ne résolvent la "compréhension partagée" ; alternative concrète des "grill-me skills" (Matt Pocock) qui inversent le flux (l'agent questionne avant de planifier).
+- `sdd/0700_glossaire.md` : nouvelle entrée "Grill-me skills".
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — How to Evolve a Spec-Driven Development Framework (Papalini)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible). Sixième article de la liste TODO. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente, aucun ajustement nécessaire.
