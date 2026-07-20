@@ -142,3 +142,4 @@
   - [Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios](sources/spec_driven_development_2026_2030_forecasts_trends_wasowski.md)
   - [Specification-Driven Development Makes Sense. I Have Questions.](sources/spec_driven_development_makes_sense_i_have_questions_reiniertl.md)
   - [Why I Created ZeeSpec: Spec-Driven Development for the AI Era](sources/why_i_created_zeespec_spec_driven_development_for_the_ai_era.md)
+  - [A CTO's Guide to Spec-Driven Development (SDD)](sources/a_ctos_guide_to_spec_driven_development_sdd_nearform.md)

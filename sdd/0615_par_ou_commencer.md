@@ -9,3 +9,14 @@ Plan concret pour la semaine :
 4. Pointer l'IA vers la spec pour l'implémentation (nouvelle fonctionnalité : génération directe ; fonctionnalité existante : mettre à jour la spec d'abord, puis implémenter à partir du diff).
 5. Pour chaque nouveau changement, toujours mettre à jour la spec en premier.
 
+### Quand utiliser le SDD (et quand ne pas s'y précipiter) — Cian Clarke et Alfonso Graziano, Nearform
+
+Complément pratique du "par où commencer" ci-dessus, du point de vue d'un cabinet de conseil en ingénierie (Nearform), sur **quand** engager le SDD plutôt que **comment** l'engager.
+
+- **Scénarios les mieux adaptés** : projets greenfield avec objectifs clairs et parties prenantes disponibles ; fonctionnalités de taille moyenne et bien délimitées dans un système brownfield dont les points d'intégration sont connus (nouveaux workflows, surfaces d'API, modules de reporting) ; domaines régulés ou à haut risque (santé, services financiers), où la revue humaine à chaque étape et des pistes d'audit robustes maintiennent qualité et traçabilité.
+- **Limite explicite** : un code legacy sans frontières architecturales claires exige un travail préparatoire (documentation de projet pour créer ces frontières) avant qu'une spec ait un sens.
+- **Avant de figer une spec** : les équipes peuvent d'abord mener des expérimentations et des "spikes" techniques pour tester des suppositions, puis cristalliser les apprentissages dans une spec prête pour la production — plutôt que d'imposer le SDD dès la première hypothèse non testée.
+- **Étude de cas chiffrée** : Nearform, en ingénierie IA-native avec SDD sur une plateforme de reporting legacy pour un cabinet de conseil en direction d'entreprise, a livré un périmètre de six mois en un peu plus de huit semaines — quatre fois plus vite que l'estimation d'un concurrent — et réduit la génération de rapports de plusieurs jours à quelques heures.
+- **Compétences développeur requises et avertissement organisationnel** : au-delà de la rigueur technique, le SDD exige communication forte, esprit critique et un état d'esprit produit (bascule du codage ligne par ligne vers l'orchestration d'agents et la définition d'intention) — *"engineers become the architects of business logic."* Mise en garde retenue : *"hierarchical organisations that treat developers as merely assembly line workers will ultimately struggle to leverage AI effectively"* — recoupe directement les thèses déjà documentées sur le changement de rôle du développeur (Context Engineering, "middle loop").
+- Citation de clôture retenue : *"running on vibes is fun… until it isn't. SDD brings the clarity that teams secretly crave, and the pace they didn't know they could hit."*
+

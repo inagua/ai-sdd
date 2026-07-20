@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — A CTO's Guide to Spec-Driven Development (SDD) (Nearform)
+
+Récupération intégrale et réussie. Onzième article de la liste TODO. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
+
+- `sdd/0615_par_ou_commencer.md` : nouvelle sous-section "Quand utiliser le SDD" — scénarios les mieux adaptés, limite explicite (legacy sans frontières), étude de cas chiffrée (Nearform, 4x plus vite, jours→heures), compétences développeur et avertissement organisationnel.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-20 — Why I Created ZeeSpec: Spec-Driven Development for the AI Era (Vishal Mysore / visrow)
 
 Récupération intégrale et réussie. Dixième article de la liste TODO — même auteur que le Zachman Framework déjà documenté dans ce corpus.
