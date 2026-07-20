@@ -7,4 +7,5 @@
 - **Deux workflows au choix pour les Feature Specs**, figé dès la création de la spec (changer d'approche en cours de route impose de recréer une nouvelle spec) : *Requirements-First* (comportement d'abord, architecture libre d'évoluer) ou *Design-First* (quand une architecture existe déjà ou que des contraintes non-fonctionnelles strictes s'imposent — latence, conformité).
 - **Exécution parallélisée des tâches** : Kiro analyse les dépendances entre tâches de `tasks.md` et les regroupe en "vagues" ("waves") — les tâches d'une même vague s'exécutent en parallèle, les vagues s'enchaînent séquentiellement, ce qui réduit le temps d'exécution total.
 - Boucle d'itération outillée : mise à jour de `requirements.md`, puis action **Refine** dans `design.md`, puis **Sync Files** pour propager la cohérence jusqu'à `tasks.md`.
+- **Modèle et tarification (IntuitionLabs, source secondaire agrégeant TheNewStack)** : s'appuie sur Claude Sonnet 4.5 et d'autres modèles de pointe en arrière-plan ; paliers tarifaires allant d'un plan gratuit (50 interactions agent/mois) jusqu'à un palier Pro+ à 39 $/mois — premier chiffrage de tarification documenté dans ce corpus pour Kiro.
 

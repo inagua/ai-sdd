@@ -125,3 +125,4 @@
   - [Spec-Driven Development Using Coding Agents](sources/spec_driven_development_using_coding_agents_gupta.md)
   - [From Document to Code: Unit Tests Derived from Spec Driven Design](sources/from_document_to_code_unit_tests_derived_from_spec_driven_desi.md)
   - [Formal Specification Driven Development (Fofung)](sources/formal_specification_driven_development_fofung.md)
+  - [GitHub Spec Kit: A Guide to Spec-Driven AI Development](sources/github_spec_kit_a_guide_to_spec_driven_ai_development.md)

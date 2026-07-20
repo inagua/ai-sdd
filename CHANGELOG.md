@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — GitHub Spec Kit: A Guide to Spec-Driven AI Development (IntuitionLabs.ai)
+
+Récupération intégrale et réussie d'un article de vulgarisation générique (cabinet de conseil IA pharma/biotech, hors sujet, contenu possiblement généré par IA d'après son propre disclaimer). Septième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Apport factuel limité à deux détails : tarification Kiro et mention de `iac-spec-kit` (IBM).
+
+- `sdd/frameworks/kiro_aws.md` : ajoute les paliers tarifaires de Kiro (gratuit à 50 interactions/mois, Pro+ à 39 $/mois) et la confirmation du modèle Claude Sonnet 4.5.
+- `sdd/0700_glossaire.md` : nouvelle entrée `iac-spec-kit` (IBM).
+- Nouvelle fiche Sources, notant explicitement la faible nouveauté et la nature probablement SEO/générée par IA du contenu.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF fourni par l'utilisateur).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+- `sdd/artworks/picture.md` non modifié cette itération (aucun concept visuel nouveau).
+
 ## 2026-07-20 — Formal Specification Driven Development (Titus Dohnfon Fofung)
 
 Récupération intégrale et réussie (thèse de M.S. académique fournie par l'utilisateur, Southern Polytechnic State University, août 2015, pré-IA). Sixième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Révèle une troisième lignée académique indépendante du terme "spec-driven", antérieure à l'ère des LLM.
