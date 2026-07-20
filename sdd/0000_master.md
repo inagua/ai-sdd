@@ -124,3 +124,4 @@
   - [Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code](sources/citation_discipline_in_spec_driven_development_panda.md)
   - [Spec-Driven Development Using Coding Agents](sources/spec_driven_development_using_coding_agents_gupta.md)
   - [From Document to Code: Unit Tests Derived from Spec Driven Design](sources/from_document_to_code_unit_tests_derived_from_spec_driven_desi.md)
+  - [Formal Specification Driven Development (Fofung)](sources/formal_specification_driven_development_fofung.md)
