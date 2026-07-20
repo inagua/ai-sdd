@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — From Document to Code (Nagib Sabbag Filho)
+
+Récupération intégrale et réussie (PDF académique fourni par l'utilisateur, revue de faible visibilité). Cinquième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Article court, apport factuel limité — mise à jour minimale et honnête plutôt que forcée.
+
+- `sdd/0700_glossaire.md` : enrichit l'entrée TDD avec la racine académique pré-IA Baumeister (2004) et l'exemple cross-langage (C#/Go).
+- Nouvelle fiche Sources, notant explicitement la faible nouveauté par rapport au reste du corpus.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF académique).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+
 ## 2026-07-20 — Spec-Driven Development Using Coding Agents (Arun Gupta, JetBrains)
 
 Récupération intégrale et réussie (diaporama PDF fourni par l'utilisateur, pas d'URL). Quatrième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL.

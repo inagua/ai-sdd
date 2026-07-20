@@ -70,6 +70,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture for AI-Assisted Software Development (Grabowski, arXiv:2606.27045, PDF fourni par l'utilisateur)
 - Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code (Panda, arXiv:2606.30689, PDF fourni par l'utilisateur)
 - Spec-Driven Development Using Coding Agents (Arun Gupta, VP Developer Experience, JetBrains — diaporama, PDF fourni par l'utilisateur)
+- From Document to Code: Unit Tests Derived from Spec Driven Design (Nagib Sabbag Filho, Leaders.Tec.Br, DOI 10.5281/zenodo.18046902, PDF fourni par l'utilisateur)
 
 
 ## FAILED
