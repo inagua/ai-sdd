@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://levelup.gitconnected.com/spec-driven-development-2026-2030-forecasts-trends-and-two-scenarios-for-the-future-5291772e6b30
 - https://medium.com/@reiniertl/spec-driven-development-makes-sense-i-have-questions-aa6dcd191eb6
 - https://medium.com/@visrow/why-i-created-zeespec-spec-driven-development-for-the-ai-era-5eca3d9596c4
 - https://medium.com/@nearform/a-ctos-guide-to-spec-driven-development-sdd-11ff06b77e4c
@@ -25,6 +24,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development Isn't Broken. It Will Collapse. — https://medium.com/activated-thinker/spec-driven-development-isnt-broken-it-will-collapse-c00609f72496
 - Spec-Driven Development vs Vibe Coding: Waterfall? — https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
 - How to Evolve a Spec-Driven Development Framework (Without Breaking It!) — https://medium.com/@enrico.papalini/how-to-evolve-a-spec-driven-development-framework-28bfb16a2f1d
+- Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios for the Future — https://levelup.gitconnected.com/spec-driven-development-2026-2030-forecasts-trends-and-two-scenarios-for-the-future-5291772e6b30
 
 
 ## DONE

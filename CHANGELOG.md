@@ -2,6 +2,13 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios (Wasowski)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de deux redirections). Huitième article de la liste TODO.
+
+- Nouvelle fiche Sources notant la limitation de paywall et le contenu déjà largement recoupé ailleurs dans ce corpus (même auteur).
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-20 — Spec-Driven Development is the Wrong Answer to the Right Question (Trey Bigsby)
 
 Récupération intégrale et réussie. Septième article de la liste TODO.

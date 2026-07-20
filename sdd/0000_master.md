@@ -138,3 +138,4 @@
   - [Spec-Driven Development vs Vibe Coding: Waterfall?](sources/spec_driven_development_vs_vibe_coding_waterfall_glukhov.md)
   - [How to Evolve a Spec-Driven Development Framework](sources/how_to_evolve_a_spec_driven_development_framework.md)
   - [Spec-Driven Development is the Wrong Answer to the Right Question](sources/spec_driven_development_is_the_wrong_answer_to_the_right_question.md)
+  - [Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios](sources/spec_driven_development_2026_2030_forecasts_trends_wasowski.md)
