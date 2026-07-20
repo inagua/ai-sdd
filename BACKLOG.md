@@ -73,6 +73,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - From Document to Code: Unit Tests Derived from Spec Driven Design (Nagib Sabbag Filho, Leaders.Tec.Br, DOI 10.5281/zenodo.18046902, PDF fourni par l'utilisateur)
 - Formal Specification Driven Development (Titus Dohnfon Fofung, thèse de M.S., Southern Polytechnic State University, août 2015, PDF fourni par l'utilisateur)
 - GitHub Spec Kit: A Guide to Spec-Driven AI Development (IntuitionLabs.ai, 10/7/2025, révisé 21/02/2026, PDF fourni par l'utilisateur)
+- FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research (Grzegorz Wojarnik, University of Szczecin, SSRN, mai 2026, PDF fourni par l'utilisateur)
 
 
 ## FAILED

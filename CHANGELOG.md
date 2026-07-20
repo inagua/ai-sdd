@@ -2,6 +2,20 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-20 — FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research (Grzegorz Wojarnik)
+
+Récupération intégrale et réussie d'une note de position académique (SSRN, mai 2026, PDF fourni par l'utilisateur). Huitième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Deuxième extension de domaine du SDD documentée dans ce corpus (après le matériel via Wasowski) : ici vers la gouvernance de la recherche scientifique empirique plutôt que la génération de code.
+
+- Nouvelle fiche framework `sdd/frameworks/fsaim_wojarnik.md` : moteur (funnel A0-A8, architecture de survie L0/L1/L2, 14 exigences R-1 à R-14), delta de nouveauté, tableau de positionnement contre ARIA/SHAPR/HLER/programme du scientifique autonome, première instance empirique (AID) avec défauts honnêtement divulgués, statut provisoire.
+- `sdd/frameworks/tableau_comparatif.md` : ajoute la ligne FSAIM.
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section "Le SDD comme couche de gouvernance de la recherche scientifique, pas de code" — thèse centrale, convergence architecturale avec le pattern Constitution/Papalini, débat gouvernance vs. automatisation (programme du scientifique autonome).
+- `sdd/0700_glossaire.md` : trois nouvelles entrées (AI bill of materials, FSAIM, No-look-ahead).
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche framework et la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE (pas d'URL, PDF fourni par l'utilisateur).
+- PDF déplacé de `inputs/todo/papers/` vers `inputs/done/`.
+- `sdd/artworks/picture.md` non modifié cette itération (extension académique de niche, aucun concept visuel central à ajuster).
+
 ## 2026-07-20 — GitHub Spec Kit: A Guide to Spec-Driven AI Development (IntuitionLabs.ai)
 
 Récupération intégrale et réussie d'un article de vulgarisation générique (cabinet de conseil IA pharma/biotech, hors sujet, contenu possiblement généré par IA d'après son propre disclaimer). Septième PDF traité dans `inputs/todo/papers/`, sans correspondance PARTIEL. Apport factuel limité à deux détails : tarification Kiro et mention de `iac-spec-kit` (IBM).

@@ -49,6 +49,7 @@
   - [TDAD — Test-Driven AI Agent Definition (Rehan)](frameworks/tdad_rehan.md)
   - [Spec Growth Engine (Grabowski)](frameworks/spec_growth_engine_grabowski.md)
   - [traceSDD (Panda)](frameworks/tracesdd_panda.md)
+  - [FSAIM (Fin-SDD-AI-Method, Wojarnik)](frameworks/fsaim_wojarnik.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
 - [Pourquoi le Spec-Driven Development](0600_pourquoi_le_spec_driven_development.md)
@@ -126,3 +127,4 @@
   - [From Document to Code: Unit Tests Derived from Spec Driven Design](sources/from_document_to_code_unit_tests_derived_from_spec_driven_desi.md)
   - [Formal Specification Driven Development (Fofung)](sources/formal_specification_driven_development_fofung.md)
   - [GitHub Spec Kit: A Guide to Spec-Driven AI Development](sources/github_spec_kit_a_guide_to_spec_driven_ai_development.md)
+  - [FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research](sources/fsaim_spec_driven_ai_governance_layer_wojarnik.md)
