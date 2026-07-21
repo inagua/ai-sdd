@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Complète Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios (Wasowski)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Cinquième des six PDFs correspondant à une entrée PARTIEL du BACKLOG. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section substantielle — deux moteurs falsifiables (coût des tokens, maturité des agents), trois tendances, trois 2030 différents selon l'échelle, réconciliation greenfield/brownfield de la tension METR/Peng (recoupe Farrag/PRP), risques mesurés (atrophie de compétence, verrouillage Builder.ai), quatre compétences résilientes, deux scénarios (Intent Interface / New Bureaucracy).
+- `sdd/0700_glossaire.md` : trois nouvelles entrées (Builder.ai, Productive struggle, Transpile loop).
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-21 — Complète How to Evolve a Spec-Driven Development Framework (Papalini)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Quatrième des six PDFs correspondant à une entrée PARTIEL du BACKLOG.
