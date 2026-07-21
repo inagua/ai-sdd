@@ -15,6 +15,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 - https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
 - https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
 - https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
+- https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
 - https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
 - https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
 - https://medium.com/@itismohan.g/aidlc-and-sdd-how-two-emerging-methodologies-work-together-to-build-features-faster-safer-and-c9592be93ab2
