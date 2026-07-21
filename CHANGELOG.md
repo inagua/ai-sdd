@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Token Economics of Spec-Driven Development: Caching, Routing and Break-Even (Wasowski)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de deux redirections). Treizième et dernier article de la liste TODO — le batch complet des 13 URLs ajoutées au BACKLOG est désormais traité, section TODO vide.
+
+- `sdd/0700_glossaire.md` : nouvelle entrée "Token economics du SDD" (2-4 % des tokens du cycle de vie consommés par la spec elle-même).
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL. Section TODO désormais vide.
+
 ## 2026-07-20 — ADLC — The Fundamental Shift in Software Development is Coming! (Amit Srivastava)
 
 Récupération intégrale et réussie. Douzième article de la liste TODO — quatrième usage indépendant de l'acronyme "ADLC" documenté dans ce corpus.

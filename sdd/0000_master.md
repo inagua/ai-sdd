@@ -144,3 +144,4 @@
   - [Why I Created ZeeSpec: Spec-Driven Development for the AI Era](sources/why_i_created_zeespec_spec_driven_development_for_the_ai_era.md)
   - [A CTO's Guide to Spec-Driven Development (SDD)](sources/a_ctos_guide_to_spec_driven_development_sdd_nearform.md)
   - [ADLC — The Fundamental Shift in Software Development is Coming!](sources/adlc_the_fundamental_shift_in_software_development_is_coming_srivastava.md)
+  - [Token Economics of Spec-Driven Development: Caching, Routing and Break-Even](sources/token_economics_of_spec_driven_development_wasowski.md)
