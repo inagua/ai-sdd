@@ -8,6 +8,18 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
+- https://medium.com/@howtoarchitect/spec-driven-development-is-headed-toward-its-death-and-i-watched-the-best-defense-of-it-1f37b49a5c91
+- https://medium.com/@kishan17.3/spec-driven-development-in-action-with-github-speckit-44190f2a7c57
+- https://medium.com/@breathingdesign/from-vibe-to-specs-reclaiming-the-design-process-with-said-framework-477a5d0d8932
+- https://medium.com/@lukasniessen/fitness-functions-automating-your-architecture-decisions-08b2fe4e5f34
+- https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
+- https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
+- https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
+- https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
+- https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
+- https://medium.com/@itismohan.g/aidlc-and-sdd-how-two-emerging-methodologies-work-together-to-build-features-faster-safer-and-c9592be93ab2
+- https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
+
 
 
 ## PARTIEL
