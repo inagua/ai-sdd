@@ -2,6 +2,20 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Complète Spec-Driven Development Isn't Broken. It Will Collapse. (Ahuja)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Deuxième des six PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- Nouvelle fiche framework `sdd/frameworks/idsd_substrate_stack_ahuja.md` : schéma à trois couches (Intent/Spec/Implementation), Quatre Métiers, Substrate Stack à cinq niveaux, benchmark Symphony, confessions de praticien.
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : remplace le stub partiel par une sous-section substantielle présentant la thèse centrale et son positionnement.
+- `sdd/frameworks/kiro_aws.md` : ajoute la confirmation croisée Fowler sur les "16 critères d'acceptation".
+- `sdd/frameworks/tableau_comparatif.md` : ajoute la ligne IDSD.
+- `sdd/0700_glossaire.md` : quatre nouvelles entrées (Dark Factory, Four Crafts, IDSD, Substrate Stack).
+- Fiche Sources réécrite (récupération intégrale).
+- `sdd/0000_master.md` : ajoute la fiche framework à la table des matières.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-21 — Complète The Spec-Driven Development Won. Now Comes the Hard Part. (Papalini)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Premier des six PDFs fournis correspondant chacun à une entrée PARTIEL du BACKLOG.
