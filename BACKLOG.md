@@ -14,13 +14,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- Token Economics of Spec-Driven Development: Caching, Routing and Break-Even — https://levelup.gitconnected.com/token-economics-of-spec-driven-development-caching-routing-and-break-even-6707f907e7f1
-- The Spec-Driven Development Won. Now Comes the Hard Part. (Enrico Papalini, complété via PDF fourni par l'utilisateur)
-- Spec-Driven Development Isn't Broken. It Will Collapse. (Kapil Viren Ahuja, complété via PDF fourni par l'utilisateur)
-- Spec-Driven Development vs Vibe Coding: Waterfall? (Rost Glukhov, complété via PDF fourni par l'utilisateur)
-- How to Evolve a Spec-Driven Development Framework (Without Breaking It!) (Enrico Papalini, complété via PDF fourni par l'utilisateur)
-- Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios for the Future (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
-
 
 ## DONE
 
@@ -88,6 +81,12 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - GitHub Spec Kit: A Guide to Spec-Driven AI Development (IntuitionLabs.ai, 10/7/2025, révisé 21/02/2026, PDF fourni par l'utilisateur)
 - FSAIM: Spec-Driven AI as a Governance Layer for Empirical Research (Grzegorz Wojarnik, University of Szczecin, SSRN, mai 2026, PDF fourni par l'utilisateur)
 - The Future of Software Engineering — Retreat Findings and Strategic Insights (ThoughtWorks, février 2026, PDF fourni par l'utilisateur)
+- The Spec-Driven Development Won. Now Comes the Hard Part. (Enrico Papalini, complété via PDF fourni par l'utilisateur)
+- Spec-Driven Development Isn't Broken. It Will Collapse. (Kapil Viren Ahuja, complété via PDF fourni par l'utilisateur)
+- Spec-Driven Development vs Vibe Coding: Waterfall? (Rost Glukhov, complété via PDF fourni par l'utilisateur)
+- How to Evolve a Spec-Driven Development Framework (Without Breaking It!) (Enrico Papalini, complété via PDF fourni par l'utilisateur)
+- Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios for the Future (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
+- Token Economics of Spec-Driven Development: Caching, Routing and Break-Even (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED

@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Complète Token Economics of Spec-Driven Development (Wasowski)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Sixième et dernier des PDFs correspondant à une entrée PARTIEL du BACKLOG — le lot est désormais entièrement traité.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section substantielle — le "mensonge des 2 %", trois catégories de coût invisibles (revue/retouche, taxe de raisonnement, ambiguïté), le paradoxe de la compression, mécanique de mise en cache (jusqu'à 90 % de réduction) et de routage de modèle, seuil de rentabilité à cinq conditions — troisième cadre de décision "SDD ou pas" du corpus, complémentaire à Nearform et Glukhov.
+- `sdd/0700_glossaire.md` : enrichit "Token economics du SDD" et ajoute trois nouvelles entrées (Compression paradox, Exploration tax, Reasoning tax).
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : **correctif** — déplace effectivement les six entrées PARTIEL désormais complétées vers la section DONE (elles avaient été laissées par erreur sous l'en-tête PARTIEL lors des cinq complétions précédentes de cette session, avec seulement une note "complété" ajoutée en place) ; la section PARTIEL est maintenant vide.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-21 — Complète Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios (Wasowski)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Cinquième des six PDFs correspondant à une entrée PARTIEL du BACKLOG. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
