@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Complète How to Evolve a Spec-Driven Development Framework (Papalini)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Quatrième des six PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/frameworks/enterprise_sdd_papalini.md` : enrichissement conséquent — boucle d'évolution en 5 étapes, neuf contraintes inviolables, pattern "récolter la capacité, refuser le mécanisme" (avec la tension repérée face à l'article "Next Trends" du même auteur), rotation de 10 thèmes sur 27 vagues, checklist de référence mi-2026, playbook en 8 étapes.
+- `sdd/0700_glossaire.md` : deux nouvelles entrées (Generation-to-review ratio, "Harvest the capability, reject the mechanism").
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-21 — Complète Spec-Driven Development vs Vibe Coding: Waterfall? (Glukhov)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Troisième des six PDFs correspondant à une entrée PARTIEL du BACKLOG.
