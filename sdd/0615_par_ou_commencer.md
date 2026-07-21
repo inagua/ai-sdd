@@ -20,3 +20,12 @@ Complément pratique du "par où commencer" ci-dessus, du point de vue d'un cabi
 - **Compétences développeur requises et avertissement organisationnel** : au-delà de la rigueur technique, le SDD exige communication forte, esprit critique et un état d'esprit produit (bascule du codage ligne par ligne vers l'orchestration d'agents et la définition d'intention) — *"engineers become the architects of business logic."* Mise en garde retenue : *"hierarchical organisations that treat developers as merely assembly line workers will ultimately struggle to leverage AI effectively"* — recoupe directement les thèses déjà documentées sur le changement de rôle du développeur (Context Engineering, "middle loop").
 - Citation de clôture retenue : *"running on vibes is fun… until it isn't. SDD brings the clarity that teams secretly crave, and the pace they didn't know they could hit."*
 
+### Un cadre de décision plus granulaire, par durée de tâche (Rost Glukhov, PDF complet fourni par l'utilisateur)
+
+Complète le "quand utiliser le SDD" de Nearform ci-dessus avec des seuils concrets par durée de tâche plutôt que par contexte organisationnel — question posée : pas "SDD ou vibe coding ?" mais "combien de spec cette tâche précise exige-t-elle ?"
+
+- **Vibe coding** : tâche de moins d'une journée ; exploration ou apprentissage ; artefact jetable ou à faible enjeu ; seul développeur concerné ; la vitesse de feedback compte plus que la correction.
+- **SDD léger** : tâche de deux jours ou plus ; plusieurs fichiers affectés ; exigences de sécurité ou de correction explicites ; un autre développeur ou agent va poursuivre le travail ; besoin d'écrire des tests qui correspondent aux exigences.
+- **SDD complet** : la fonctionnalité touche une interface publique ou un contrat de données ; plusieurs agents ou membres d'équipe sont impliqués ; l'organisation exige une revue de conception avant implémentation ; conformité ou piste d'audit requise.
+- **L'erreur la plus commune, dans les deux sens** : appliquer le SDD complet à des tâches qui ne nécessitent qu'un SDD léger, et n'appliquer aucune spec à des tâches qui en nécessiteraient au moins une légère. Formule de clôture retenue : *"Bad SDD is waterfall with markdown. Good SDD is controlled iteration with durable artifacts."*
+

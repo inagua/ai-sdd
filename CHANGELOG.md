@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Complète Spec-Driven Development vs Vibe Coding: Waterfall? (Glukhov)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Troisième des six PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : remplace la confirmation "Waterfall Strikes Back" par la nuance complète ("aimed at bad SDD, not SDD itself") et le "juste milieu" opérationnel (specs sur un écran, tâches courtes, implémentation précoce).
+- `sdd/0615_par_ou_commencer.md` : nouvelle sous-section "Un cadre de décision plus granulaire, par durée de tâche" — trois paliers (vibe coding/SDD léger/SDD complet) à seuils concrets.
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-21 — Complète Spec-Driven Development Isn't Broken. It Will Collapse. (Ahuja)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Deuxième des six PDFs correspondant à une entrée PARTIEL du BACKLOG.

@@ -14,12 +14,12 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- Spec-Driven Development vs Vibe Coding: Waterfall? — https://medium.com/@rosgluk/spec-driven-development-vs-vibe-coding-waterfall-6d4a069063fb
 - How to Evolve a Spec-Driven Development Framework (Without Breaking It!) — https://medium.com/@enrico.papalini/how-to-evolve-a-spec-driven-development-framework-28bfb16a2f1d
 - Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios for the Future — https://levelup.gitconnected.com/spec-driven-development-2026-2030-forecasts-trends-and-two-scenarios-for-the-future-5291772e6b30
 - Token Economics of Spec-Driven Development: Caching, Routing and Break-Even — https://levelup.gitconnected.com/token-economics-of-spec-driven-development-caching-routing-and-break-even-6707f907e7f1
 - The Spec-Driven Development Won. Now Comes the Hard Part. (Enrico Papalini, complété via PDF fourni par l'utilisateur)
 - Spec-Driven Development Isn't Broken. It Will Collapse. (Kapil Viren Ahuja, complété via PDF fourni par l'utilisateur)
+- Spec-Driven Development vs Vibe Coding: Waterfall? (Rost Glukhov, complété via PDF fourni par l'utilisateur)
 
 
 ## DONE
