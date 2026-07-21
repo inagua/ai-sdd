@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It (Ahuja)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible). Premier article d'un nouveau batch de 12 URLs ajoutées au BACKLOG.
+
+- `sdd/frameworks/idsd_substrate_stack_ahuja.md` : ajoute un prolongement de la thèse (anecdote personnelle répétée) et référence une source non encore documentée (conférence de Drew Breunig sur le "Spec-Driven Development Triangle").
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-21 — Complète Token Economics of Spec-Driven Development (Wasowski)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Sixième et dernier des PDFs correspondant à une entrée PARTIEL du BACKLOG — le lot est désormais entièrement traité.

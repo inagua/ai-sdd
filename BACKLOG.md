@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@howtoarchitect/spec-driven-development-is-headed-toward-its-death-and-i-watched-the-best-defense-of-it-1f37b49a5c91
 - https://medium.com/@kishan17.3/spec-driven-development-in-action-with-github-speckit-44190f2a7c57
 - https://medium.com/@breathingdesign/from-vibe-to-specs-reclaiming-the-design-process-with-said-framework-477a5d0d8932
 - https://medium.com/@lukasniessen/fitness-functions-automating-your-architecture-decisions-08b2fe4e5f34
@@ -26,6 +25,8 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 ## PARTIEL
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
+
+- Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It — https://medium.com/@howtoarchitect/spec-driven-development-is-headed-toward-its-death-and-i-watched-the-best-defense-of-it-1f37b49a5c91
 
 
 ## DONE
