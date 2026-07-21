@@ -2,6 +2,19 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Complète The Spec-Driven Development Won. Now Comes the Hard Part. (Papalini)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Premier des six PDFs fournis correspondant chacun à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0100_timeline.md` : remplace le jalon placeholder par le détail complet, ajoute quatre nouveaux jalons datés (Antigravity 2.0, prédiction Gartner, facturation Copilot à l'usage, position SDD de Microsoft).
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : nouvelle sous-section substantielle — adoption chiffrée (Pragmatic Engineer), SDD comme doctrine fournisseur, trois objections de sceptiques prises au sérieux, SDD comme sous-ensemble du Context Engineering, chiffrage économique du context rot.
+- `sdd/0300_roles_responsabilites.md` : nouvelle sous-section "Structure d'équipe SDD : Leader, Analyst, Engineer" — deux perspectives de spec, cadence de revue bihebdomadaire → un jour sur deux, discipline de délégation, "liquid staffing".
+- `sdd/0500_gouvernance.md` : enrichit Sécurité avec les chiffres de gouvernance à l'échelle marché (91 % d'adoption, code dupliqué x4, 48 % de vulnérabilités, bascule tarifaire Copilot).
+- `sdd/0700_glossaire.md` : deux nouvelles entrées (Context Engineering, Liquid staffing / surge staffing).
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-21 — Token Economics of Spec-Driven Development: Caching, Routing and Break-Even (Wasowski)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de deux redirections). Treizième et dernier article de la liste TODO — le batch complet des 13 URLs ajoutées au BACKLOG est désormais traité, section TODO vide.
