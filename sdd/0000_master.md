@@ -147,3 +147,4 @@
   - [ADLC — The Fundamental Shift in Software Development is Coming!](sources/adlc_the_fundamental_shift_in_software_development_is_coming_srivastava.md)
   - [Token Economics of Spec-Driven Development: Caching, Routing and Break-Even](sources/token_economics_of_spec_driven_development_wasowski.md)
   - [Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It](sources/spec_driven_development_is_headed_toward_its_death_ahuja.md)
+  - [Spec-Driven Development in Action with GitHub Speckit](sources/spec_driven_development_in_action_with_github_speckit_kishan.md)

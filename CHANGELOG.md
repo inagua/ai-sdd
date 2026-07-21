@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Spec-Driven Development in Action with GitHub Speckit (Kishan)
+
+Récupération intégrale et réussie (après résolution de deux redirections). Deuxième article du nouveau batch.
+
+- `sdd/frameworks/github_spec_kit.md` : ajoute l'exemple travaillé (flux de paiement) et la huitième étape explicite "faire évoluer la spec" après implémentation initiale.
+- Nouvelle fiche Sources, notant le disclaimer d'assistance IA explicite de l'auteur.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-21 — Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It (Ahuja)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible). Premier article d'un nouveau batch de 12 URLs ajoutées au BACKLOG.
