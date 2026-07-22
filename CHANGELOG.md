@@ -2,6 +2,13 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite AI-DLC: Making AI Coding Useful For Real Enterprise Work (Chanderkant Sharma)
+
+- `sdd/frameworks/kiro_aws.md` : ajoute trois détails d'intégration entreprise (fournisseur d'identité, mode supervisé/autopilot, disponibilité AWS GovCloud).
+- `sdd/sources/ai_dlc_making_ai_coding_useful_for_real_enterprise_work_sharma.md` : nouvelle fiche Sources, signalant que l'essentiel de l'article reprend l'AI-DLC d'AWS déjà documenté sans y ajouter de matériau structurel nouveau.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite Navigating the AI-SDLC Maturity Model (Sergii Bataiev, ELEKS)
 
 - `sdd/frameworks/ai_sdlc_maturity_model_eleks_bataiev.md` : nouvelle fiche framework — modèle de maturité à 5 niveaux (SDLC traditionnel → AI-supported → AI-assisted → AI-native → AI-autonomous), troisième modèle de maturité indépendant du corpus.
