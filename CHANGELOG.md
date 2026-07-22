@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — From Temporary Scaffolding to Core Asset (JingJing "Chris" Bao)
+
+Récupération intégrale et réussie (après résolution de deux redirections). Douzième et dernier article du nouveau batch — section TODO du BACKLOG désormais vide.
+
+- `sdd/frameworks/github_spec_kit.md` : ajoute un détail d'implémentation concret côté GitHub Copilot (structure `.github/prompts/` et `.github/agents/`, mécanisme `handoffs`, mapping agent↔rôle organisationnel).
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL. Section TODO désormais vide.
+
 ## 2026-07-21 — AIDLC and SDD: How Two Emerging Methodologies Work Together (Mohan Krishna G)
 
 Récupération intégrale et réussie. Onzième article du nouveau batch.

@@ -8,8 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
-
 
 
 ## PARTIEL
@@ -23,6 +21,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! — https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
 - I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. — https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
 - AIDLC and SDD: How Two Emerging Methodologies Work Together to Build Features Faster, Safer, and Smarter — https://medium.com/@itismohan.g/aidlc-and-sdd-how-two-emerging-methodologies-work-together-to-build-features-faster-safer-and-c9592be93ab2
+- From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era — https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
 
 
 ## DONE

@@ -158,3 +158,4 @@
   - [Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks!](sources/inside_spec_driven_development_part_2_isitvritra.md)
   - [I Built a Real Feature Using SDD Across Three Tools](sources/i_built_a_real_feature_using_sdd_across_three_tools_chandrayan.md)
   - [AIDLC and SDD: How Two Emerging Methodologies Work Together](sources/aidlc_and_sdd_how_two_emerging_methodologies_work_together_mohan.md)
+  - [From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era](sources/from_temporary_scaffolding_to_core_asset_how_sdd_makes_specs_center_stage_bao.md)
