@@ -8,9 +8,13 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-(Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
+15/07/26
+- https://medium.com/@wasowski.jarek/how-to-measure-spec-quality-in-sdd-the-formal-and-semantic-layers-477ec88b6d8d
+- https://medium.com/@mysteriousrook/software-in-a-time-of-fear-4e5a08ac7c63
+- https://medium.com/@simonbogutzky/does-bmad-really-burn-that-many-tokens-866320da3db4
+- https://medium.com/@dave-patten/spec-driven-development-with-ai-agents-from-build-to-runtime-diagnostics-415025fb1d62
+- https://medium.com/@hasanmcse/end-to-end-software-development-roadmap-using-free-ai-coding-tools-ae9eeb940a12
 
-(Vide — les 10 URLs ajoutées le 22/07/26 ont toutes été traitées : voir DONE et PARTIEL ci-dessous.)
 
 
 ## PARTIEL
