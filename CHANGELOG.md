@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Spec Driven Development: How I Ship Side Projects Faster with AI (Macy So)
+
+Récupération intégrale et réussie. Sixième article du nouveau batch. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
+
+- `sdd/frameworks/github_spec_kit.md` : ajoute deux sites de production réels et publiquement vérifiables (mauvenco.com, pmready.online), quatrième confirmation indépendante des cadres de décision "quand utiliser le SDD" déjà documentés.
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-21 — Living Spec vs Ghost Document: Five Models That Keep It Alive (Wasowski)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de deux redirections). Cinquième article du nouveau batch.

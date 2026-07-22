@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
 - https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
 - https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
 - https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
@@ -101,6 +100,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development in Action with GitHub Speckit — https://medium.com/@kishan17.3/spec-driven-development-in-action-with-github-speckit-44190f2a7c57
 - From Vibe to Specs: Reclaiming the Design Process with SAID Framework — https://medium.com/@breathingdesign/from-vibe-to-specs-reclaiming-the-design-process-with-said-framework-477a5d0d8932
 - Fitness Functions: Automating Your Architecture Decisions — https://medium.com/@lukasniessen/fitness-functions-automating-your-architecture-decisions-08b2fe4e5f34
+- Spec Driven Development: How I Ship Side Projects Faster with AI — https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
 
 
 ## FAILED

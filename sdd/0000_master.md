@@ -152,3 +152,4 @@
   - [From Vibe to Specs: Reclaiming the Design Process with SAID Framework](sources/from_vibe_to_specs_reclaiming_the_design_process_with_said_framework.md)
   - [Fitness Functions: Automating Your Architecture Decisions](sources/fitness_functions_automating_your_architecture_decisions.md)
   - [Living Spec vs Ghost Document: Five Models That Keep It Alive](sources/living_spec_vs_ghost_document_five_models_wasowski.md)
+  - [Spec Driven Development: How I Ship Side Projects Faster with AI](sources/spec_driven_development_how_i_ship_side_projects_faster_with_ai_macyso.md)
