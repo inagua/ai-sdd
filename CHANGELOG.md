@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète Specification Becomes the Product (Wasowski)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Troisième et dernier des trois PDFs correspondant à une entrée PARTIEL du BACKLOG — la section PARTIEL est désormais vide.
+
+- `sdd/0601_ce_qu_est_reellement_une_spec.md` : nouvelle sous-section substantielle (distinction documentation/spécification, tableau d'amplification DORA, trois ADN organisationnels, AI Productivity Paradox, proto-spécifications ADR/Google Design Docs).
+- `sdd/0700_glossaire.md` : enrichit l'entrée "ADR" (historique Nygard 2011/Thoughtworks 2017, cross-référence Google Design Docs).
+- Fiche Sources réécrite (récupération intégrale), signalant la convergence exacte avec les chiffres Faros AI déjà documentés.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE ; la section PARTIEL est maintenant vide.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Complète SDD in Greenfield vs Brownfield (Wasowski)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Deuxième des trois PDFs correspondant à une entrée PARTIEL du BACKLOG.
