@@ -2,6 +2,11 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Régénère sdd.pdf (version 44)
+
+Régénération de fin de lot, même mise en page que v41/v42/v43 (appréciée par l'utilisateur) — clôture de la complétion des 3 derniers PDFs PARTIEL (Wasowski). 289 pages, 168 sections. BACKLOG.md TODO et PARTIEL sont désormais tous deux vides.
+
+
 ## 2026-07-22 — Complète Specification Becomes the Product (Wasowski)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Troisième et dernier des trois PDFs correspondant à une entrée PARTIEL du BACKLOG — la section PARTIEL est désormais vide.
