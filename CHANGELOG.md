@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite SDD vs TDD in the Age of AI (Vishal Mysore)
+
+Second article du même auteur que la fiche ZeeSpec déjà documentée — recadrage TDD/SDD, nouveau workflow en trois étapes, modes d'échec reconnus honnêtement.
+
+- `sdd/frameworks/zeespec_visrow.md` : enrichit la fiche existante (prolongement) plutôt que de dupliquer, avec le workflow en trois étapes et les modes d'échec.
+- `sdd/sources/sdd_vs_tdd_in_the_age_of_ai_mysore.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite Same Patterns, New Hype (Brandon Kindred)
 
 Reformulation rhétorique (Chat du Cheshire, citation de Moltke) de la thèse déjà bien établie "le SDD n'est pas nouveau", sans donnée chiffrée ni cas client.

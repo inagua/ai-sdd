@@ -170,3 +170,4 @@
   - [SDD in Greenfield vs Brownfield: How to Choose a Spec Strategy for Your Project Type](sources/sdd_in_greenfield_vs_brownfield_wasowski.md)
   - [C4 Model + Interfaces + Flows — it's a GAME-CHANGER!](sources/c4_model_interfaces_flows_vedernikov.md)
   - [Same Patterns, New Hype: Spec-Driven Development](sources/same_patterns_new_hype_spec_driven_development_kindred.md)
+  - [SDD vs TDD in the Age of AI: Why Spec-First Development Is Taking Over](sources/sdd_vs_tdd_in_the_age_of_ai_mysore.md)
