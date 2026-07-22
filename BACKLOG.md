@@ -17,6 +17,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
+(Vide — les trois articles précédemment listés ici (Wasowski) ont tous été complétés via PDF fourni par l'utilisateur, voir section DONE.)
 
 # Daily emailes déjà traités:
 - 21/07/26
