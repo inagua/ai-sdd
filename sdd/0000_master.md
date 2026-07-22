@@ -169,3 +169,4 @@
   - [The Great Refactor: Why Engineering Leads Are Trading SDLC for AI-DLC](sources/the_great_refactor_why_engineering_leads_are_trading_sdlc_for_george.md)
   - [SDD in Greenfield vs Brownfield: How to Choose a Spec Strategy for Your Project Type](sources/sdd_in_greenfield_vs_brownfield_wasowski.md)
   - [C4 Model + Interfaces + Flows — it's a GAME-CHANGER!](sources/c4_model_interfaces_flows_vedernikov.md)
+  - [Same Patterns, New Hype: Spec-Driven Development](sources/same_patterns_new_hype_spec_driven_development_kindred.md)

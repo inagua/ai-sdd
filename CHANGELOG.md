@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Same Patterns, New Hype (Brandon Kindred)
+
+Reformulation rhétorique (Chat du Cheshire, citation de Moltke) de la thèse déjà bien établie "le SDD n'est pas nouveau", sans donnée chiffrée ni cas client.
+
+- `sdd/sources/same_patterns_new_hype_spec_driven_development_kindred.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite C4 Model + Interfaces + Flows (Slava Vedernikov)
 
 Article tangentiel au SDD (outillage de modélisation d'architecture C4/Structurizr, ne mentionne jamais le SDD) — traité par cohérence avec le BACKLOG mais sans intégration au corpus au-delà de la fiche Sources.
