@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Agentic Engineering Is Just Product Management (Wasowski)
+
+Récupération partielle (paywall Medium, seule l'introduction accessible) : le débat de nommage Karpathy vs Gothelf sur l'"agentic engineering", présenté comme un enjeu de classification d'emploi et de rémunération.
+
+- `sdd/sources/agentic_engineering_is_just_product_management_wasowski.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-22 — Régénère sdd.pdf (version 42)
 
 Régénération de fin de lot (règle CLAUDE.md), même mise en page que la version 41 (appréciée par l'utilisateur) — clôture du lot des 4 articles TODO complétés après nettoyage de doublons (ELEKS/Bataiev, Sharma, Shivanandhan, Bennison). 275 pages, 158 sections. BACKLOG.md TODO est désormais vide.

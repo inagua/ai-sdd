@@ -1,0 +1,9 @@
+### Agentic Engineering Is Just Product Management: The Karpathy vs Gothelf Fight Over Your Pay Band
+
+- **Auteur / date** : Jaroslaw Wasowski, Level Up Coding (Medium), juillet 2026 (paywall).
+- **Lien** : https://medium.com/@wasowski.jarek/agentic-engineering-is-just-product-management-the-karpathy-vs-gothelf-fight-over-your-pay-band-91bfa578b27f
+- **Résumé** : Article payant, seule l'introduction est accessible. Thèse annoncée : un désaccord de nommage entre deux figures influentes de l'IA — Andrej Karpathy et **Jeff Gothelf** (référence probable, non confirmée dans le texte accessible, à l'auteur de Lean UX/produit) — masque un conflit économique réel. Les deux auraient examiné les mêmes listes de tâches d'"agentic engineering" et seraient arrivés à des conclusions opposées : nouvelle discipline d'ingénierie pour l'un, gestion de produit rebaptisée pour l'autre. Enjeu annoncé : le vainqueur de ce débat de nommage déterminerait la classification d'emploi et les bandes de rémunération des professionnels concernés — le marché repricerait déjà le rôle fusionné vers une rémunération d'ingénierie pendant que les titres hérités stagnent.
+- **Points positifs** : angle inédit dans ce corpus (le débat de nommage comme enjeu de rémunération et de classification RH, pas seulement de méthodologie) ; nom de "Gothelf" pas encore recensé dans ce corpus.
+- **Points négatifs** : récupération très partielle (seule l'introduction, paywall Medium) ; aucun argument détaillé, statistique ou source primaire accessible pour étayer la thèse annoncée.
+- **Sur une possible écriture assistée ou générée par IA** : dispositif rhétorique classique (citation de Shakespeare sur les noms et les roses) cohérent avec le style habituel de cet auteur déjà documenté abondamment dans ce corpus — pas d'indice d'écriture IA au-delà de ce qui est déjà connu de cet auteur.
+- *(Traité le 2026-07-22 — récupération partielle, paywall Medium)*

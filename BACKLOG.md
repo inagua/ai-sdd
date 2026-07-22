@@ -11,7 +11,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 (Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
 
 22/07/26
-- https://medium.com/@wasowski.jarek/agentic-engineering-is-just-product-management-the-karpathy-vs-gothelf-fight-over-your-pay-band-91bfa578b27f
 - https://medium.com/@otto.tech/from-prompt-to-product-spec-driven-development-with-agent-workflows-ac883854c87e
 - https://medium.com/@ragigeo/the-great-refactor-why-engineering-leads-are-trading-sdlc-for-ai-dlc-02ce0f376947
 - https://medium.com/@wasowski.jarek/sdd-in-greenfield-vs-brownfield-how-to-choose-a-spec-strategy-for-your-project-type-c2872391a28e
@@ -27,7 +26,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-(Vide — les huit articles précédemment listés ici ont tous été complétés via PDF fourni par l'utilisateur, voir section DONE.)
+- Agentic Engineering Is Just Product Management: The Karpathy vs Gothelf Fight Over Your Pay Band — https://medium.com/@wasowski.jarek/agentic-engineering-is-just-product-management-the-karpathy-vs-gothelf-fight-over-your-pay-band-91bfa578b27f
 
 # Daily emailes déjà traités:
 - 21/07/26
