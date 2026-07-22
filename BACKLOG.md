@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@elekssoftware/navigating-the-ai-sdlc-maturity-model-from-traditional-practices-to-ai-autonomous-development-f1c67c111fe9
 - https://medium.com/@chanderkant-sharma/ai-dlc-making-ai-coding-useful-for-real-enterprise-work-b8b823b4a011
 - https://medium.com/@manishmshiva/the-agentic-sdlc-how-ai-is-transforming-software-development-b6bed6d3991d
 - https://medium.com/@bennisondevadoss/is-it-time-to-quit-software-engineering-d97db85d3c7c
@@ -113,6 +112,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. (Pramod Chandrayan, complété via PDF fourni par l'utilisateur)
 - Inside Spec-Driven Development (Is It Vritra, complété via PDF fourni par l'utilisateur)
 - Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra, complété via PDF fourni par l'utilisateur)
+- Navigating the AI-SDLC Maturity Model: From Traditional Practices to AI-Autonomous Development (Sergii Bataiev, ELEKS)
 
 
 ## FAILED

@@ -54,6 +54,7 @@
   - [ZeeSpec (Vishal Mysore / visrow)](frameworks/zeespec_visrow.md)
   - [IDSD : le schéma à trois couches, les Quatre Métiers et le Substrate Stack (Ahuja)](frameworks/idsd_substrate_stack_ahuja.md)
   - [SAID Framework (Darren Yeo)](frameworks/said_framework_darren_yeo.md)
+  - [AI-SDLC Maturity Model (Sergii Bataiev, ELEKS)](frameworks/ai_sdlc_maturity_model_eleks_bataiev.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
 - [Pourquoi le Spec-Driven Development](0600_pourquoi_le_spec_driven_development.md)
@@ -159,3 +160,4 @@
   - [I Built a Real Feature Using SDD Across Three Tools](sources/i_built_a_real_feature_using_sdd_across_three_tools_chandrayan.md)
   - [AIDLC and SDD: How Two Emerging Methodologies Work Together](sources/aidlc_and_sdd_how_two_emerging_methodologies_work_together_mohan.md)
   - [From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era](sources/from_temporary_scaffolding_to_core_asset_how_sdd_makes_specs_center_stage_bao.md)
+  - [Navigating the AI-SDLC Maturity Model: From Traditional Practices to AI-Autonomous Development](sources/navigating_the_ai_sdlc_maturity_model_eleks_bataiev.md)

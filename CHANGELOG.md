@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Navigating the AI-SDLC Maturity Model (Sergii Bataiev, ELEKS)
+
+- `sdd/frameworks/ai_sdlc_maturity_model_eleks_bataiev.md` : nouvelle fiche framework — modèle de maturité à 5 niveaux (SDLC traditionnel → AI-supported → AI-assisted → AI-native → AI-autonomous), troisième modèle de maturité indépendant du corpus.
+- `sdd/frameworks/tableau_comparatif.md` : nouvelle ligne pour ce modèle.
+- `sdd/0000_master.md` : ajoute la fiche framework et la fiche Sources à la table des matières.
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : ajoute un septième chiffre de vulnérabilité de code IA (39,33 %, analyse ACM citée par l'auteur), sans fusionner avec les six déjà recensés ; ajoute deux nouvelles statistiques (duplication de code 8,3 %→12,3 %, 46 % du code moyen désormais écrit par l'IA).
+- `sdd/sources/navigating_the_ai_sdlc_maturity_model_eleks_bataiev.md` : nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Nettoyage de doublons dans BACKLOG.md TODO
 
 Détection de doublon (règle CLAUDE.md) : 7 des 11 URLs de la section TODO correspondaient à des URLs déjà présentes dans des fiches `sdd/sources/` existantes (mêmes URLs, articles déjà traités). Retirées de TODO sans analyse ni modification de `sdd/`, conformément à la règle : Inside Spec-Driven Development (isitvritra, 223023d938a2), There Is No Single SDD (Wasowski, afb4efb06734), Spec-Driven Development: A Practical Guide (Rusev, d32f209144e7), Next Trends in the Evolution of SDD (Papalini, 2c2c6a89c56f), SDD and Automated Documentation Generation (Wasowski, 290c380daaac), Top 10 Things to Master in SDD (Visrow, accf6c3257b2), SDD in Open Source (Wasowski, a6fae3c46555). Les 4 URLs restantes (elekssoftware, chanderkant-sharma, manishmshiva, bennisondevadoss) sont de nouveaux articles à traiter.
