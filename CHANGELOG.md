@@ -2,6 +2,10 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Nettoyage de doublons dans BACKLOG.md TODO
+
+Détection de doublon (règle CLAUDE.md) : 7 des 11 URLs de la section TODO correspondaient à des URLs déjà présentes dans des fiches `sdd/sources/` existantes (mêmes URLs, articles déjà traités). Retirées de TODO sans analyse ni modification de `sdd/`, conformément à la règle : Inside Spec-Driven Development (isitvritra, 223023d938a2), There Is No Single SDD (Wasowski, afb4efb06734), Spec-Driven Development: A Practical Guide (Rusev, d32f209144e7), Next Trends in the Evolution of SDD (Papalini, 2c2c6a89c56f), SDD and Automated Documentation Generation (Wasowski, 290c380daaac), Top 10 Things to Master in SDD (Visrow, accf6c3257b2), SDD in Open Source (Wasowski, a6fae3c46555). Les 4 URLs restantes (elekssoftware, chanderkant-sharma, manishmshiva, bennisondevadoss) sont de nouveaux articles à traiter.
+
 ## 2026-07-22 — Régénère sdd.pdf (version 41)
 
 Régénération de fin de lot, conformément à la règle CLAUDE.md (un seul PDF généré à la fin d'un batch de plusieurs articles) — clôture du lot des 8 PDFs PARTIEL complétés cette itération (Ahuja, Wasowski "Living Spec", Yazidi, Chandrayan, Is It Vritra Part 1 et Part 2, plus la correction de bookkeeping Mohan Krishna G / Bao). 270 pages, 153 sections (une par fiche framework/source, chacune démarrant une nouvelle page), table des matières à une entrée par ligne (liste des sources individuelles exclue, racine "Sources" conservée), image header intégrée, pagination et versioning sur la page de couverture.
