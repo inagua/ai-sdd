@@ -2,6 +2,18 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Huitième et dernier des huit PDFs correspondant à une entrée PARTIEL du BACKLOG — la section PARTIEL est désormais vide.
+
+- `sdd/0700_glossaire.md` : nouvelle entrée "Specification Paradox" (troisième formulation indépendante, avec Ahuja/IDSD et le SDD Triangle de Breunig, du même phénomène : l'implémentation révèle des exigences que la spec ne pouvait anticiper) ; entrée "SpecFall" enrichie d'une note de convergence terminologique (Wasowski et Is It Vritra emploient le même terme, indépendamment, avec une définition quasi identique).
+- `sdd/0615_par_ou_commencer.md` : ajoute une quatrième grille de décision "utiliser / ne jamais utiliser le SDD" (checklist binaire, complète les grilles Nearform et Glukhov déjà documentées).
+- `sdd/0616_adopter_le_sdd_en_equipe_conduite_du_changement_6_a_8_semain.md` : ajoute la stratégie d'adoption en trois phases (Pilote contrôlé avec métriques de référence et objet `sddMetrics`, Réseau de champions volontaires, Expansion sélective avec zones explicitement hors périmètre SDD), le recadrage "infrastructure de confiance" et la citation DORA (2026) non vérifiable.
+- Fiche Sources réécrite (récupération intégrale), signalant que trois des quatre "modes d'échec" recoupent des concepts déjà documentés ailleurs dans ce corpus sans y ajouter de matériau structurellement nouveau.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE ; la section PARTIEL est maintenant vide.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+- `sdd/artworks/picture.md` non modifié (contenu consolidant, ne change pas les thèmes visuels déjà couverts).
+
 ## 2026-07-22 — Complète Inside Spec-Driven Development (Is It Vritra)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Septième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.

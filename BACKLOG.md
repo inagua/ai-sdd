@@ -25,9 +25,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! — https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
-
-
+(Vide — les huit articles précédemment listés ici ont tous été complétés via PDF fourni par l'utilisateur, voir section DONE.)
 
 # Daily emailes déjà traités:
 - 21/07/26
@@ -121,6 +119,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code (Mouez Yazidi, complété via PDF fourni par l'utilisateur)
 - I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. (Pramod Chandrayan, complété via PDF fourni par l'utilisateur)
 - Inside Spec-Driven Development (Is It Vritra, complété via PDF fourni par l'utilisateur)
+- Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra, complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED

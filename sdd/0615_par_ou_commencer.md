@@ -29,3 +29,11 @@ Complète le "quand utiliser le SDD" de Nearform ci-dessus avec des seuils concr
 - **SDD complet** : la fonctionnalité touche une interface publique ou un contrat de données ; plusieurs agents ou membres d'équipe sont impliqués ; l'organisation exige une revue de conception avant implémentation ; conformité ou piste d'audit requise.
 - **L'erreur la plus commune, dans les deux sens** : appliquer le SDD complet à des tâches qui ne nécessitent qu'un SDD léger, et n'appliquer aucune spec à des tâches qui en nécessiteraient au moins une légère. Formule de clôture retenue : *"Bad SDD is waterfall with markdown. Good SDD is controlled iteration with durable artifacts."*
 
+### Une quatrième grille, la plus binaire (Is It Vritra)
+
+Complète les grilles de Nearform (scénarios) et Glukhov (durée de tâche) avec une checklist "utiliser / ne jamais utiliser" plus tranchée, sans zone intermédiaire.
+
+- **Utiliser le SDD** : équipes distribuées à forte surcharge de coordination ; systèmes de conformité en environnement réglementé ; startups en croissance rapide cherchant la cohérence sans faire croître l'effectif ; architectures microservices avec contrats d'API inter-équipes ; systèmes souffrant d'une douleur d'onboarding récurrente ; domaines stables et bien définis.
+- **Ne jamais utiliser le SDD** : recherche exploratoire ou prototypage ; exigences changeant rapidement (startup en phase de pivot) ; recherche algorithmique ou ML sur territoire inconnu ; optimisation bas niveau critique en performance ; développeur solo ou équipe de deux ; UI/UX créative à critères de succès subjectifs.
+- Quatrième source indépendante à converger vers l'idée qu'un mauvais usage du SDD (l'imposer là où il ne convient pas) est aussi dommageable que son absence — rejoint la mise en garde de Glukhov ci-dessus.
+
