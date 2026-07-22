@@ -151,3 +151,4 @@
   - [Spec-Driven Development in Action with GitHub Speckit](sources/spec_driven_development_in_action_with_github_speckit_kishan.md)
   - [From Vibe to Specs: Reclaiming the Design Process with SAID Framework](sources/from_vibe_to_specs_reclaiming_the_design_process_with_said_framework.md)
   - [Fitness Functions: Automating Your Architecture Decisions](sources/fitness_functions_automating_your_architecture_decisions.md)
+  - [Living Spec vs Ghost Document: Five Models That Keep It Alive](sources/living_spec_vs_ghost_document_five_models_wasowski.md)

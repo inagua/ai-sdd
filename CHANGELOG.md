@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Living Spec vs Ghost Document: Five Models That Keep It Alive (Wasowski)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de deux redirections). Cinquième article du nouveau batch.
+
+- `sdd/0700_glossaire.md` : enrichit l'entrée "spec drift" avec trois statistiques chiffrées (dette de documentation ~30 %, étude Fraunhofer IESE, Standish Group CHAOS Report).
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-21 — Fitness Functions: Automating Your Architecture Decisions (Lukas Niessen)
 
 Récupération intégrale et réussie (après résolution d'une redirection). Quatrième article du nouveau batch.

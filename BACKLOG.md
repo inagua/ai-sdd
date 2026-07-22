@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
 - https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
 - https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
 - https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
@@ -24,6 +23,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
 - Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It — https://medium.com/@howtoarchitect/spec-driven-development-is-headed-toward-its-death-and-i-watched-the-best-defense-of-it-1f37b49a5c91
+- Living Spec vs Ghost Document: Five Models That Keep It Alive — https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
 
 
 ## DONE
