@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète Agentic Engineering Is Just Product Management (Wasowski)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Premier des trois PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0300_roles_responsabilites.md` : nouvelle sous-section sur le débat Karpathy/Gothelf (traduction produit de la liste de tâches, précédent DevOps, données de rémunération Bridgewater/ZipRecruiter/SignalFire, squeeze junior/senior).
+- `sdd/0700_glossaire.md` : nouvelle entrée "Jagged intelligence" ; enrichit "Skill pipeline problem" avec l'identification précise de la source déjà citée ("Canaries in the Coal Mine", Stanford Digital Economy Lab, novembre 2025).
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Régénère sdd.pdf (version 43)
 
 Régénération de fin de lot, même mise en page que v41/v42 (appréciée par l'utilisateur) — clôture du lot des 10 articles TODO ajoutés le 22/07/26 (8 complétés, 2 partiels par paywall). 286 pages, 168 sections. BACKLOG.md TODO est désormais vide.
