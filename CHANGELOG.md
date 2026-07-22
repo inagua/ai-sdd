@@ -2,6 +2,13 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra)
+
+Récupération partielle (paywall Medium). Neuvième article du nouveau batch. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
+
+- Nouvelle fiche Sources, notant la confirmation indépendante (par un second auteur, exemple de synchronisation temps réel) de la thèse déjà bien documentée d'Ahuja (IDSD).
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-21 — Inside Spec-Driven Development (Is It Vritra)
 
 Récupération partielle, contenu par ailleurs entièrement générique et déjà couvert ailleurs dans ce corpus avec plus de détail. Huitième article du nouveau batch — aucune intégration forcée dans `sdd/`, mise à jour minimale et honnête.

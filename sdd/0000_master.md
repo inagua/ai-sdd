@@ -155,3 +155,4 @@
   - [Spec Driven Development: How I Ship Side Projects Faster with AI](sources/spec_driven_development_how_i_ship_side_projects_faster_with_ai_macyso.md)
   - [From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code](sources/from_prompt_to_production_spec_driven_workflow_claude_code_yazidi.md)
   - [Inside Spec-Driven Development](sources/inside_spec_driven_development_isitvritra.md)
+  - [Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks!](sources/inside_spec_driven_development_part_2_isitvritra.md)
