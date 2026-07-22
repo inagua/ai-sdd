@@ -156,3 +156,4 @@
   - [From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code](sources/from_prompt_to_production_spec_driven_workflow_claude_code_yazidi.md)
   - [Inside Spec-Driven Development](sources/inside_spec_driven_development_isitvritra.md)
   - [Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks!](sources/inside_spec_driven_development_part_2_isitvritra.md)
+  - [I Built a Real Feature Using SDD Across Three Tools](sources/i_built_a_real_feature_using_sdd_across_three_tools_chandrayan.md)

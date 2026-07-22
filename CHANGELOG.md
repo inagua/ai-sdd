@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — I Built a Real Feature Using SDD Across Three Tools (Chandrayan)
+
+Récupération partielle (paywall Medium). Dixième article du nouveau batch — même auteur que le concept HIP déjà documenté dans ce corpus.
+
+- `sdd/0700_glossaire.md` : enrichit l'entrée HIP avec une étude de cas concrète (fonctionnalité de rate-limiting, deux violations de spec documentées par l'agent sur trois outils).
+- Nouvelle fiche Sources.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-21 — Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra)
 
 Récupération partielle (paywall Medium). Neuvième article du nouveau batch. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.

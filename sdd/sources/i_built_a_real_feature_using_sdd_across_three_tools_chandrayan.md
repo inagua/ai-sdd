@@ -1,0 +1,9 @@
+### I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. Here's Everything.
+
+- **Auteur / date** : Pramod Chandrayan (@pramodchandrayan — même auteur que "Spec-Driven Development with AI Coding Agents: The Definitive Guide" et le concept HIP déjà largement documentés dans ce corpus), Predict (Medium), 5 juin 2026 (19 min).
+- **Lien** : https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
+- **Résumé** : Article payant, seule l'amorce est accessible. Réponse pratique à une demande de lecteurs pour des exemples concrets plutôt que théoriques : l'auteur construit une fonctionnalité réelle de rate-limiting avec du SDD sur trois outils différents (non nommés dans l'extrait disponible), documentant deux violations de spec par l'agent. Confirme un workflow SDD en six étapes avec une porte d'approbation entre Plan et Implement — *"the single highest-leverage addition to this workflow"* — et une boucle de feedback de la vérification vers la spec.
+- **Points positifs** : confirmation empirique directe, par l'auteur du concept HIP (Human Intervention Point) lui-même déjà documenté dans ce corpus, que cette porte attrape des violations réelles sur une fonctionnalité concrète et bien comprise (rate-limiting) plutôt qu'un exemple hypothétique ; comparaison multi-outils (trois outils sur la même fonctionnalité) rare dans ce corpus.
+- **Points négatifs** : récupération très partielle — les noms des trois outils, le détail des deux violations et la méthodologie complète promise par le titre ne sont pas accessibles.
+- **Sur une possible écriture assistée ou générée par IA** : cohérent avec le profil déjà établi de cet auteur dans ce corpus (articles pratiques détaillés, sourcing propre) — pas d'indice supplémentaire sur un si court extrait.
+- *(Traité le 2026-07-21 — récupération partielle, paywall Medium)*
