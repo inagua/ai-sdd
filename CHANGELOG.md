@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète Inside Spec-Driven Development (Is It Vritra)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Septième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0600_pourquoi_le_spec_driven_development.md` : deux nouvelles statistiques de qualité de code IA (42 % taux max de vulnérabilité, 110 000+ problèmes IA survivant en production) portant le compte à six études distinctes ; ajoute une déclaration ThoughtWorks de décembre 2025 sur le débat waterfall, antérieure à la retraite de février 2026 déjà documentée.
+- `sdd/0100_timeline.md` : nouveau jalon (décembre 2025).
+- Fiche Sources réécrite (récupération intégrale), signalant les graphiques explicitement générés par IA d'image.
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Complète I Built a Real Feature Using SDD Across Three Tools (Chandrayan)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Sixième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG. Vérification de cohérence structurelle : structure toujours cohérente.
