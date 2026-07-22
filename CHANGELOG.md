@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Fitness Functions: Automating Your Architecture Decisions (Lukas Niessen)
+
+Récupération intégrale et réussie (après résolution d'une redirection). Quatrième article du nouveau batch.
+
+- `sdd/0500_gouvernance.md` : nouvelle sous-section conséquente dans Architecture — définition, outillage (ArchUnit/ArchUnitTS), extension au data mesh, LLM comme juges de critères flous, trois patterns d'implémentation (tableau de bord, rigueur progressive, exemption tracée).
+- `sdd/0700_glossaire.md` : nouvelle entrée "Fitness function", cross-référencée avec "Drift gate".
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : **correctif** — ajoute cette fiche Sources et celle de l'article SAID précédent (oubliée par erreur lors du commit précédent) à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-21 — From Vibe to Specs: Reclaiming the Design Process with SAID Framework (Darren Yeo)
 
 Récupération intégrale et réussie (après résolution de deux redirections). Troisième article du nouveau batch. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
