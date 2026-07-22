@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code (Yazidi)
+
+Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de trois redirections). Septième article du nouveau batch.
+
+- `sdd/0500_gouvernance.md` : ajoute une anecdote technique précise dans Testing/Qualité — trois lacunes de "production-readiness" invisibles aux tests classiques pour du code agentique (état, idempotence, contrainte de ressources).
+- Nouvelle fiche Sources notant la limitation de paywall.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-21 — Spec Driven Development: How I Ship Side Projects Faster with AI (Macy So)
 
 Récupération intégrale et réussie. Sixième article du nouveau batch. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.

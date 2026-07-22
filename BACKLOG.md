@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
 - https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
 - https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
 - https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
@@ -23,6 +22,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 
 - Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It — https://medium.com/@howtoarchitect/spec-driven-development-is-headed-toward-its-death-and-i-watched-the-best-defense-of-it-1f37b49a5c91
 - Living Spec vs Ghost Document: Five Models That Keep It Alive — https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
+- From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code — https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
 
 
 ## DONE
