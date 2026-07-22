@@ -53,6 +53,7 @@
   - [Spec-Driven Parallelism avec Claude Code (McDonald)](frameworks/spec_driven_parallelism_claude_code_mcdonald.md)
   - [ZeeSpec (Vishal Mysore / visrow)](frameworks/zeespec_visrow.md)
   - [IDSD : le schéma à trois couches, les Quatre Métiers et le Substrate Stack (Ahuja)](frameworks/idsd_substrate_stack_ahuja.md)
+  - [SAID Framework (Darren Yeo)](frameworks/said_framework_darren_yeo.md)
   - [Tableau comparatif](frameworks/tableau_comparatif.md)
 - [Gouvernance](0500_gouvernance.md)
 - [Pourquoi le Spec-Driven Development](0600_pourquoi_le_spec_driven_development.md)

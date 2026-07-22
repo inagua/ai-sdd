@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@breathingdesign/from-vibe-to-specs-reclaiming-the-design-process-with-said-framework-477a5d0d8932
 - https://medium.com/@lukasniessen/fitness-functions-automating-your-architecture-decisions-08b2fe4e5f34
 - https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
 - https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
@@ -101,6 +100,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development 2026–2030: Forecasts, Trends, and Two Scenarios for the Future (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
 - Token Economics of Spec-Driven Development: Caching, Routing and Break-Even (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
 - Spec-Driven Development in Action with GitHub Speckit — https://medium.com/@kishan17.3/spec-driven-development-in-action-with-github-speckit-44190f2a7c57
+- From Vibe to Specs: Reclaiming the Design Process with SAID Framework — https://medium.com/@breathingdesign/from-vibe-to-specs-reclaiming-the-design-process-with-said-framework-477a5d0d8932
 
 
 ## FAILED

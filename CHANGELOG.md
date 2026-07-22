@@ -2,6 +2,17 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — From Vibe to Specs: Reclaiming the Design Process with SAID Framework (Darren Yeo)
+
+Récupération intégrale et réussie (après résolution de deux redirections). Troisième article du nouveau batch. Vérification de cohérence structurelle (tous les 3 articles) : structure toujours cohérente.
+
+- Nouvelle fiche framework `sdd/frameworks/said_framework_darren_yeo.md` : premier framework de ce corpus construit depuis la discipline design plutôt que l'ingénierie — 4D AI Fluency Framework (Anthropic), cinq archétypes opérationnels (Cherny), boucle SAID en 8 phases.
+- `sdd/frameworks/tableau_comparatif.md` : ajoute la ligne SAID.
+- `sdd/0700_glossaire.md` : deux nouvelles entrées (4D AI Fluency Framework, Five Operational Archetypes).
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche framework et la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-21 — Spec-Driven Development in Action with GitHub Speckit (Kishan)
 
 Récupération intégrale et réussie (après résolution de deux redirections). Deuxième article du nouveau batch.
