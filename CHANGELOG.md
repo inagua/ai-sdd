@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète Living Spec vs Ghost Document (Wasowski)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Deuxième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0500_gouvernance.md` : nouvelle sous-section substantielle — trois modèles de versioning (Flow-back/Flow-forward/Living specification), régimes mutable/immuable et SemVerDoc, versions datées, docs-as-code complet (propriété d'équipe, freshness dates), outillage de détection de dérive en CI, sourcing canonique de l'ADR (Nygard 2011), règle de triage (Martraire).
+- `sdd/0700_glossaire.md` : enrichit ADR et Living Documentation, ajoute trois nouvelles entrées (Flow-back/Flow-forward/Living specification, Freshness dates, SemVerDoc).
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Complète Spec-Driven Development Is Headed Toward Its Death (Ahuja)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Premier des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.
