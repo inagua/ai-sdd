@@ -8,7 +8,7 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@bennisondevadoss/is-it-time-to-quit-software-engineering-d97db85d3c7c
+(Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
 
 
 ## PARTIEL
@@ -113,6 +113,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Navigating the AI-SDLC Maturity Model: From Traditional Practices to AI-Autonomous Development (Sergii Bataiev, ELEKS)
 - AI-DLC: Making AI Coding Useful For Real Enterprise Work (Chanderkant Sharma)
 - The Agentic SDLC: How AI Is Transforming Software Development (Manish Shivanandhan)
+- Is It Time to Quit Software Engineering (Bennison J)
 
 
 ## FAILED

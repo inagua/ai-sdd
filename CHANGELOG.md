@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Is It Time to Quit Software Engineering (Bennison J)
+
+Réflexion personnelle sur la carrière d'ingénieur logiciel face à l'automatisation IA, tangentielle au SDD. La section TODO de BACKLOG.md est désormais vide.
+
+- `sdd/sources/is_it_time_to_quit_software_engineering_bennison.md` : nouvelle fiche Sources, signalant le caractère tangentiel et l'absence de donnée chiffrée vérifiable au-delà d'une estimation personnelle.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE ; TODO est maintenant vide.
+
 ## 2026-07-22 — Traite The Agentic SDLC: How AI Is Transforming Software Development (Manish Shivanandhan)
 
 Article généraliste sans chiffre ni cas concret, recoupant sans nouveauté structurelle les frameworks ADLC/AI-DLC/AIDD déjà documentés en profondeur dans ce corpus.
