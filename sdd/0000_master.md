@@ -168,3 +168,4 @@
   - [From Prompt to Product: Spec-Driven Development with Agent Workflows](sources/from_prompt_to_product_sdd_with_agent_workflows_braunger.md)
   - [The Great Refactor: Why Engineering Leads Are Trading SDLC for AI-DLC](sources/the_great_refactor_why_engineering_leads_are_trading_sdlc_for_george.md)
   - [SDD in Greenfield vs Brownfield: How to Choose a Spec Strategy for Your Project Type](sources/sdd_in_greenfield_vs_brownfield_wasowski.md)
+  - [C4 Model + Interfaces + Flows — it's a GAME-CHANGER!](sources/c4_model_interfaces_flows_vedernikov.md)

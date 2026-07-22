@@ -11,7 +11,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 (Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
 
 22/07/26
-- https://medium.com/@slava.vedernikov/c4-model-interfaces-flows-its-a-game-changer-b95b91cb32d9
 - https://medium.com/@brandonkindred/same-patterns-new-hype-spec-driven-development-5183d8e8f704
 - https://medium.com/@visrow/sdd-vs-tdd-in-the-age-of-ai-why-spec-first-development-is-taking-over-0c78b90921f1
 - https://medium.com/@wasowski.jarek/specification-becomes-the-product-and-code-the-artifact-it-documentation-12ebd3e8d887
@@ -125,6 +124,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Is It Time to Quit Software Engineering (Bennison J)
 - From Prompt to Product: Spec-Driven Development with Agent Workflows (Nina Braunger, OTTO Tech)
 - The Great Refactor: Why Engineering Leads Are Trading SDLC for AI-DLC (Ragi George)
+- C4 Model + Interfaces + Flows — it's a GAME-CHANGER! (Slava Vedernikov)
 
 
 ## FAILED

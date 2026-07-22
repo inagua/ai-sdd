@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite C4 Model + Interfaces + Flows (Slava Vedernikov)
+
+Article tangentiel au SDD (outillage de modélisation d'architecture C4/Structurizr, ne mentionne jamais le SDD) — traité par cohérence avec le BACKLOG mais sans intégration au corpus au-delà de la fiche Sources.
+
+- `sdd/sources/c4_model_interfaces_flows_vedernikov.md` : nouvelle fiche Sources, signalant le caractère tangentiel.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite SDD in Greenfield vs Brownfield (Wasowski)
 
 Récupération partielle (paywall Medium, seule l'introduction accessible) : paradoxe selon lequel le greenfield serait plus risqué que le brownfield pour un agent IA (invention d'architecture non validée vs bris silencieux de dépendances).

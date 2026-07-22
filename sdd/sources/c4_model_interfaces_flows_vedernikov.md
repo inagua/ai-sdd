@@ -1,0 +1,9 @@
+### C4 Model + Interfaces + Flows — it's a GAME-CHANGER!
+
+- **Auteur / date** : Slava Vedernikov, Medium, 16 mai 2026.
+- **Lien** : https://medium.com/@slava.vedernikov/c4-model-interfaces-flows-its-a-game-changer-b95b91cb32d9
+- **Résumé** : Présente **C4InterFlow**, une extension du C4 Model de Simon Brown ajoutant deux concepts de première classe — **Interfaces** (capacités nommées et structurées exposées par chaque élément du système) et **Flows** (chaînes de dépendance entre interfaces, du point d'entrée jusqu'aux opérations de plus bas niveau) — permettant de générer automatiquement les diagrammes Context/Container/Component/Sequence à partir d'un seul modèle plutôt que de les dessiner séparément, et d'obtenir une analyse d'impact précise (modifier une interface révèle tous les flows qui la référencent).
+- **Points positifs** : outil concret et open-source (YAML/C#/JSON, playground gratuit) ; l'analyse d'impact automatique et le modèle unique générant toutes les vues recoupent, sous un angle purement architectural plutôt que spec, le principe de source de vérité unique déjà central dans ce corpus.
+- **Points négatifs** : article tangentiel au SDD — ne mentionne jamais le SDD, le rapport est indirect (modèle-comme-spécification vivante, plutôt qu'une spec au sens où ce corpus l'entend) ; aucune donnée chiffrée, cas client ou étude comparative fournie ; relève davantage de l'outillage de documentation d'architecture (C4, Structurizr) que du pilotage de génération de code par un agent IA, sujet central de ce corpus.
+- **Sur une possible écriture assistée ou générée par IA** : article de présentation d'outil personnel avec exemples de code concrets (extraits DSL Structurizr et C4InterFlow) — profil plutôt compatible avec une écriture humaine technique authentique, sans certitude.
+- *(Traité le 2026-07-22 — récupération complète par outil de fetch web automatisé, pas de paywall signalé)*
