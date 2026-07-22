@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète SDD in Greenfield vs Brownfield (Wasowski)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Deuxième des trois PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0615_par_ou_commencer.md` : nouvelle sous-section substantielle (paradoxe greenfield/brownfield, redéfinition du legacy via Feathers, phase-gating vs Delta-Spec/Strangler Fig, essaim de rétro-ingénierie, trois preuves empiriques lues comme carte de conditions, trois règles de décision, trois anti-patterns).
+- `sdd/0700_glossaire.md` : deux nouvelles entrées ("Strangler Fig", "Reverse-engineering swarm").
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Complète Agentic Engineering Is Just Product Management (Wasowski)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Premier des trois PDFs correspondant à une entrée PARTIEL du BACKLOG.

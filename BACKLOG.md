@@ -17,7 +17,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- SDD in Greenfield vs Brownfield: How to Choose a Spec Strategy for Your Project Type — https://medium.com/@wasowski.jarek/sdd-in-greenfield-vs-brownfield-how-to-choose-a-spec-strategy-for-your-project-type-c2872391a28e
 - Specification Becomes the Product and Code the Artifact — IT Documentation — https://medium.com/@wasowski.jarek/specification-becomes-the-product-and-code-the-artifact-it-documentation-12ebd3e8d887
 
 # Daily emailes déjà traités:
@@ -125,6 +124,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Claude 4 — Spec Driven Development (SDD) (Abhishek Jain)
 - Semantic-First Development: Why Your Spec Should Be a Database, Not a Document (Lukas Welsch)
 - Agentic Engineering Is Just Product Management: The Karpathy vs Gothelf Fight Over Your Pay Band (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
+- SDD in Greenfield vs Brownfield: How to Choose a Spec Strategy for Your Project Type (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED
