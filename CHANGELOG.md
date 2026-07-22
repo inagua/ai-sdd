@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète From Prompt to Production (Mouez Yazidi)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Troisième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/0613_mise_en_pratique.md` : troisième exemple de bout en bout — orchestrateur d'agent stateful en huit étapes reproductibles (Explore → Specify → Clarify → Plan → Tasks → Implement par tranches → Verify avec rapport de traçabilité → revue par sous-agent indépendant), script de quality gate avec tests de chaos.
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Complète Living Spec vs Ghost Document (Wasowski)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Deuxième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.

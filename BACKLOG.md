@@ -25,7 +25,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code — https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
 - Inside Spec-Driven Development — https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
 - Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! — https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
 - I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. — https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
@@ -121,6 +120,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era — https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
 - Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It (Kapil Viren Ahuja, complété via PDF fourni par l'utilisateur)
 - Living Spec vs Ghost Document: Five Models That Keep It Alive (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
+- From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code (Mouez Yazidi, complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED
