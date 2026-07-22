@@ -27,7 +27,6 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 
 - Inside Spec-Driven Development — https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
 - Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! — https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
-- I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. — https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
 
 
 
@@ -121,6 +120,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It (Kapil Viren Ahuja, complété via PDF fourni par l'utilisateur)
 - Living Spec vs Ghost Document: Five Models That Keep It Alive (Jaroslaw Wasowski, complété via PDF fourni par l'utilisateur)
 - From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code (Mouez Yazidi, complété via PDF fourni par l'utilisateur)
+- I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. (Pramod Chandrayan, complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED

@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète I Built a Real Feature Using SDD Across Three Tools (Chandrayan)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Sixième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG. Vérification de cohérence structurelle : structure toujours cohérente.
+
+- `sdd/0613_mise_en_pratique.md` : quatrième exemple de bout en bout — même fonctionnalité (rate-limiting Express) testée sur trois outils (Claude Code natif, GitHub Spec Kit, BMAD-METHOD), deux violations réelles documentées et corrigées, innovation du "spec verifier" (script déterministe bloquant le build), convergence indépendante avec Yazidi sur la porte d'approbation Plan→Implement.
+- `sdd/0700_glossaire.md` : nouvelle entrée "Spec verifier", cross-référencée avec Drift gate et Fitness function.
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : déplace l'entrée de PARTIEL vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — Complète From Prompt to Production (Mouez Yazidi)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Troisième des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.
