@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite SDD in Greenfield vs Brownfield (Wasowski)
+
+Récupération partielle (paywall Medium, seule l'introduction accessible) : paradoxe selon lequel le greenfield serait plus risqué que le brownfield pour un agent IA (invention d'architecture non validée vs bris silencieux de dépendances).
+
+- `sdd/0615_par_ou_commencer.md` : ajoute une nuance sur ce paradoxe greenfield/brownfield, en complément de la grille Nearform déjà documentée.
+- `sdd/sources/sdd_in_greenfield_vs_brownfield_wasowski.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-22 — Traite The Great Refactor (Ragi George)
 
 Application de l'AI-DLC à la fonction QA/test — le rôle senior/lead devient un "Risk Manager".
