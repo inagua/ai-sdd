@@ -166,3 +166,4 @@
   - [Is It Time to Quit Software Engineering](sources/is_it_time_to_quit_software_engineering_bennison.md)
   - [Agentic Engineering Is Just Product Management: The Karpathy vs Gothelf Fight Over Your Pay Band](sources/agentic_engineering_is_just_product_management_wasowski.md)
   - [From Prompt to Product: Spec-Driven Development with Agent Workflows](sources/from_prompt_to_product_sdd_with_agent_workflows_braunger.md)
+  - [The Great Refactor: Why Engineering Leads Are Trading SDLC for AI-DLC](sources/the_great_refactor_why_engineering_leads_are_trading_sdlc_for_george.md)

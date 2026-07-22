@@ -1,0 +1,9 @@
+### The Great Refactor: Why Engineering Leads Are Trading SDLC for AI-DLC
+
+- **Auteur / date** : Ragi George, Medium, 1er avril 2026.
+- **Lien** : https://medium.com/@ragigeo/the-great-refactor-why-engineering-leads-are-trading-sdlc-for-ai-dlc-02ce0f376947
+- **Résumé** : Application spécifique de l'AI-DLC à la fonction QA/test — l'IA traduit les exigences directement en scripts de test automatisés et en payloads de cas limites depuis une spec OpenAPI, avant même que l'UI ne soit terminée. Le rôle senior/lead QA devient celui d'un "Risk Manager" plutôt que d'un scripteur — voir intégration dans [Rôles & Responsabilités](../0300_roles_responsabilites.md).
+- **Points positifs** : angle QA spécifique, peu couvert jusqu'ici dans ce corpus sous cet angle précis ; trois chiffres concrets (planification de test 2 jours→1 heure, maintenance 40 %→10 % du sprint, 50 cas limites IA contre 5 humains) ; combine deux garde-fous contre l'hallucination déjà documentés séparément dans ce corpus (chain-of-thought, mutation testing) dans un même contexte QA.
+- **Points négatifs** : aucun des trois chiffres n'est appuyé par une étude publiée ou une méthodologie vérifiable — à traiter comme des ordres de grandeur d'un praticien, pas des données mesurées ; aucun cas client ou étude de cas concrète fournie malgré le ton assertif ; le "mutation testing" et le HITL recoupent des concepts déjà bien documentés dans ce corpus (TDAD, runbook de transition) sans les approfondir.
+- **Sur une possible écriture assistée ou générée par IA** : structure très régulière en sections numérotées avec formule de clôture aphoristique — profil compatible avec un contenu au moins partiellement assisté par IA, sans certitude.
+- *(Traité le 2026-07-22 — récupération complète par outil de fetch web automatisé, pas de paywall signalé)*

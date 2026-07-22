@@ -2,6 +2,15 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite The Great Refactor (Ragi George)
+
+Application de l'AI-DLC à la fonction QA/test — le rôle senior/lead devient un "Risk Manager".
+
+- `sdd/0300_roles_responsabilites.md` : enrichit la section QA/Testeur (planification de test 2j→1h, maintenance 40 %→10 %, 50 vs 5 cas limites, chain-of-thought + mutation testing + HITL).
+- `sdd/sources/the_great_refactor_why_engineering_leads_are_trading_sdlc_for_george.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite From Prompt to Product (Nina Braunger, OTTO Tech)
 
 Cinquième exemple de bout en bout de ce corpus : MVP frontend construit par OTTO sans code manuel sur deux semaines.
