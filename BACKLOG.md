@@ -25,14 +25,11 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le contenu n'a pu être récupéré que partiellement à cause d'un paywall. Une version complète pourrait permettre d'enrichir davantage la base.
 
-- Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It — https://medium.com/@howtoarchitect/spec-driven-development-is-headed-toward-its-death-and-i-watched-the-best-defense-of-it-1f37b49a5c91
 - Living Spec vs Ghost Document: Five Models That Keep It Alive — https://medium.com/@wasowski.jarek/living-spec-vs-ghost-document-five-models-that-keep-it-alive-a65b8d304527
 - From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code — https://medium.com/@mouez.yazidi2016/from-prompt-to-production-the-spec-driven-workflow-i-use-with-claude-code-2f6bc9907b94
 - Inside Spec-Driven Development — https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
 - Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! — https://medium.com/@isitvritra101/inside-spec-driven-development-part-2-5e5a0868a346
 - I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. — https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
-- AIDLC and SDD: How Two Emerging Methodologies Work Together to Build Features Faster, Safer, and Smarter — https://medium.com/@itismohan.g/aidlc-and-sdd-how-two-emerging-methodologies-work-together-to-build-features-faster-safer-and-c9592be93ab2
-- From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era — https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
 
 
 
@@ -121,6 +118,9 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - From Vibe to Specs: Reclaiming the Design Process with SAID Framework — https://medium.com/@breathingdesign/from-vibe-to-specs-reclaiming-the-design-process-with-said-framework-477a5d0d8932
 - Fitness Functions: Automating Your Architecture Decisions — https://medium.com/@lukasniessen/fitness-functions-automating-your-architecture-decisions-08b2fe4e5f34
 - Spec Driven Development: How I Ship Side Projects Faster with AI — https://medium.com/@macyso.product/spec-driven-development-how-i-ship-side-projects-faster-with-ai-1448d6de94d1
+- AIDLC and SDD: How Two Emerging Methodologies Work Together to Build Features Faster, Safer, and Smarter — https://medium.com/@itismohan.g/aidlc-and-sdd-how-two-emerging-methodologies-work-together-to-build-features-faster-safer-and-c9592be93ab2
+- From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era — https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
+- Spec-Driven Development Is Headed Toward Its Death, and I Watched the Best Defense of It (Kapil Viren Ahuja, complété via PDF fourni par l'utilisateur)
 
 
 ## FAILED

@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Complète Spec-Driven Development Is Headed Toward Its Death (Ahuja)
+
+Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Premier des huit PDFs correspondant à une entrée PARTIEL du BACKLOG.
+
+- `sdd/frameworks/idsd_substrate_stack_ahuja.md` : enrichissement conséquent — lecture complète de la conférence de Drew Breunig (bibliothèque sans code, "SDD Triangle", l'outil Plum), le chiffre du compilateur C en Rust (16 instances Claude, ~20 000 $, non convergé), l'estimation de dérive de spec de l'auteur (30-40 %), auto-critique honnête, flottement terminologique signalé (Intent-Driven Software vs Spec Development).
+- `sdd/0700_glossaire.md` : deux nouvelles entrées (Plum, SDD Triangle).
+- Fiche Sources réécrite (récupération intégrale).
+- `BACKLOG.md` : **correctif** — déplace vers DONE deux entrées (Mohan Krishna G/AIDLC, Bao/Temporary Scaffolding) déjà intégralement traitées lors de la session précédente mais laissées par erreur sous l'en-tête PARTIEL ; déplace aussi cette entrée (Ahuja) vers DONE.
+- PDF déplacé de `inputs/todo/articles/` vers `inputs/done/`.
+
 ## 2026-07-22 — From Temporary Scaffolding to Core Asset (JingJing "Chris" Bao)
 
 Récupération intégrale et réussie (après résolution de deux redirections). Douzième et dernier article du nouveau batch — section TODO du BACKLOG désormais vide.
