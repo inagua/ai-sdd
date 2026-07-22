@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Specification Becomes the Product (Wasowski)
+
+Récupération partielle (paywall Medium, seule l'introduction accessible) : thèse de la documentation comme produit primaire, avec un chiffre nouveau de répartition du temps développeur (16 % code / 84 % reste, 52 min/jour, 250 000+ développeurs, source primaire non identifiée).
+
+- `sdd/sources/specification_becomes_the_product_wasowski.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers PARTIEL.
+
 ## 2026-07-22 — Traite SDD vs TDD in the Age of AI (Vishal Mysore)
 
 Second article du même auteur que la fiche ZeeSpec déjà documentée — recadrage TDD/SDD, nouveau workflow en trois étapes, modes d'échec reconnus honnêtement.

@@ -1,0 +1,9 @@
+### Specification Becomes the Product and Code the Artifact — IT Documentation
+
+- **Auteur / date** : Jaroslaw Wasowski, Medium, 15 avril 2026 (paywall).
+- **Lien** : https://medium.com/@wasowski.jarek/specification-becomes-the-product-and-code-the-artifact-it-documentation-12ebd3e8d887
+- **Résumé** : Article payant, seule l'introduction est accessible. Thèse annoncée : dans un cycle de développement piloté par l'IA, la documentation cesse d'être un artefact secondaire pour devenir le produit d'ingénierie primaire, le code en devenant dérivé — les organisations qui traitent la documentation comme un "mal nécessaire" ne seraient pas prêtes pour ce basculement. Chiffre cité en introduction : les développeurs ne consacreraient que **16 % de leur temps de travail à écrire du code** (52 minutes médianes par jour), les 84 % restants allant à la revue de documentation, la collecte de contexte, la revue de code, la coordination et les réunions — analyse portant sur plus de 250 000 développeurs (source primaire non identifiée dans le texte accessible). Cadrage philosophique retenu : la limite du langage comme limite du monde (Wittgenstein).
+- **Points positifs** : chiffre de répartition du temps (16 %/84 %, 52 minutes/jour) distinct de tout ce qui est déjà documenté dans ce corpus sur le sujet, à grande échelle apparente (250 000+ développeurs) si la méthodologie s'avère solide dans le reste de l'article.
+- **Points négatifs** : récupération très partielle (paywall, seule l'introduction accessible) ; source primaire de l'étude à 250 000+ développeurs non identifiée dans le contenu accessible, chiffre à traiter avec prudence tant que non recoupé.
+- **Sur une possible écriture assistée ou générée par IA** : style cohérent avec le reste de la production déjà abondamment documentée de cet auteur dans ce corpus — pas d'indice nouveau.
+- *(Traité le 2026-07-22 — récupération partielle, paywall Medium)*

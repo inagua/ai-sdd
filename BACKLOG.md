@@ -11,7 +11,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 (Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
 
 22/07/26
-- https://medium.com/@wasowski.jarek/specification-becomes-the-product-and-code-the-artifact-it-documentation-12ebd3e8d887
 - https://medium.com/@abhishekjainindore24/claude-4-spec-driven-development-sdd-2a3d6b819fb3
 - https://medium.com/@lkswlsch/semantic-first-development-why-your-spec-should-be-a-database-not-a-document-353dd61b7dc8
 
@@ -22,6 +21,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 
 - Agentic Engineering Is Just Product Management: The Karpathy vs Gothelf Fight Over Your Pay Band — https://medium.com/@wasowski.jarek/agentic-engineering-is-just-product-management-the-karpathy-vs-gothelf-fight-over-your-pay-band-91bfa578b27f
 - SDD in Greenfield vs Brownfield: How to Choose a Spec Strategy for Your Project Type — https://medium.com/@wasowski.jarek/sdd-in-greenfield-vs-brownfield-how-to-choose-a-spec-strategy-for-your-project-type-c2872391a28e
+- Specification Becomes the Product and Code the Artifact — IT Documentation — https://medium.com/@wasowski.jarek/specification-becomes-the-product-and-code-the-artifact-it-documentation-12ebd3e8d887
 
 # Daily emailes déjà traités:
 - 21/07/26
