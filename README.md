@@ -38,7 +38,7 @@ Le détail complet des règles (structure, style, gestion des sources partielles
 
 Pour lancer une itération de traitement, copier-coller simplement :
 
-> Traite les (le prochain) articles de la section TODO de BACKLOG.md, ou à défaut le prochain PDF du répertoire `inputs/todo/articles` s'il y en a (et qui correspondent à la setion PARTIEL), en suivant le workflow décrit dans CLAUDE.md.
+> Traite les (le prochain) articles de la section TODO de BACKLOG.md, ou à défaut les PDF du répertoire `inputs/todo/articles` s'il y en a (et qui correspondent à la section PARTIEL), en suivant le workflow décrit dans CLAUDE.md.
 
 
 
