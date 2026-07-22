@@ -2,6 +2,10 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Régénère sdd.pdf (version 42)
+
+Régénération de fin de lot (règle CLAUDE.md), même mise en page que la version 41 (appréciée par l'utilisateur) — clôture du lot des 4 articles TODO complétés après nettoyage de doublons (ELEKS/Bataiev, Sharma, Shivanandhan, Bennison). 275 pages, 158 sections. BACKLOG.md TODO est désormais vide.
+
 ## 2026-07-22 — Traite Is It Time to Quit Software Engineering (Bennison J)
 
 Réflexion personnelle sur la carrière d'ingénieur logiciel face à l'automatisation IA, tangentielle au SDD. La section TODO de BACKLOG.md est désormais vide.
