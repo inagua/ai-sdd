@@ -154,3 +154,4 @@
   - [Living Spec vs Ghost Document: Five Models That Keep It Alive](sources/living_spec_vs_ghost_document_five_models_wasowski.md)
   - [Spec Driven Development: How I Ship Side Projects Faster with AI](sources/spec_driven_development_how_i_ship_side_projects_faster_with_ai_macyso.md)
   - [From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code](sources/from_prompt_to_production_spec_driven_workflow_claude_code_yazidi.md)
+  - [Inside Spec-Driven Development](sources/inside_spec_driven_development_isitvritra.md)

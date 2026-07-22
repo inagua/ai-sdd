@@ -2,6 +2,13 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — Inside Spec-Driven Development (Is It Vritra)
+
+Récupération partielle, contenu par ailleurs entièrement générique et déjà couvert ailleurs dans ce corpus avec plus de détail. Huitième article du nouveau batch — aucune intégration forcée dans `sdd/`, mise à jour minimale et honnête.
+
+- Nouvelle fiche Sources, notant explicitement la faible nouveauté.
+- `BACKLOG.md` : déplace l'URL vers PARTIEL.
+
 ## 2026-07-21 — From Prompt to Production: The Spec-Driven Workflow I Use With Claude Code (Yazidi)
 
 Récupération partielle (paywall Medium, seule l'amorce accessible malgré résolution de trois redirections). Septième article du nouveau batch.
