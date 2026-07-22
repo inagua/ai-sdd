@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite From Prompt to Product (Nina Braunger, OTTO Tech)
+
+Cinquième exemple de bout en bout de ce corpus : MVP frontend construit par OTTO sans code manuel sur deux semaines.
+
+- `sdd/0613_mise_en_pratique.md` : nouvelle section "Cinquième exemple de bout en bout" (workflow Story→Plan→Implement→Review, trois enseignements).
+- `sdd/0700_glossaire.md` : entrée **Context rot** enrichie d'un second seuil praticien (~70 % de remplissage de contexte, distinct de la "Dumb Zone" ~40 %).
+- `sdd/sources/from_prompt_to_product_sdd_with_agent_workflows_braunger.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite Agentic Engineering Is Just Product Management (Wasowski)
 
 Récupération partielle (paywall Medium, seule l'introduction accessible) : le débat de nommage Karpathy vs Gothelf sur l'"agentic engineering", présenté comme un enjeu de classification d'emploi et de rémunération.

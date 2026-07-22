@@ -11,7 +11,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 (Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
 
 22/07/26
-- https://medium.com/@otto.tech/from-prompt-to-product-spec-driven-development-with-agent-workflows-ac883854c87e
 - https://medium.com/@ragigeo/the-great-refactor-why-engineering-leads-are-trading-sdlc-for-ai-dlc-02ce0f376947
 - https://medium.com/@wasowski.jarek/sdd-in-greenfield-vs-brownfield-how-to-choose-a-spec-strategy-for-your-project-type-c2872391a28e
 - https://medium.com/@slava.vedernikov/c4-model-interfaces-flows-its-a-game-changer-b95b91cb32d9
@@ -125,6 +124,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - AI-DLC: Making AI Coding Useful For Real Enterprise Work (Chanderkant Sharma)
 - The Agentic SDLC: How AI Is Transforming Software Development (Manish Shivanandhan)
 - Is It Time to Quit Software Engineering (Bennison J)
+- From Prompt to Product: Spec-Driven Development with Agent Workflows (Nina Braunger, OTTO Tech)
 
 
 ## FAILED

@@ -165,3 +165,4 @@
   - [The Agentic SDLC: How AI Is Transforming Software Development](sources/the_agentic_sdlc_how_ai_is_transforming_software_development_shivanandhan.md)
   - [Is It Time to Quit Software Engineering](sources/is_it_time_to_quit_software_engineering_bennison.md)
   - [Agentic Engineering Is Just Product Management: The Karpathy vs Gothelf Fight Over Your Pay Band](sources/agentic_engineering_is_just_product_management_wasowski.md)
+  - [From Prompt to Product: Spec-Driven Development with Agent Workflows](sources/from_prompt_to_product_sdd_with_agent_workflows_braunger.md)
