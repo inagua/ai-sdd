@@ -11,7 +11,7 @@ Le projet est organisé de manière modulaire pour faciliter la maintenance :
 - `sdd/0000_master.md` : Le hub central contenant la table des matières et les liens vers les sections.
 - `sdd/` : Fichiers isolés (glossaire.md, roles.md, frameworks.md, gouvernance.md, timeline.md, actors.md).
 - `sdd/frameworks/` : Fiches de synthèse individuelles pour chaque framework rencontré.
-- `sdd/sources/` : Fiches de synthèse individuelles pour chaque source traitée.
+- `sdd/sources/` : Fiches de synthèse individuelles pour chaque source traitée. Numéroter les fiches.
 - `sdd/0800_guides.md` : Classement des 5 guides les plus intéressants parmi les articles traités.
 
 

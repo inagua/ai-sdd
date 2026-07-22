@@ -8,6 +8,17 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
+- https://medium.com/ai-threads/inside-spec-driven-development-223023d938a2
+- https://medium.com/@wasowski.jarek/there-is-no-single-sdd-three-levels-exist-and-most-teams-are-stuck-on-level-one-afb4efb06734
+- https://medium.com/@evgeni.n.rusev/spec-driven-development-a-practical-guide-for-ai-accelerated-teams-d32f209144e7
+- https://medium.com/@elekssoftware/navigating-the-ai-sdlc-maturity-model-from-traditional-practices-to-ai-autonomous-development-f1c67c111fe9
+- https://medium.com/@chanderkant-sharma/ai-dlc-making-ai-coding-useful-for-real-enterprise-work-b8b823b4a011
+- https://medium.com/@manishmshiva/the-agentic-sdlc-how-ai-is-transforming-software-development-b6bed6d3991d
+- https://medium.com/@enrico.papalini/next-trends-in-the-evolution-of-spec-driven-development-2c2c6a89c56f
+- https://medium.com/@wasowski.jarek/sdd-and-automated-documentation-generation-when-the-spec-becomes-the-source-of-truth-290c380daaac
+- https://medium.com/@visrow/top-10-things-to-master-in-specification-driven-development-sdd-for-the-ai-coding-age-accf6c3257b2
+- https://medium.com/@bennisondevadoss/is-it-time-to-quit-software-engineering-d97db85d3c7c
+- https://medium.com/@wasowski.jarek/spec-driven-development-in-open-source-a-different-dynamic-than-in-a-company-a6fae3c46555
 
 
 ## PARTIEL
@@ -22,6 +33,16 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - I Built a Real Feature Using SDD Across Three Tools. The Agent Violated My Spec Twice. — https://medium.com/@pramodaiml/i-built-a-real-feature-using-sdd-across-three-tools-b6cb0ebe87fb
 - AIDLC and SDD: How Two Emerging Methodologies Work Together to Build Features Faster, Safer, and Smarter — https://medium.com/@itismohan.g/aidlc-and-sdd-how-two-emerging-methodologies-work-together-to-build-features-faster-safer-and-c9592be93ab2
 - From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era — https://medium.com/@organicprogrammer/from-temporary-scaffolding-to-core-asset-how-sdd-makes-specs-the-center-stage-in-the-ai-era-b684143f7338
+
+
+
+# Daily emailes déjà traités:
+- 21/07/26
+- 20/07/26
+- 19/07/26
+- 18/07/26
+- 17/07/26
+- 16/07/26
 
 
 ## DONE
