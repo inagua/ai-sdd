@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Semantic-First Development (Lukas Welsch)
+
+Dernier des 10 articles ajoutés le 22/07/26 — BACKLOG.md TODO est désormais vide. Propose de remplacer la spec Markdown par une base de faits typés interrogeable (le "Fact Store"), en empruntant aux graphes de connaissances et à l'ingénierie de la donnée.
+
+- `sdd/frameworks/semantic_first_development_welsch.md` : nouvelle fiche framework.
+- `sdd/frameworks/tableau_comparatif.md` : nouvelle ligne.
+- `sdd/sources/semantic_first_development_welsch.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute les deux fiches à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE ; TODO est maintenant vide.
+
 ## 2026-07-22 — Traite Claude 4 — Spec Driven Development (SDD) (Abhishek Jain)
 
 Introduction tutorielle générique au SDD (six composants de spec, processus en sept étapes), recoupant largement des gabarits déjà documentés dans ce corpus, sans donnée chiffrée ni cas client.

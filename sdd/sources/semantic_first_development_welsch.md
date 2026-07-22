@@ -1,0 +1,9 @@
+### Semantic-First Development: Why Your Spec Should Be a Database, Not a Document
+
+- **Auteur / date** : Lukas Welsch, Medium, 29 juin 2026 (9 min).
+- **Lien** : https://medium.com/@lkswlsch/semantic-first-development-why-your-spec-should-be-a-database-not-a-document-353dd61b7dc8
+- **Résumé** : Propose de remplacer la spec Markdown par une base de faits typés interrogeable (le "Fact Store"), en empruntant aux graphes de connaissances (RDF) et aux couches sémantiques de l'ingénierie de la donnée (dbt, DataHub, OpenMetadata) — voir fiche framework [Semantic-First Development / sfd](../frameworks/semantic_first_development_welsch.md).
+- **Points positifs** : proposition structurellement la plus différente de ce corpus sur la forme physique d'une spec (base de faits interrogeable plutôt que document lu intégralement) ; implémentation concrète et open-source (`sfd`, Python/SQLite) plutôt qu'une pure proposition théorique ; nouvelle métrique intéressante ("Invariant Coverage" — complétude de la compréhension du système plutôt que couverture d'exécution du code).
+- **Points négatifs** : aucune étude utilisateur, projet pilote, donnée d'adoption ou comparaison chiffrée de consommation de tokens fournie, malgré que ce soit un argument implicite central de l'article ; aucune discussion du coût de maintenance du fact store lui-même ni de l'évolution de son schéma dans le temps — les questions de "qui a raison si le LLM se trompe en extrayant un fait" et "comment auditer le fact store lui-même" restent sans réponse.
+- **Sur une possible écriture assistée ou générée par IA** : article très structuré avec exemples de code concrets (schéma de tuple, exemple JSON) — profil compatible avec une écriture technique humaine authentique appuyée sur un projet réel, sans certitude absolue.
+- *(Traité le 2026-07-22 — récupération complète par outil de fetch web automatisé, pas de paywall signalé)*
