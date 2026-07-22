@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite Claude 4 — Spec Driven Development (SDD) (Abhishek Jain)
+
+Introduction tutorielle générique au SDD (six composants de spec, processus en sept étapes), recoupant largement des gabarits déjà documentés dans ce corpus, sans donnée chiffrée ni cas client.
+
+- `sdd/sources/claude_4_spec_driven_development_sdd_jain.md` : nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite Specification Becomes the Product (Wasowski)
 
 Récupération partielle (paywall Medium, seule l'introduction accessible) : thèse de la documentation comme produit primaire, avec un chiffre nouveau de répartition du temps développeur (16 % code / 84 % reste, 52 min/jour, 250 000+ développeurs, source primaire non identifiée).

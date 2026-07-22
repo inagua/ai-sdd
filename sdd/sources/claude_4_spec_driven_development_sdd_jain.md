@@ -1,0 +1,9 @@
+### Claude 4 — Spec Driven Development (SDD)
+
+- **Auteur / date** : Abhishek Jain, Medium, 3 mai 2026.
+- **Lien** : https://medium.com/@abhishekjainindore24/claude-4-spec-driven-development-sdd-2a3d6b819fb3
+- **Résumé** : Introduction tutorielle générique au SDD — six composants d'un document de spec (Problem Statement, Functional Requirements, API Contracts, Constraints, Edge Cases and Error Handling, Acceptance Criteria) et un processus en sept étapes (spec → revue → plan de conception technique → revue → extraction de tâches → construction → validation contre la spec d'origine). Argument pour séparer spec et document de conception technique : faciliter un changement de stack technique sans perturber le contenu de l'un ou l'autre document.
+- **Points positifs** : exemples concrets bien choisis pour un article d'introduction (verrouillage de compte de 15 minutes après trois tentatives de mot de passe erronées, hachage Argon2, capacité de 100 tentatives de connexion/seconde).
+- **Points négatifs** : contenu entièrement tutoriel et généraliste, sans donnée chiffrée d'étude ni cas client réel ; les six composants et le processus en sept étapes recoupent largement, sans les enrichir, des gabarits de spec et des workflows déjà documentés en profondeur et à plusieurs reprises dans ce corpus (Rusev, Yazidi, Chandrayan, Osmani/Papalini) ; aucune référence à ce corpus ni tentative de se distinguer des nombreux articles similaires déjà traités.
+- **Sur une possible écriture assistée ou générée par IA** : structure très régulière en listes numérotées, exemples génériques (login/JWT/Argon2) typiques d'un contenu de tutoriel — profil compatible avec un contenu au moins partiellement assisté par IA, sans certitude.
+- *(Traité le 2026-07-22 — récupération complète par outil de fetch web automatisé, pas de paywall signalé)*

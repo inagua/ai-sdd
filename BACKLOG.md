@@ -11,7 +11,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 (Vide — les 11 URLs précédemment listées ici ont été traitées ; 7 étaient des doublons d'articles déjà présents dans `sdd/sources/`, retirées sans retraitement, les 4 autres sont complétées ci-dessous.)
 
 22/07/26
-- https://medium.com/@abhishekjainindore24/claude-4-spec-driven-development-sdd-2a3d6b819fb3
 - https://medium.com/@lkswlsch/semantic-first-development-why-your-spec-should-be-a-database-not-a-document-353dd61b7dc8
 
 
@@ -125,6 +124,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - C4 Model + Interfaces + Flows — it's a GAME-CHANGER! (Slava Vedernikov)
 - Same Patterns, New Hype: Spec-Driven Development (Brandon Kindred)
 - SDD vs TDD in the Age of AI: Why Spec-First Development Is Taking Over (Vishal Mysore)
+- Claude 4 — Spec Driven Development (SDD) (Abhishek Jain)
 
 
 ## FAILED
