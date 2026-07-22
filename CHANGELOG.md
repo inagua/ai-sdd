@@ -2,6 +2,10 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Régénère sdd.pdf (version 41)
+
+Régénération de fin de lot, conformément à la règle CLAUDE.md (un seul PDF généré à la fin d'un batch de plusieurs articles) — clôture du lot des 8 PDFs PARTIEL complétés cette itération (Ahuja, Wasowski "Living Spec", Yazidi, Chandrayan, Is It Vritra Part 1 et Part 2, plus la correction de bookkeeping Mohan Krishna G / Bao). 270 pages, 153 sections (une par fiche framework/source, chacune démarrant une nouvelle page), table des matières à une entrée par ligne (liste des sources individuelles exclue, racine "Sources" conservée), image header intégrée, pagination et versioning sur la page de couverture.
+
 ## 2026-07-22 — Complète Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra)
 
 Récupération intégrale et réussie via PDF fourni par l'utilisateur, résolvant la limite de paywall précédemment signalée. Huitième et dernier des huit PDFs correspondant à une entrée PARTIEL du BACKLOG — la section PARTIEL est désormais vide.
