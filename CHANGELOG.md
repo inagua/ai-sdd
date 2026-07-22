@@ -2,6 +2,16 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-21 — AIDLC and SDD: How Two Emerging Methodologies Work Together (Mohan Krishna G)
+
+Récupération intégrale et réussie. Onzième article du nouveau batch.
+
+- `sdd/0613_mise_en_pratique.md` : nouveau deuxième exemple de bout en bout — préférences de notification SaaS, sept phases (exigences → spec → architecture → code → tests → revue → documentation/déploiement), quatre pièges nommés.
+- `sdd/0700_glossaire.md` : ajoute la cinquième version indépendante de l'acronyme "ADLC/AIDLC" documentée dans ce corpus, met à jour le décompte de la collision.
+- Nouvelle fiche Sources.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : ajoute directement en DONE avec l'URL.
+
 ## 2026-07-21 — I Built a Real Feature Using SDD Across Three Tools (Chandrayan)
 
 Récupération partielle (paywall Medium). Dixième article du nouveau batch — même auteur que le concept HIP déjà documenté dans ce corpus.
