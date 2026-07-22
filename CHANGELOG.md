@@ -2,6 +2,14 @@
 
 Historique des articles traités et des fichiers modifiés à chaque itération du workflow décrit dans [CLAUDE.md](CLAUDE.md).
 
+## 2026-07-22 — Traite The Agentic SDLC: How AI Is Transforming Software Development (Manish Shivanandhan)
+
+Article généraliste sans chiffre ni cas concret, recoupant sans nouveauté structurelle les frameworks ADLC/AI-DLC/AIDD déjà documentés en profondeur dans ce corpus.
+
+- `sdd/sources/the_agentic_sdlc_how_ai_is_transforming_software_development_shivanandhan.md` : nouvelle fiche Sources, signalant l'absence de données chiffrées et le recoupement avec des frameworks déjà établis.
+- `sdd/0000_master.md` : ajoute la fiche Sources à la table des matières.
+- `BACKLOG.md` : déplace l'URL de TODO vers DONE.
+
 ## 2026-07-22 — Traite AI-DLC: Making AI Coding Useful For Real Enterprise Work (Chanderkant Sharma)
 
 - `sdd/frameworks/kiro_aws.md` : ajoute trois détails d'intégration entreprise (fournisseur d'identité, mode supervisé/autopilot, disponibilité AWS GovCloud).

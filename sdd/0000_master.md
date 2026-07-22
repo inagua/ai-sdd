@@ -162,3 +162,4 @@
   - [From Temporary Scaffolding to Core Asset — How SDD Makes Specs the Center Stage in the AI Era](sources/from_temporary_scaffolding_to_core_asset_how_sdd_makes_specs_center_stage_bao.md)
   - [Navigating the AI-SDLC Maturity Model: From Traditional Practices to AI-Autonomous Development](sources/navigating_the_ai_sdlc_maturity_model_eleks_bataiev.md)
   - [AI-DLC: Making AI Coding Useful For Real Enterprise Work](sources/ai_dlc_making_ai_coding_useful_for_real_enterprise_work_sharma.md)
+  - [The Agentic SDLC: How AI Is Transforming Software Development](sources/the_agentic_sdlc_how_ai_is_transforming_software_development_shivanandhan.md)

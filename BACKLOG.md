@@ -8,7 +8,6 @@ Voir le répertoire `/sdd/sources` pour un résumé de chaque article analysé.
 
 ## TODO
 
-- https://medium.com/@manishmshiva/the-agentic-sdlc-how-ai-is-transforming-software-development-b6bed6d3991d
 - https://medium.com/@bennisondevadoss/is-it-time-to-quit-software-engineering-d97db85d3c7c
 
 
@@ -113,6 +112,7 @@ Articles déjà lus et intégrés dans `sdd/` (voir section DONE), mais dont le 
 - Inside Spec-Driven Development | Part-2: Where SDD Actually Breaks! (Is It Vritra, complété via PDF fourni par l'utilisateur)
 - Navigating the AI-SDLC Maturity Model: From Traditional Practices to AI-Autonomous Development (Sergii Bataiev, ELEKS)
 - AI-DLC: Making AI Coding Useful For Real Enterprise Work (Chanderkant Sharma)
+- The Agentic SDLC: How AI Is Transforming Software Development (Manish Shivanandhan)
 
 
 ## FAILED
